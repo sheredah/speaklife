@@ -1,0 +1,25 @@
+{
+  "name": "SpeakLife — تعلّم الإنجليزية لمواقف الحياة الحقيقية",
+  "short_name": "SpeakLife",
+  "description": "منصة تعلم إنجليزية شخصية من A1 إلى B2 بمواقف حقيقية، كلمات مقسمة لمواضيع، محاكي محادثة، ومراجعة ذكية أوفلاين.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#090E1A",
+  "theme_color": "#3B5BDB",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

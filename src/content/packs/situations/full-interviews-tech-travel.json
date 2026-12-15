@@ -1,0 +1,1744 @@
+[
+  {
+    "slug": "handling-unknown-interview-question",
+    "titleEn": "Handling Questions You Don't Know in Interviews",
+    "titleAr": "التصرف بذكاء لما متعرفش إجابة سؤال في الإنترفيو",
+    "category": "job_interviews",
+    "tracks": ["interviews", "it_support", "networking", "cybersecurity"],
+    "overviewAr": "أكبر غلطة في الإنترفيو هي إنك تتلجلج أو تألف إجابة غلط لما تتسأل عن حاجة متعرفهاش. هنا هتتعلم تطلب وقت للتفكير، تستوضح السؤال، وتورّي طريقة تفكيرك بصدق وثقة.",
+    "objectivesAr": [
+      "شراء 5 ثوانٍ للتفكير باحتراف بدون صمت محرج",
+      "طلب إعادة صياغة أو توضيح السؤال لما يكون سريع أو غامض",
+      "الاعتراف بعدم المعرفة مع شرح خطة البحث والحل"
+    ],
+    "isFullMultiLevel": true,
+    "availableLevels": ["A1", "A2", "B1", "B2"],
+    "levels": {
+      "A1": {
+        "levelSummaryAr": "مستوى A1: جمل إنقاذ بسيطة تطلب بيها الإعادة أو لحظة تفكير.",
+        "vocabLemmas": ["ask", "answer", "understand", "repeat", "difficult"],
+        "essentialExpressions": [
+          { "natural": "Sorry, could you repeat the question, please?", "formal": "I beg your pardon, could you please repeat that question?", "casual": "Sorry, can you say that again?", "ar": "معلش، ممكن تعيد السؤال لو سمحت؟" },
+          { "natural": "Let me think for a second.", "formal": "Allow me a moment to think.", "casual": "Give me a sec to think.", "ar": "خليني أفكر ثانية." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Interviewer", "roleAr": "المُحاور", "en": "What do you do if a user cannot open a shared drive?", "ar": "بتعمل إيه لو مستخدم مش عارف يفتح الفولدر المشترك؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Sorry, could you speak a little slower, please?", "ar": "معلش، ممكن تتكلم أبطأ شوية لو سمحت؟" },
+          { "id": "d3", "speaker": "Interviewer", "roleAr": "المُحاور", "en": "Sure! If a user cannot open a shared folder, how do you check it?", "ar": "أكيد! لو مستخدم مش عارف يفتح فولدر مشترك، بتفحصه إزاي؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Thank you. Let me think for a second. First, I check the internet connection, then I check their user permissions.", "ar": "شكرًا. خليني أفكر ثانية. أولاً بفحص اتصال النت، وبعدين بفحص صلاحيات المستخدم." }
+        ],
+        "expectedResponses": [
+          { "en": "Good start! Take your time.", "ar": "بداية كويسة! خد وقتك.", "whenAr": "لما تطلب وقت بهدوء" },
+          { "en": "Sure, let me repeat that more slowly.", "ar": "أكيد، خليني أعيدها أبطأ شوية.", "whenAr": "لما تطلب الإعادة" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "I don't understand nothing.", "right": "Sorry, I didn't understand that part.", "whyAr": "في الإنجليزي مفيش نفي مزدوج (don't + nothing غلط)." }
+        ],
+        "grammarTip": {
+          "titleAr": "عدم استخدام النفي المزدوج",
+          "ruleId": "no_double_negatives",
+          "explanationAr": "استخدم didn't + anything أو didn't understand، مش don't + nothing.",
+          "exampleEn": "I didn't hear that clearly.",
+          "exampleAr": "مسمعتش الجزء ده بوضوح."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "لو مسمعتش السؤال كويس في الإنترفيو:",
+            "options": ["تهز راسك وتجاوب أي حاجة.", "تقول Sorry, could you repeat that, please?", "تقول What?"],
+            "correctIndex": 1,
+            "explanationAr": "طلب الإعادة بأدب طبيعي جدًا واحترافي."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار الجملة السليمة:",
+            "options": ["I didn't understand nothing.", "I didn't understand that part.", "I no understand."],
+            "correctIndex": 1,
+            "explanationAr": "نفي واحد فقط في الجملة."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "HR",
+            "partnerLineEn": "Tell me about a time you handled a tough deadline rapidly.",
+            "partnerLineAr": "احكيلي عن مرة اتعاملت فيها مع ميعاد تسليم ضيق بسرعة.",
+            "options": [
+              { "id": "o1", "textEn": "Sorry, could you say that a little slower, please?", "textAr": "معلش، ممكن تقولها أبطأ شوية لو سمحت؟", "register": "natural", "quality": "best", "feedbackAr": "طلب مهذب وواضح جدًا!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "What?!", "textAr": "إيه؟!", "register": "casual", "quality": "needs_work", "feedbackAr": "What? لوحدها حادة أوي — استخدم Could you repeat that?", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "HR",
+            "partnerLineEn": "Sure—when you had very little time to finish a task, what did you do?",
+            "partnerLineAr": "أكيد — لما كان عندك وقت قليل جدًا تخلص فيه مهمة، عملت إيه؟",
+            "options": [
+              { "id": "o3", "textEn": "Let me think for a second. I made a simple list and finished the most important part first.", "textAr": "خليني أفكر ثانية. عملت قايمة بسيطة وخلصت أهم جزء الأول.", "register": "natural", "quality": "best", "feedbackAr": "برافو! إجابة واضحة وذكية!", "nextNodeId": null },
+              { "id": "o4", "textEn": "I don't know.", "textAr": "مش عارف.", "register": "casual", "quality": "needs_work", "feedbackAr": "لو سؤال سلوكي، فكر ثانية وشارك أي موقف دراسي أو عملي.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "جرّب تقول بصوتك: Sorry, could you repeat that? + Let me think for a second.",
+        "rescuePhraseIds": ["sent_5", "sent_6"]
+      },
+      "A2": {
+        "levelSummaryAr": "مستوى A2: تسأل للتوضيح لو السؤال فيه كلمة جديدة أو غامض.",
+        "vocabLemmas": ["explain", "remember", "repeat", "example", "simple"],
+        "essentialExpressions": [
+          { "natural": "Could you give me a quick example of what you mean?", "formal": "Would you mind providing a brief example to clarify?", "casual": "Like what? Can you give an example?", "ar": "ممكن تديني مثال سريع على قصدك؟" },
+          { "natural": "I'm not sure about that exact answer, but I can tell you how I'd check.", "formal": "I don't recall the exact detail right now, though here is how I would verify it.", "casual": "Honestly, I'm not 100% sure, but here's how I'd look it up.", "ar": "مش متأكد من الإجابة بالظبط، بس أقدر أقولك هدور عليها إزاي." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Tech Lead", "roleAr": "المُحاور التقني", "en": "How does your team handle escalation SLAs?", "ar": "فريقكم بيتعامل إزاي مع اتفاقيات وقت التصعيد؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Quick question—what does 'SLA' stand for in this context?", "ar": "سؤال سريع — اختصار SLA معناه إيه في السياق ده؟" },
+          { "id": "d3", "speaker": "Tech Lead", "roleAr": "المُحاور التقني", "en": "Service Level Agreement—meaning the max time allowed to answer a ticket.", "ar": "اتفاقية مستوى الخدمة — يعني أقصى وقت مسموح للرد على التذكرة." },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Oh, got it! Thank you. We always mark urgent issues high priority and update users every 30 minutes.", "ar": "آه، وصلت! شكرًا. دايمًا بنعلّم الأعطال العاجلة أولوية قصوى وبنبلغ المستخدم كل 30 دقيقة." }
+        ],
+        "expectedResponses": [
+          { "en": "Great answer—good on you for asking first!", "ar": "إجابة ممتازة — عاش إنك سألت للتوضيح الأول!", "whenAr": "لما تسأل عن مصطلح قبل ما تجاوب غلط" },
+          { "en": "For example, if a server goes down at 2 PM...", "ar": "مثلاً، لو سيرفر وقع الساعة 2...", "whenAr": "لما تطلب مثال توضيحي" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "What is the meaning of SLA? (awkward)", "right": "What does 'SLA' mean / stand for?", "whyAr": "في المحادثة الطبيعية بنقول What does X mean?." }
+        ],
+        "grammarTip": {
+          "titleAr": "السؤال عن المعنى بـ What does ... mean?",
+          "ruleId": "what_does_mean",
+          "explanationAr": "استخدم What does [كلمة] mean? مش What is the meaning of.",
+          "exampleEn": "What does 'escalation' mean here?",
+          "exampleAr": "كلمة escalation معناها إيه هنا؟"
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "الأفضل لو سمعت اختصار مش فاكره في المقابلة:",
+            "options": ["تخمن معناه.", "تسأل بلطف What does X stand for / mean?", "تفضل ساكت."],
+            "correctIndex": 1,
+            "explanationAr": "السؤال للتوضيح بيورّي ذكاء وتواصل سليم."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار السؤال الطبيعي:",
+            "options": ["What does 'latency' mean?", "What the mean of latency?", "Explain me latency."],
+            "correctIndex": 0,
+            "explanationAr": "What does X mean? هي الصيغة الصحيحة."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Tech Lead",
+            "partnerLineEn": "What's the default port for LDAPS?",
+            "partnerLineAr": "إيه البورت الافتراضي لبروتوكول LDAPS؟",
+            "options": [
+              { "id": "o1", "textEn": "I don't recall the exact port number off the top of my head, but I know standard LDAP is 389 and I'd check our docs to verify.", "textAr": "مش فاكر رقم البورت بالظبط دلوقتي، بس عارف إن LDAP العادي 389 وهراجع التوثيق للتأكيد.", "register": "natural", "quality": "best", "feedbackAr": "أفضل تصرف ممكن: صادق + وريت إنك فاهم الأساس + عارف تتأكد إزاي!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Port 80!", "textAr": "تخمين عشوائي غلط.", "register": "casual", "quality": "needs_work", "feedbackAr": "التخمين غلط في الإنترفيو التقني؛ قوّل معرفش وبحث عنها إزاي.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Tech Lead",
+            "partnerLineEn": "Appreciate the honesty! (It's 636.) Now, what if a question is unclear?",
+            "partnerLineAr": "بقدّر صراحتك! (هو 636.) طب ولو سؤال كان مش واضحلك؟",
+            "options": [
+              { "id": "o3", "textEn": "I ask a quick clarifying question so I answer what you actually need.", "textAr": "بسأل سؤال توضيحي سريع عشان أجاوب على اللي محتاجه بالظبط.", "register": "natural", "quality": "best", "feedbackAr": "ممتاز جدًا!", "nextNodeId": null },
+              { "id": "o4", "textEn": "I guess what you want.", "textAr": "بخمن إنت عايز إيه.", "register": "casual", "quality": "needs_work", "feedbackAr": "التخمين بيضيع الإجابة — اسأل للتوضيح الأول.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اتدرب على جملة 'مش فاكر التفصيلة دي بالظبط بس هعرفها بالطريقة الفلانية' لتلات مواضيع من مجالك.",
+        "rescuePhraseIds": ["sent_7", "sent_56"]
+      },
+      "B1": {
+        "levelSummaryAr": "مستوى B1: إعادة صياغة السؤال للتأكد، وشرح منهجية البحث والحل لما متعرفش الإجابة.",
+        "vocabLemmas": ["clarify", "organize", "approach", "depend", "verify"],
+        "essentialExpressions": [
+          { "natural": "Just to make sure I understood, are you asking about internal routing or external firewall rules?", "formal": "To confirm my understanding, are we focusing on internal routing or perimeter firewall rules?", "casual": "Just checking—do you mean internal routing or the outer firewall?", "ar": "عشان أتأكد إني فهمت صح، تقصد التوجيه الداخلي ولا قواعد الفايروول الخارجية؟" },
+          { "natural": "I haven't configured that specific tool yet, however here is how I'd approach learning it.", "formal": "While I have not used that exact platform in production, my methodology for troubleshooting it would be...", "casual": "Haven't touched that exact tool yet, but here's how I'd tackle it.", "ar": "مظبطتش الأداة دي بعينها لسه، بس دي الطريقة اللي هتبعها عشان أتعلمها." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Panel", "roleAr": "مهندس الشبكات", "en": "Have you ever configured BGP failover across two data centers?", "ar": "عمرك عملت إعدادات BGP failover بين مركزي بيانات؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "To be honest with you, I haven't configured BGP in production yet—most of my hands-on work has been OSPF and VLANs.", "ar": "بصراحة معاك، لسه مظبطتش BGP في بيئة شغل فعلية — أغلب شغلي العملي كان OSPF وVLANs." },
+          { "id": "d3", "speaker": "Panel", "roleAr": "مهندس الشبكات", "en": "That's fine. If we asked you to learn it for a project next month, how would you start?", "ar": "مفيش مشكلة. لو طلبنا منك تتعلمه لمشروع الشهر الجاي، هتبدأ إزاي؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "First, I'd read the vendor documentation, build a quick two-router lab to test failover safely, and verify the routes with a senior engineer before touching live traffic.", "ar": "أولاً هقرأ توثيق الشركة المصنعة، وأعمل معمل سريع براوترين أجرب فيه التحويل بأمان، وأراجع المسارات مع مهندس أقدم قبل ما ألمس الشبكة الحية." }
+        ],
+        "expectedResponses": [
+          { "en": "Love that answer—testing in a lab before touching production is the right instinct.", "ar": "إجابة ممتازة — التجربة في معمل قبل الشبكة الحية هي التفكير الصح.", "whenAr": "لما تشرح منهجية تعلمك للشيء اللي متعرفوش" },
+          { "en": "Yes, exactly—we meant external perimeter rules.", "ar": "أيوة بالظبط — قصدنا قواعد الفايروول الخارجية.", "whenAr": "لما تتأكد من قصد المُحاور" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "It depends of the situation.", "right": "It depends on the situation.", "whyAr": "depend بياخد حرف الجر on مش of." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام To be honest + However لربط الصدق بالقدرة",
+          "ruleId": "honest_pivot_b1",
+          "explanationAr": "ابدأ بالصدق (I haven't used X yet) ثم حولها لنقطة قوة بـ however/but + خبرتك القريبة أو طريقة تعلمك.",
+          "exampleEn": "I haven't used Splunk yet, but I have hands-on experience with similar SIEM logs.",
+          "exampleAr": "مستخدمتش Splunk لسه، بس عندي خبرة عملية بسجلات SIEM مشابهة."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "أفضل استراتيجية لما تتسأل عن أداة متعرفهاش:",
+            "options": ["تغير الموضوع.", "تقول بصدق إنك مشتغلتش بيها لسه، وتربطها بأقرب أداة اشتغلت بيها + خطة التعلم.", "تقول أعرفها وتغلط لما يسألوك في التفاصيل."],
+            "correctIndex": 1,
+            "explanationAr": "الصدق + الربط بأقرب مهارة + خطة التحقق هما أحسن مزيج."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار حرف الجر الصح:",
+            "options": ["It depends from the budget.", "It depends on the budget.", "It depends of the budget."],
+            "correctIndex": 1,
+            "explanationAr": "depend on دائمًا."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Security Lead",
+            "partnerLineEn": "How would you inspect encrypted GraphQL traffic if a client has certificate pinning enabled?",
+            "partnerLineAr": "إزاي تفحص ترافيك GraphQL المشفر لو التطبيق مفعل Certificate Pinning؟",
+            "options": [
+              { "id": "o1", "textEn": "Just to clarify—are we testing in an authorized mobile QA build, or a black-box engagement?", "textAr": "للتوضيح بس — هل إحنا بنختبر نسخة QA مسموح بيها للموبايل، ولا اختبار Black-box؟", "register": "natural", "quality": "best", "feedbackAr": "سؤال توضيحي ذكي جدًا قبل الإجابة!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Wait, I forgot what pinning is.", "textAr": "استنى نسيت إيه الـ pinning.", "register": "casual", "quality": "needs_work", "feedbackAr": "لو نسيت، اطلب تذكرة سريعة: Could you remind me how pinning is enforced in your app?", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Security Lead",
+            "partnerLineEn": "Good question—assume an authorized QA test environment.",
+            "partnerLineAr": "سؤال في محله — افترض بيئة اختبار QA مصرح بيها.",
+            "options": [
+              { "id": "o3", "textEn": "In that case, I'd ask developers for a non-pinned QA build or document the limitation in the test scope before using Burp Suite.", "textAr": "في الحالة دي، هطلب من المطورين نسخة QA من غير Pinning أو أوثق الحدود دي في نطاق الاختبار قبل استخدام Burp Suite.", "register": "natural", "quality": "best", "feedbackAr": "التزام احترافي بمنهجية الاختبار المصرح به!", "nextNodeId": null },
+              { "id": "o4", "textEn": "I don't know, skip it.", "textAr": "معرفش، عدّيها.", "register": "casual", "quality": "needs_work", "feedbackAr": "لا توقف المحادثة بـ skip it — اذكر الخطوة المنطقية الأولى.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "جهز رد B1 من 3 جمل لسؤال عن أداة تقنية لسه مشتغلتش بيها عملي، باستخدام To be honest + خطة معمل.",
+        "rescuePhraseIds": ["sent_7", "sent_9"]
+      },
+      "B2": {
+        "levelSummaryAr": "مستوى B2: إدارة الأسئلة المعقدة أو الغامضة بتحديد الافتراضات (Assumptions) والبدائل المنطقية.",
+        "vocabLemmas": ["assumption", "ambiguity", "elaborate", "anticipate", "inevitable"],
+        "essentialExpressions": [
+          { "natural": "Before answering, let me state two assumptions to make sure we're addressing the same scenario.", "formal": "To eliminate ambiguity, let me clarify a couple of assumptions before outlining my approach.", "casual": "Just to make sure we're picturing the same setup, I'm assuming two things...", "ar": "قبل ما أجاوب، خليني أوضح افتراضين عشان نتأكد إننا بنتكلم في نفس السيناريو." },
+          { "natural": "It's inevitable to hit unfamiliar edge cases in tech; what matters is how systematically you verify them.", "formal": "Encountering unfamiliar edge cases is inevitable; the differentiator is a disciplined verification methodology.", "casual": "Nobody knows everything—what counts is how cleanly you test and find the truth.", "ar": "أكيد كلنا هنقابل حالات مشوفناهاش قبل كده؛ المهم إزاي تتحقق منها بمنهجية." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Senior Architect", "roleAr": "مهندس معماري", "en": "A branch office suddenly drops all cloud traffic at 2 PM daily. Why?", "ar": "فرع شركة بيفصل كل ترافيك الكلاود فجأة الساعة 2 الضهر كل يوم. ليه؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Interesting case—could you elaborate on whether internal LAN traffic keeps working at 2 PM, or does everything freeze?", "ar": "حالة مثيرة للاهتمام — ممكن توضح أكتر هل الشبكة الداخلية بتفضل شغالة الساعة 2، ولا كله بيقف؟" },
+          { "id": "d3", "speaker": "Senior Architect", "roleAr": "مهندس معماري", "en": "Internal LAN stays fine; only external internet drops for five minutes.", "ar": "الشبكة الداخلية تمام؛ الإنترنت الخارجي بس اللي بيقع خمس دقايق." },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Under those assumptions, I wouldn't jump to blaming the ISP right away. I'd check scheduled jobs—like a massive 2 PM cloud backup saturating bandwidth, or a daily firewall/DHCP lease renewal.", "ar": "بناءً على الافتراضات دي، مش هسرع وألوم شركة النت على طول. هفحص المهام المجدولة — زي باك أب كبير الساعة 2 بيخنق الخط، أو تجديد تلقائي لقاعدة فايروول أو DHCP." }
+        ],
+        "expectedResponses": [
+          { "en": "Spot on! That's exactly how a senior troubleshooter narrows down root causes.", "ar": "بالظبط! دي بالظبط طريقة المهندس الخبير في حصر السبب الجذري.", "whenAr": "لما تستوضح وتستبعد الافتراضات الغلط" },
+          { "en": "Good assumption to verify—let's assume only external HTTPS fails.", "ar": "افتراض مهم تتأكد منه — افترض إن HTTPS الخارجي بس اللي بيقع.", "whenAr": "لما تحدد افتراضاتك الأول" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "Elaborate this point more.", "right": "Could you elaborate on this point?", "whyAr": "الفعل elaborate بياخد حرف الجر on." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام Modal Deductions للتفكير المنطقي (might be / could indicate)",
+          "ruleId": "modal_deduction_b2",
+          "explanationAr": "لما تشخّص عطل غير مؤكد، استخدم might/could instead of الجزم المطلق.",
+          "exampleEn": "A sudden 2 PM spike could indicate a scheduled backup job.",
+          "exampleAr": "الزيادة المفاجئة الساعة 2 ممكن تشير لمهمة باك أب مجدولة."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "إيه قوة سؤالك 'Could you elaborate on whether LAN keeps working?' في سؤال مفتوح؟",
+            "options": ["تضييع وقت", "تضييق الاحتمالات قبل ما تخمن حل غلط", "الاعتذار عن الإجابة"],
+            "correctIndex": 1,
+            "explanationAr": "في الأسئلة السيناريو، الاستيضاح يختصر نص الطريق للحل."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار حرف الجر السليم مع elaborate:",
+            "options": ["Elaborate on that", "Elaborate about that", "Elaborate for that"],
+            "correctIndex": 0,
+            "explanationAr": "elaborate on."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Principal Engineer",
+            "partnerLineEn": "Our API latency tripled overnight with zero code deployments. Walk me through your first thought.",
+            "partnerLineAr": "تأخير الـ API اتضاعف 3 مرات بين يوم وليلة من غير ما ننزل أي كود جديد. قول لي أول تفكيرك.",
+            "options": [
+              { "id": "o1", "textEn": "Before guessing, let's remove ambiguity: did database CPU or external traffic spike at the same time?", "textAr": "قبل ما نخمن، خلينا نشيل الغموض: هل معالج قاعدة البيانات أو الترافيك الخارجي زاد في نفس الوقت؟", "register": "formal", "quality": "best", "feedbackAr": "أسلوب تشخيص B2 احترافي جدًا!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Maybe someone hacked it.", "textAr": "يمكن حد اخترقه.", "register": "casual", "quality": "needs_work", "feedbackAr": "تخمين مفزع بدون فحص المؤشرات والافتراضات الأول.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Principal Engineer",
+            "partnerLineEn": "Good check—traffic is normal, DB CPU is at 98%.",
+            "partnerLineAr": "فحص كويس — الترافيك عادي، بس معالج قاعدة البيانات 98%.",
+            "options": [
+              { "id": "o3", "textEn": "That points to an unindexed query hitting a threshold or a stuck background lock—I'd inspect slow query logs next.", "textAr": "ده بيشير لاستعلام بدون فهرس وصل للحد الأقصى أو Lock معلق في الخلفية — هفحص سجلات الاستعلامات البطيئة بعد كده.", "register": "formal", "quality": "best", "feedbackAr": "تحليل منطقي دقيق ومتماسك!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Restart the database.", "textAr": "اعمل ريستارت لقاعدة البيانات.", "register": "casual", "quality": "acceptable", "feedbackAr": "الريستارت ممكن يضيع سبب المشكلة قبل ما تفحص السجلات.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب رد B2 لسؤال لغز تقني توضح فيه افتراضاتك الأول قبل ما تقترح الفحص.",
+        "rescuePhraseIds": ["sent_7", "sent_98"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "it-support-printer-and-vpn-ticket",
+    "titleEn": "IT Support: Handling Printer & VPN Tickets",
+    "titleAr": "الدعم الفني: استقبال وحل مشاكل الطابعة والـ VPN",
+    "category": "it_support",
+    "tracks": ["it_support", "work", "networking"],
+    "overviewAr": "سيناريو عملي من قلب شغل الـ Help Desk: تستقبل بلاغ موظف، تسأل أسئلة التشخيص الصح، تشرح خطوات الحل بأسلوب مريح، وتتفق معاه على قفل التذكرة أو تصعيدها.",
+    "objectivesAr": [
+      "بدء مكالمة أو شات الدعم الفني بثقة وهدوء",
+      "طرح أسئلة ذكية تحصر السبب (كابل / تعريف / صلاحية / VPN)",
+      "إبلاغ المستخدم بالحل والتأكد من رضاه قبل إغلاق التذكرة"
+    ],
+    "isFullMultiLevel": true,
+    "availableLevels": ["A1", "A2", "B1", "B2"],
+    "levels": {
+      "A1": {
+        "levelSummaryAr": "مستوى A1: التحية، سؤال المشكلة، طلب فحص بسيط أو ريستارت.",
+        "vocabLemmas": ["help", "computer", "printer", "check", "fix"],
+        "essentialExpressions": [
+          { "natural": "Hi, this is IT Support. How can I help you today?", "formal": "Hello, thank you for contacting the IT Help Desk. How may I assist you?", "casual": "Hey! IT here—what's going on?", "ar": "أهلاً، معاك الدعم الفني. أساعدك إزاي النهاردة؟" },
+          { "natural": "Please try restarting your computer and check again.", "formal": "Could you please reboot your computer and verify if it works?", "casual": "Try turning it off and back on, then check again.", "ar": "من فضلك جرب ترستر الكمبيوتر وتجرب تاني." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "مهندس الدعم", "en": "Hello! IT Support, Karim speaking. How can I help you?", "ar": "أهلاً! الدعم الفني، معاك كريم. أساعدك إزاي؟" },
+          { "id": "d2", "speaker": "User", "roleAr": "الموظفة", "en": "Hi Karim! My printer isn't working.", "ar": "أهلاً يا كريم! الطابعة عندي مش شغالة." },
+          { "id": "d3", "speaker": "You", "roleAr": "مهندس الدعم", "en": "No problem. Let's check it together. Is the printer power light on?", "ar": "مفيش مشكلة. خلينا نفحصها سوا. هل لمبة الباور في الطابعة منورة؟" },
+          { "id": "d4", "speaker": "User", "roleAr": "الموظفة", "en": "Yes, it's on, and there is paper inside.", "ar": "أيوة منورة، وفيها ورق جوه." },
+          { "id": "d5", "speaker": "You", "roleAr": "مهندس الدعم", "en": "Great. Please turn it off, wait 10 seconds, and turn it back on. I'll stay on the line.", "ar": "ممتاز. اطفيها، استني 10 ثواني، وارجعي شغليها. أنا معاكي على الخط." }
+        ],
+        "expectedResponses": [
+          { "en": "Oh! It started printing right now. Thank you!", "ar": "آه! بدأت تطبع دلوقتي حالاً. شكرًا!", "whenAr": "لما تنجح الخطوة الأولى" },
+          { "en": "Still not printing—what should I check next?", "ar": "لسه مش بتطبع — أفحص إيه بعد كده؟", "whenAr": "لو الخطوة الأولى محلّتش" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "Close the printer and open it again.", "right": "Turn off the printer and turn it back on.", "whyAr": "الأجهزة بتتقفل وتفتح بـ turn off / turn on مش close / open." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام Turn on / Turn off للأجهزة",
+          "ruleId": "turn_on_off_devices",
+          "explanationAr": "استخدم turn on لتشغيل أي جهاز أو نور، وturn off لإطفائه، وrestart لإعادة التشغيل.",
+          "exampleEn": "Please turn off the printer and restart your laptop.",
+          "exampleAr": "من فضلك اطفي الطابعة واعمل ريستارت للابتوب."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "إزاي تقول لليوزر 'اطفي الطابعة' صح؟",
+            "options": ["Close the printer.", "Turn off the printer.", "Down the printer."],
+            "correctIndex": 1,
+            "explanationAr": "turn off هي الصح للأجهزة."
+          },
+          {
+            "id": "q2",
+            "questionAr": "أفضل سؤال تبدأ بيه بعد تحية اليوزر:",
+            "options": ["Why did you break it?", "How can I help you today?", "Send email later."],
+            "correctIndex": 1,
+            "explanationAr": "How can I help you today? ترحيبية ومهنية."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Mona (Sales)",
+            "partnerLineEn": "Hi IT! I can't open my email on my computer.",
+            "partnerLineAr": "أهلاً IT! مش عارفة أفتح إيميلي على الكمبيوتر.",
+            "options": [
+              { "id": "o1", "textEn": "I can help with that! Is your internet working on other websites?", "textAr": "أساعدك في ده! هل النت شغال على مواقع تانية؟", "register": "natural", "quality": "best", "feedbackAr": "أول خطوة ذكية: عزل هل المشكلة في النت كله ولا الإيميل بس!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Open your computer again.", "textAr": "ترجمة حرفية غلط.", "register": "casual", "quality": "needs_work", "feedbackAr": "الأجهزة بتاخد restart أو turn on مش open.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Mona (Sales)",
+            "partnerLineEn": "Yes, websites open fine—only Outlook asks for my password again.",
+            "partnerLineAr": "أيوة المواقع بتفتح عادي — Outlook بس هو اللي بيطلب الباسورد تاني.",
+            "options": [
+              { "id": "o3", "textEn": "Got it! Let me check your account and send a quick password test.", "textAr": "فهمت! خليني أفحص حسابك وأجرب الباسورد.", "register": "natural", "quality": "best", "feedbackAr": "واضح ومطمئن لليوزر!", "nextNodeId": null },
+              { "id": "o4", "textEn": "You forgot your password.", "textAr": "إنتي نسيتي الباسورد.", "register": "casual", "quality": "needs_work", "feedbackAr": "بلاش تتهم اليوزر؛ افحص الحساب الأول بأدب.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اتدرب بصوتك على افتتاحية مكالمة Help Desk وطلب فحص لمبة الباور وإعادة تشغيل الطابعة.",
+        "rescuePhraseIds": ["sent_14", "sent_15"]
+      },
+      "A2": {
+        "levelSummaryAr": "مستوى A2: طلب سكرين شوت، فحص كابل الشبكة، واستخدام شير سكرين.",
+        "vocabLemmas": ["printer", "cable", "screen", "restart", "confirm"],
+        "essentialExpressions": [
+          { "natural": "Could you share your screen or send a screenshot of the error?", "formal": "Would you mind sharing your screen or forwarding a screenshot of the error message?", "casual": "Mind sharing your screen real quick so I can see the error?", "ar": "ممكن تعمل شير سكرين أو تبعت سكرين شوت للخطأ؟" },
+          { "natural": "Let's check if the Ethernet cable is plugged in tightly.", "formal": "Please verify that the network cable is securely connected.", "casual": "Can you check if the network cable is loose?", "ar": "خلينا نتأكد إن كابل الشبكة راكب كويس." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "User", "roleAr": "موظف من البيت", "en": "Hey IT, my VPN keeps asking for a code and then fails.", "ar": "أهلاً IT، الـ VPN عندي كل شوية يطلب كود وبعدين يفشل." },
+          { "id": "d2", "speaker": "You", "roleAr": "مهندس الدعم", "en": "Let's look into that. Could you send me a screenshot of the exact error message?", "ar": "خلينا نفحص ده. ممكن تبعتلي سكرين شوت من رسالة الخطأ بالظبط؟" },
+          { "id": "d3", "speaker": "User", "roleAr": "موظف من البيت", "en": "Just sent it! It says 'Authentication timed out'.", "ar": "لسه باعتها! مكتوب 'انتهى وقت التحقق'." },
+          { "id": "d4", "speaker": "You", "roleAr": "مهندس الدعم", "en": "Aha! Did you approve the push notification on your phone authenticator app?", "ar": "آه! هل وافقت على إشعار المصادقة على الموبايل؟" },
+          { "id": "d5", "speaker": "User", "roleAr": "موظف من البيت", "en": "Oh! My phone was on silent! Let me try again and confirm.", "ar": "آه! موبايلي كان صامت! هجرب تاني وأأكدلك." }
+        ],
+        "expectedResponses": [
+          { "en": "It connected! Thanks so much for catching that.", "ar": "اتصل خلاص! شكرًا جدًا إنك لقطتها.", "whenAr": "بعد حل مشكلة VPN" },
+          { "en": "Sure, I just sent the screenshot to your chat.", "ar": "أكيد، لسه باعت السكرين شوت في الشات.", "whenAr": "لما تطلب صورة للخطأ" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "The cable is lose.", "right": "The cable is loose.", "whyAr": "loose بدبل o معناها سايب/مهزوز، lose بـ o واحدة معناها يفقد." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام Did you + مصدر للسؤال عن خطوة حصلت",
+          "ruleId": "past_simple_troubleshooting_q",
+          "explanationAr": "لما تسأل اليوزر هل عمل خطوة قبل كده، استخدم Did you + الفعل في المصدر.",
+          "exampleEn": "Did you restart the VPN client after the update?",
+          "exampleAr": "هل عملت ريستارت لبرنامج الـ VPN بعد التحديث؟"
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "تكتب إيه لو كابل الشبكة مهزوز؟",
+            "options": ["The cable is lose.", "The cable is loose.", "The cable is lost."],
+            "correctIndex": 1,
+            "explanationAr": "loose صفة معناها مش مربوط كويس."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار السؤال الصح نحويًا:",
+            "options": ["Did you restarted it?", "Did you restart it?", "You did restart it?"],
+            "correctIndex": 1,
+            "explanationAr": "بعد Did بيجي الفعل في المصدر بدون ed."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Khaled (Finance)",
+            "partnerLineEn": "My office printer shows offline, and I have 20 invoices to print right now!",
+            "partnerLineAr": "طابعة المكتب ظاهرة Offline، وعندي 20 فاتورة لازم أطبعها حالاً!",
+            "options": [
+              { "id": "o1", "textEn": "I understand the urgency—let's check the print queue and confirm if the printer has a network IP.", "textAr": "فاهم استعجالك — خلينا نفحص طابور الطباعة ونتأكد إن الطابعة واخدة IP على الشبكة.", "register": "natural", "quality": "best", "feedbackAr": "تعاطف + خطوة تقنية سريعة!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Calm down, wait your turn.", "textAr": "اهدا واستنى دورك.", "register": "casual", "quality": "needs_work", "feedbackAr": "أسلوب منفر جدًا مع موظف مستعجل!", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Khaled (Finance)",
+            "partnerLineEn": "Okay, I restarted the printer spooler with you and now it prints! Thanks!",
+            "partnerLineAr": "تمام، عملت ريستارت للـ Print Spooler معاك ودلوقتي بتطبع! شكرًا!",
+            "options": [
+              { "id": "o3", "textEn": "Glad to hear it! Can I go ahead and close this ticket?", "textAr": "مبسوط إنها اشتغلت! أقدر أقفل التذكرة خلاص؟", "register": "natural", "quality": "best", "feedbackAr": "إغلاق مثالي ومهذب للتذكرة!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Bye.", "textAr": "باي.", "register": "casual", "quality": "acceptable", "feedbackAr": "دايمًا اسأل قبل إغلاق التذكرة في الدعم الفني.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب 3 جمل تسأل بيهم موظف عن رسالة خطأ الـ VPN وتطلب منه سكرين شوت.",
+        "rescuePhraseIds": ["sent_46", "sent_16"]
+      },
+      "B1": {
+        "levelSummaryAr": "مستوى B1: التوثيق في التذكرة، فحص Active Directory، وتصعيد التذكرة لفريق الشبكات.",
+        "vocabLemmas": ["troubleshoot", "escalate", "resolve", "document", "disconnect"],
+        "essentialExpressions": [
+          { "natural": "I've completed all local checks, so I'm escalating this ticket to our network team.", "formal": "Having ruled out local workstation issues, I am escalating this incident to Tier 2 Networking.", "casual": "Local side is fine—passing this ticket over to the network team.", "ar": "خلصت كل الفحوصات المحلية، فهصعّد التذكرة لفريق الشبكات." },
+          { "natural": "Your account was locked after failed logins—I've verified your ID and unlocked it.", "formal": "Your Active Directory account triggered a lockout policy and has now been unlocked.", "casual": "Your account locked out—just unlocked it for you, go ahead and try now!", "ar": "حسابك اتقفل بعد محاولات دخول غلط — اتأكدت من هويتك وفتحتهولك." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "User", "roleAr": "موظفة", "en": "Hi! My VPN keeps disconnecting every 10 minutes, and now Outlook locked my account.", "ar": "أهلاً! الـ VPN بيفصل كل 10 دقايق، ودلوقتي Outlook قفل حسابي." },
+          { "id": "d2", "speaker": "You", "roleAr": "مهندس الدعم", "en": "Let's fix your account first. After verifying your employee ID, I've unlocked it in Active Directory.", "ar": "خلينا نصلح حسابك الأول. بعد التحقق من رقمك الوظيفي، فتحت الحساب على Active Directory." },
+          { "id": "d3", "speaker": "User", "roleAr": "موظفة", "en": "Thanks! That worked. What about the VPN dropping?", "ar": "شكرًا! فتح خلاص. وبالنسبة لتقطيع الـ VPN؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "مهندس الدعم", "en": "I checked your local client and home Wi-Fi, which are fine. I'll document the logs and escalate this to Tier 2 Networking to check the VPN gateway.", "ar": "فحصت البرنامج على جهازك والواي فاي والاتنين تمام. هوثّق السجلات وأصعّدها لمستوى تاني شبكات يفحصوا بوابة الـ VPN." }
+        ],
+        "expectedResponses": [
+          { "en": "Thank you for explaining everything clearly and keeping me updated!", "ar": "شكرًا إنك شرحت كل حاجة بوضوح وبتتابع معايا!", "whenAr": "لما تشرح سبب التصعيد لليوزر" },
+          { "en": "Great, we received the escalated ticket and logs.", "ar": "ممتاز، استلمنا التذكرة المصعدة والسجلات.", "whenAr": "رد فريق الشبكات" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "I escalated the ticket for Tier 2.", "right": "I escalated the ticket to Tier 2.", "whyAr": "التصعيد بياخد to مش for." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام المبني للمجهول (Passive) في تقارير الدعم الفني",
+          "ruleId": "passive_it_tickets",
+          "explanationAr": "في التذاكر والتقارير بنقول The account was locked / The issue has been resolved عشان نركز على الحالة مش الشخص.",
+          "exampleEn": "The print spooler service was restarted and the queue cleared.",
+          "exampleAr": "تمت إعادة تشغيل خدمة الطباعة وتم مسح الطابور."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "قبل ما تصعّد تذكرة لفريق أعلى (Escalation)، لازم تعمل إيه؟",
+            "options": ["تحولها فاضية فورًا.", "توثّق كل الخطوات والاختبارات اللي عملتها.", "تقول لليوزر يتصرف."],
+            "correctIndex": 1,
+            "explanationAr": "التوثيق يمنع الفريق التاني من إعادة نفس الأسئلة."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار الجملة الصح:",
+            "options": ["Your account locked by system.", "Your account was locked after five attempts.", "Your account has lock."],
+            "correctIndex": 1,
+            "explanationAr": "مبني للمجهول سليم: was locked."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Tier 2 Engineer",
+            "partnerLineEn": "Hey, I got the escalated VPN ticket—what have you ruled out so far?",
+            "partnerLineAr": "أهلاً، وصلتني تذكرة الـ VPN المصعّدة — استبعدت إيه لحد دلوقتي؟",
+            "options": [
+              { "id": "o1", "textEn": "I ruled out local DNS and client version—reinstalled the VPN profile and tested on a 4G hotspot, same drop after 10 minutes. Logs are attached.", "textAr": "استبعدت الـ DNS المحلي وإصدار البرنامج — وعدت التثبيت وجربت على باقة 4G ونفس الفصل بعد 10 دقايق. السجلات مرفقة.", "register": "natural", "quality": "best", "feedbackAr": "ملخص تصعيد نموذجي أي مهندس شبكة يحترمه!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Nothing, user says VPN is bad.", "textAr": "ولاشيء، اليوزر بيقول الـ VPN وحش.", "register": "casual", "quality": "needs_work", "feedbackAr": "التصعيد من غير فحص وتوثيق بيضيّع وقت الفريقين.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Tier 2 Engineer",
+            "partnerLineEn": "Awesome documentation! Found a session timeout setting on the gateway and fixed it. Please confirm with the user.",
+            "partnerLineAr": "توثيق ممتاز! لقينا إعداد فصل الجلسة على البوابة وصلحناه. اتأكد من اليوزر.",
+            "options": [
+              { "id": "o3", "textEn": "Will do—I'll verify with the user for 20 minutes before closing the ticket.", "textAr": "حاضر — هتابع مع اليوزر 20 دقيقة للتأكد قبل ما أقفل التذكرة.", "register": "natural", "quality": "best", "feedbackAr": "التزام رائع بالتأكد قبل الإغلاق!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Closing it right now without asking.", "textAr": "هقفلها دلوقتي من غير ما أسأل.", "register": "casual", "quality": "needs_work", "feedbackAr": "غلط تقفل التذكرة قبل ما اليوزر يأكد إن المشكلة انتهت.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب Incident Note بالإنجليزي من 4 سطور لتذكرة VPN هتصعّدها لفريق الشبكات.",
+        "rescuePhraseIds": ["sent_17", "sent_18"]
+      },
+      "B2": {
+        "levelSummaryAr": "مستوى B2: إدارة عميل غاضب في عطل متكرر، كتابة Incident Report احترافي، وتنسيق المتابعة.",
+        "vocabLemmas": ["acknowledge", "transparent", "implement", "temporary", "criterion"],
+        "essentialExpressions": [
+          { "natural": "I completely understand how frustrating repeated disconnects are—let's apply a reliable workaround while we fix the root cause.", "formal": "I acknowledge the disruption this recurring issue has caused; we are implementing a temporary workaround while addressing the root cause.", "casual": "I totally get how annoying this repeat drop is—here's a solid workaround while we fix it for good.", "ar": "فاهم تمامًا قد إيه التقطيع المتكرر يضايق — خلينا نطبّق حل مؤقت موثوق على ما نعالج السبب الجذري." },
+          { "natural": "Before closing an incident, our criterion is confirming stability across all affected endpoints.", "formal": "Our ticket closure criteria require verified stability across all impacted workstations.", "casual": "We won't close the ticket until every affected user confirms it's rock-solid.", "ar": "معيارنا قبل إغلاق الحادث هو التأكد من الاستقرار على كل الأجهزة المتأثرة." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "VIP User", "roleAr": "مدير مبيعات غاضب", "en": "This is the third time this week our shared printer and VPN failed right before a client demo!", "ar": "دي تالت مرة الأسبوع ده الطابعة والـ VPN يقفوا قبل عرض العميل!" },
+          { "id": "d2", "speaker": "You", "roleAr": "مهندس الدعم", "en": "I completely acknowledge how frustrating that timing is, especially right before a client demo. Let's get you back online in two minutes first.", "ar": "فاهم ومقدّر قد إيه التوقيت ده محبط، خصوصًا قبل عرض للعميل. خلينا نرجعك شغال في دقيقتين الأول." },
+          { "id": "d3", "speaker": "VIP User", "roleAr": "مدير مبيعات غاضب", "en": "Fine, what's the permanent fix so it stops happening?", "ar": "تمام، إيه الحل الدائم عشان الموضوع ده يبطل يتكرر؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "مهندس الدعم", "en": "To be transparent, the print server had an old IP conflict with DHCP. We're assigning a static reserved IP today and reviewing the incident report to make sure it meets our stability criteria.", "ar": "بكل شفافية، سيرفر الطباعة كان فيه تعارض IP قديم مع الـ DHCP. هنخصصله IP ثابت محجوز النهاردة ونراجع تقرير الحادث عشان نضمن استقراره تمامًا." }
+        ],
+        "expectedResponses": [
+          { "en": "Okay, knowing the actual root cause makes me feel much better. Thank you.", "ar": "تمام، معرفة السبب الحقيقي ريحتني كتير. شكرًا.", "whenAr": "لما تشرح السبب والحل الدائم لعميل غاضب" },
+          { "en": "Appreciate you switching me to the backup right before my call!", "ar": "مقدر إنك حولتني على البوابة الاحتياطية قبل مكالمتي مباشرة!", "whenAr": "لما توفر حل سريع وقت الطوارئ" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "This is a good criteria for closing tickets.", "right": "This is a solid criterion for closing tickets.", "whyAr": "المفرد criterion والجمع criteria." }
+        ],
+        "grammarTip": {
+          "titleAr": "التهدئة بالـ Empathy + Action First",
+          "ruleId": "empathy_action_b2",
+          "explanationAr": "في مواقف الغضب، اعترف بالمشاعر الأول (I acknowledge...)، ثم قدّم إجراءً فوريًا، ثم الحل الدائم.",
+          "exampleEn": "I acknowledge the disruption; let's restore access first and then audit the root cause.",
+          "exampleAr": "مقدّر حجم التعطيل؛ خلينا نرجع الوصول الأول وبعدين نفحص السبب الجذري."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "إيه أفضل ترتيب مع مستخدم غاضب في مكالمة دعم؟",
+            "options": ["تبرر إن الغلط من الويندوز.", "تعترف بضيق الموقف -> تحل الحاجة العاجلة -> تشرح الحل الدائم بشفافية.", "تقفل المكالمة."],
+            "correctIndex": 1,
+            "explanationAr": "Empathy + Immediate Unblock + Permanent Prevention."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار المفرد السليم:",
+            "options": ["One criteria", "One criterion", "One criterias"],
+            "correctIndex": 1,
+            "explanationAr": "criterion مفرد وcriteria جمع."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Angry Client",
+            "partnerLineEn": "Why does nobody seem to fix this VPN permanently?!",
+            "partnerLineAr": "ليه محدش عارف يصلح الـ VPN ده بشكل دائم؟!",
+            "options": [
+              { "id": "o1", "textEn": "I hear you—repeated interruptions are unacceptable. Let's switch you to our backup gateway right now, and I'll personally oversee the root-cause audit today.", "textAr": "سامعك وحقك تمامًا — التقطيع المتكرر غير مقبول. هنحولك على البوابة الاحتياطية حالاً، وهتابع شخصيًا فحص السبب الجذري النهاردة.", "register": "formal", "quality": "best", "feedbackAr": "احتواء احترافي للغضب مع خطوة عملية فورية!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "It's your home internet, not us.", "textAr": "ده نت بيتك إنت، مش إحنا.", "register": "casual", "quality": "needs_work", "feedbackAr": "اتهام المستخدم وهو غاضب بيفجّر الموقف.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Angry Client",
+            "partnerLineEn": "Alright, the backup gateway is fast. Will you send me an update once the main one is fixed?",
+            "partnerLineAr": "تمام، البوابة الاحتياطية سريعة. هتبعتلي تحديث لما الأساسية تتصلح؟",
+            "options": [
+              { "id": "o3", "textEn": "Absolutely—I'll email you a brief summary by 4 PM once we confirm stability.", "textAr": "بالتأكيد — هبعتلك ملخص سريع على الإيميل الساعة 4 أول ما نتأكد من الاستقرار.", "register": "formal", "quality": "best", "feedbackAr": "التزام واضح بيبني الثقة من تاني!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Maybe if I have time.", "textAr": "يمكن لو فضيت.", "register": "casual", "quality": "needs_work", "feedbackAr": "مرفوضة تمامًا في خدمة العملاء.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب Incident Report مصغر من 4 سطور يغطي: الأعراض، السبب الجذري، الحل المؤقت، والإجراء الدائم.",
+        "rescuePhraseIds": ["sent_47", "sent_16"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "explaining-network-dns-and-latency",
+    "titleEn": "Networking: Explaining DNS, Latency & Packet Loss",
+    "titleAr": "الشبكات: شرح أعطال الـ DNS والـ Latency وPacket Loss",
+    "category": "networking",
+    "tracks": ["networking", "it_support", "interviews"],
+    "overviewAr": "أقوى اختبار لمهندس الشبكات هو إنك تشرح مشكلة زي DNS أو DHCP أو Packet Loss بالإنجليزي بوضوح — سواء في اجتماع مع زمايلك أو في Technical Interview.",
+    "objectivesAr": [
+      "وصف أعراض الشبكة (Ping شغال بس المواقع واقعة) بدقة",
+      "شرح مفاهيم DNS وDHCP وVLAN وFirewall Rules بسلاسة",
+      "عرض نتائج الفحص والحل المقترح"
+    ],
+    "isFullMultiLevel": true,
+    "availableLevels": ["A1", "A2", "B1", "B2"],
+    "levels": {
+      "A1": {
+        "levelSummaryAr": "مستوى A1: الإبلاغ إن النت بطيء أو فاصل وفحص الراوتر والكابل.",
+        "vocabLemmas": ["internet", "slow", "fast", "check", "cable"],
+        "essentialExpressions": [
+          { "natural": "The internet is very slow in this room.", "formal": "The internet connection in this room is experiencing slowness.", "casual": "Wi-Fi is super slow in here!", "ar": "النت بطيء جدًا في الأوضة دي." },
+          { "natural": "Let's check the router and the cable.", "formal": "Let us inspect the router and network cable.", "casual": "Let's check the router and cable first.", "ar": "خلينا نفحص الراوتر والكابل." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Colleague", "roleAr": "زميل", "en": "Karim, the internet is down again!", "ar": "يا كريم، النت فاصل تاني!" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Okay, let's check. Is the Wi-Fi icon on your screen?", "ar": "تمام، خلينا نفحص. هل علامة الواي فاي ظاهرة على شاشتك؟" },
+          { "id": "d3", "speaker": "Colleague", "roleAr": "زميل", "en": "Yes, it is connected, but websites are very slow.", "ar": "أيوة متصل، بس المواقع بطيئة جدًا." },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Let me check the router and the network cable. Wait two minutes.", "ar": "خليني أشوف الراوتر وكابل الشبكة. استنى دقيقتين." }
+        ],
+        "expectedResponses": [
+          { "en": "Thanks! Let me know when it's fast again.", "ar": "شكرًا! عرفني لما يرجع سريع تاني.", "whenAr": "بعد بدء فحص الشبكة" },
+          { "en": "Yes, the green lights on the router are blinking.", "ar": "أيوة، اللمبات الخضرا في الراوتر بتنور وتطفي.", "whenAr": "لما تسأل عن حالة الراوتر" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "The internet is cut.", "right": "The internet is down.", "whyAr": "النت فاصل بالإنجليزي = The internet is down (مش cut)." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام is down / is slow لوصف حالة الشبكة",
+          "ruleId": "network_status_a1",
+          "explanationAr": "لو مفيش نت قول It is down، ولو شغال ببطء قول It is slow.",
+          "exampleEn": "The main router is down, so we have no internet.",
+          "exampleAr": "الراوتر الرئيسي واقع، فمفيش إنترنت."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "تقول إيه بالإنجليزي لما النت يفصل؟",
+            "options": ["The internet is cut.", "The internet is down.", "The internet is closed."],
+            "correctIndex": 1,
+            "explanationAr": "is down هو التعبير الطبيعي لعطل الشبكة أو السيرفر."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار الوصف السليم:",
+            "options": ["The Wi-Fi is fastly.", "The Wi-Fi is fast.", "The Wi-Fi fast."],
+            "correctIndex": 1,
+            "explanationAr": "fast صفة بدون ly مع is."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Office User",
+            "partnerLineEn": "Hey! My computer has no internet.",
+            "partnerLineAr": "أهلاً! كمبيوتري مفيهوش نت.",
+            "options": [
+              { "id": "o1", "textEn": "Let's check the network cable first. Is the light on?", "textAr": "خلينا نفحص كابل الشبكة الأول. اللمبة منورة؟", "register": "natural", "quality": "best", "feedbackAr": "خطوة فحص أساسية وصياغة واضحة!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "The internet cut from street.", "textAr": "ترجمة حرفية غير طبيعية.", "register": "casual", "quality": "needs_work", "feedbackAr": "قول Maybe the internet is down in the building.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Office User",
+            "partnerLineEn": "Yes, the green light is on.",
+            "partnerLineAr": "أيوة اللمبة الخضرا منورة.",
+            "options": [
+              { "id": "o3", "textEn": "Okay, let's test the router and restart your PC.", "textAr": "تمام، خلينا نفحص الراوتر ونعمل ريستارت للجهاز.", "register": "natural", "quality": "best", "feedbackAr": "ممتاز!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Close PC.", "textAr": "ناقصة جدًا.", "register": "casual", "quality": "needs_work", "feedbackAr": "استخدم restart your PC.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "سجل 3 جمل قصيرة توصف بيهم إن النت فاصل في الدور التاني وإنك بتفحص الراوتر.",
+        "rescuePhraseIds": ["sent_13", "sent_102"]
+      },
+      "A2": {
+        "levelSummaryAr": "مستوى A2: التمييز بين قوة إشارة الواي فاي وتوصيل الإنترنت، وفحص الإعدادات.",
+        "vocabLemmas": ["connect", "signal", "settings", "result", "replace"],
+        "essentialExpressions": [
+          { "natural": "The Wi-Fi signal is strong, but websites won't load.", "formal": "Wireless signal strength is optimal; however, web pages fail to load.", "casual": "Full Wi-Fi bars, yet nothing loads!", "ar": "إشارة الواي فاي قوية، بس المواقع مش بتحمل." },
+          { "natural": "Let's check your network settings and run a quick ping test.", "formal": "Let us inspect your network configuration and verify reachability via ping.", "casual": "Let's check your IP settings and ping Google.", "ar": "خلينا نفحص إعدادات الشبكة ونعمل اختبار ping سريع." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "User", "roleAr": "موظف", "en": "My Wi-Fi signal is full, why can't I open Google?", "ar": "إشارة الواي فاي كاملة عندي، ليه مش عارف أفتح جوجل؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Good question. Being connected to Wi-Fi doesn't always mean DNS is working. Let's open Network Settings.", "ar": "سؤال حلو. إنك متصل بالواي فاي مش معناه دايمًا إن الـ DNS شغال. خلينا نفتح إعدادات الشبكة." },
+          { "id": "d3", "speaker": "User", "roleAr": "موظف", "en": "Okay, what are we looking for?", "ar": "تمام، بندور على إيه؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Let's check the ping test result. Look—we can reach 8.8.8.8, so the problem is DNS settings, not your Wi-Fi!", "ar": "خلينا نشوف نتيجة اختبار الـ Ping. بص — قادرين نوصل لـ 8.8.8.8، فالمشكلة في إعدادات الـ DNS مش في الواي فاي!" }
+        ],
+        "expectedResponses": [
+          { "en": "Oh, that makes sense! Can you update my DNS?", "ar": "آه كده منطقي! تقدر تحدثلي الـ DNS؟", "whenAr": "لما تبسط الفرق بين الواي فاي والـ DNS" },
+          { "en": "Sure, reading the ping result right now.", "ar": "أكيد، بقرا نتيجة الـ Ping دلوقتي.", "whenAr": "أثناء الفحص" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "Connect with the Wi-Fi.", "right": "Connect to the Wi-Fi.", "whyAr": "التوصيل بشبكة بياخد connect to مش with." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام Can vs Can't مع أعراض الشبكة",
+          "ruleId": "can_cant_network",
+          "explanationAr": "استخدم We can ping IP, but we can't open websites عشان توضح العطل بسرعة.",
+          "exampleEn": "Users can connect to Wi-Fi, but they can't reach internal servers.",
+          "exampleAr": "الموظفين عارفين يتصلوا بالواي فاي، بس مش قادرين يوصلوا للسيرفرات الداخلية."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "لو الـ Ping على 8.8.8.8 نجح بس google.com مش بيفتح، غالبًا المشكلة في إيه؟",
+            "options": ["كابل الكهرباء", "الـ DNS", "شاشة اللابتوب"],
+            "correctIndex": 1,
+            "explanationAr": "الـ DNS هو اللي بيترجم أسماء المواقع لـ IPs."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار حرف الجر السليم:",
+            "options": ["Connect to the router", "Connect in the router", "Connect on the router"],
+            "correctIndex": 0,
+            "explanationAr": "connect to."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Colleague",
+            "partnerLineEn": "Hey, I connected to the office Wi-Fi, but I still can't open any website.",
+            "partnerLineAr": "أهلاً، اتصلت بواي فاي المكتب، بس لسه مش عارف أفتح أي موقع.",
+            "options": [
+              { "id": "o1", "textEn": "Let's test pinging 8.8.8.8 first to see if it's a DNS problem.", "textAr": "خلينا نجرب ping على 8.8.8.8 الأول نشوف هل هي مشكلة DNS.", "register": "natural", "quality": "best", "feedbackAr": "خطوة فحص منطقية ومباشرة!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Replace your laptop.", "textAr": "غيّر اللابتوب بتاعك.", "register": "casual", "quality": "needs_work", "feedbackAr": "غير منطقية قبل فحص الشبكة!", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Colleague",
+            "partnerLineEn": "Wait—pinging 8.8.8.8 worked! Why don't domain names load?",
+            "partnerLineAr": "ثانية — الـ Ping على 8.8.8.8 اشتغل! ليه أسماء المواقع مش بتحمل؟",
+            "options": [
+              { "id": "o3", "textEn": "Because our DNS server isn't translating domain names. Let's update your DNS settings.", "textAr": "عشان سيرفر الـ DNS مش بيترجم أسماء المواقع. خلينا نحدّث إعدادات الـ DNS عندك.", "register": "natural", "quality": "best", "feedbackAr": "شرح واضح وبسيط جدًا!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Because Wi-Fi is weak.", "textAr": "عشان الواي فاي ضعيف.", "register": "casual", "quality": "needs_work", "feedbackAr": "الـ ping نجح فالمشكلة مش قوة الواي فاي — المشكلة DNS.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اشرح لزميل غير تقني في 3 جمل بسيطة يعني إيه DNS ليه لما يقع المواقع بتقف.",
+        "rescuePhraseIds": ["sent_19", "sent_13"]
+      },
+      "B1": {
+        "levelSummaryAr": "مستوى B1: استخدام مصطلحات المهندسين (DNS, DHCP, VLAN, Latency, Firewall, Packet Loss) في تشخيص فعلي.",
+        "vocabLemmas": ["latency", "firewall", "assign", "isolate", "diagnose"],
+        "essentialExpressions": [
+          { "natural": "We can ping external IPs, which means it's a DNS resolution issue rather than an ISP outage.", "formal": "Reachability via IP succeeds while hostname resolution fails, indicating a DNS fault.", "casual": "The line itself is fine—DNS just isn't resolving names.", "ar": "بنقدر نوصل لـ IPs خارجية، وده معناه المشكلة في ترجمة الـ DNS مش في خط الإنترنت." },
+          { "natural": "Users on the second floor are experiencing high latency and 10% packet loss.", "formal": "Telemetry indicates elevated latency and 10% packet loss on the second-floor VLAN.", "casual": "Floor 2 is lagging badly—we're seeing 10% packet loss.", "ar": "الموظفين في الدور التاني عندهم تأخير عالي وفقدان 10% من الحزم." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Network Lead", "roleAr": "مهندس الشبكات الأقدم", "en": "Walk me through the second-floor slowdown ticket.", "ar": "احكيلي تفاصيل تذكرة بطء الدور التاني." },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "First, I isolated whether it affected one user or the whole subnet. Everyone on VLAN 20 had high latency and about 10% packet loss.", "ar": "أولاً، عزلت المشكلة عشان أعرف هي عند يوزر واحد ولا الـ Subnet كله. الكل على VLAN 20 كان عنده تأخير عالي وحوالي 10% Packet Loss." },
+          { "id": "d3", "speaker": "Network Lead", "roleAr": "مهندس الشبكات الأقدم", "en": "Nice isolation. Did you check DHCP and firewall rules?", "ar": "عزل ممتاز. فحصت الـ DHCP وقواعد الفايروول؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Yes, DHCP assigned valid IPs and firewall rules were unchanged. When I analyzed the switch uplink, I spotted interface errors from a faulty SFP cable.", "ar": "أيوة، الـ DHCP وزع IPs سليمة وقواعد الفايروول متغيرتش. لما حللت مدخل الـ Uplink على السويتش، لقيت أخطاء من كابل بايظ." }
+        ],
+        "expectedResponses": [
+          { "en": "Textbook troubleshooting! Great job narrowing down the root cause.", "ar": "تشخيص نموذجي! عاش جدًا في الوصول للسبب الجذري.", "whenAr": "لما تشرح خطوات العزل من الطبقة الفيزيائية لفوق" },
+          { "en": "Did anyone else on VLAN 20 report packet drops?", "ar": "هل حد تاني على VLAN 20 بلّغ عن سقوط حزم؟", "whenAr": "سؤال متابعة من قائد الفريق" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "The firewall doesn't allow to pass traffic.", "right": "The firewall doesn't allow traffic on port 443.", "whyAr": "allow + المفعول مباشرة أو allow + شخص + to + فعل." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام Which means لتفسير دلالات الاختبار",
+          "ruleId": "which_means_diagnostic",
+          "explanationAr": "اربط نتيجة الفحص بالاستنتاج باستخدام `, which means...` عشان شرحك يبان منطقي ومترابط.",
+          "exampleEn": "The PC pulled a 169.254 IP, which means it couldn't reach the DHCP server.",
+          "exampleAr": "الجهاز خد 169.254، وده معناه إنه موصلش لسيرفر الـ DHCP."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "إيه معنى حصول الجهاز على عنوان 169.254.x.x (APIPA)؟",
+            "options": ["النت سريع جدًا", "الجهاز فشل يوصل لسيرفر الـ DHCP", "الفايروول بيمنع HTTPS"],
+            "correctIndex": 1,
+            "explanationAr": "169.254 معناها مفيش رد من DHCP."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار الجملة الأوضح تقنيًا:",
+            "options": ["Ping fails, bad.", "We can ping external IPs, which means it's a DNS issue.", "Internet is cut because DNS."],
+            "correctIndex": 1,
+            "explanationAr": "ربط النتيجة بالاستنتاج بـ which means احترافي جدًا."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Interviewer",
+            "partnerLineEn": "A branch user says 'My PC connects to Wi-Fi, gets a 169.254 IP, and can't browse.' How do you explain that?",
+            "partnerLineAr": "موظف بيقولك اللابتوب متصل واي فاي بس واخد IP 169.254 ومفيش تصفح. تشرح ده إزاي؟",
+            "options": [
+              { "id": "o1", "textEn": "A 169.254 address means DHCP failed to assign an IP—I'd check the VLAN port and DHCP relay next.", "textAr": "عنوان 169.254 معناه إن الـ DHCP مقدرش يوزع IP — هفحص بورت الـ VLAN والـ DHCP relay بعد كده.", "register": "natural", "quality": "best", "feedbackAr": "تشخيص دقيق جدًا وواضح!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "It means DNS is down.", "textAr": "تشخيص غير دقيق.", "register": "casual", "quality": "needs_work", "feedbackAr": "169.254 مشكلة DHCP (عنوان IP)، مش DNS.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Interviewer",
+            "partnerLineEn": "Nice! What if they DO get a valid IP, ping 8.8.8.8 works, but google.com fails?",
+            "partnerLineAr": "جميل! طب لو خد IP سليم والـ ping على 8.8.8.8 اشتغل بس google.com مش بيفتح؟",
+            "options": [
+              { "id": "o3", "textEn": "That isolates it to DNS resolution—I'd check the configured DNS server and test with nslookup.", "textAr": "ده بيحصر المشكلة في ترجمة الـ DNS — هراجع سيرفر الـ DNS المضبوط وأجرب بأمر nslookup.", "register": "natural", "quality": "best", "feedbackAr": "إجابة ممتازة ومرتبطة بأداة الفحص الصح!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Replace the Ethernet cable.", "textAr": "غيّر كابل الشبكة.", "register": "casual", "quality": "needs_work", "feedbackAr": "ما دام الـ ping على 8.8.8.8 اشتغل فالكابل سليم!", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "سجل 4 جمل تشرح فيهم الفرق العملي بين عطل الـ DHCP وعطل الـ DNS في مقابلة Network Engineer.",
+        "rescuePhraseIds": ["sent_19", "sent_69"]
+      },
+      "B2": {
+        "levelSummaryAr": "مستوى B2: عرض أداء الشبكة المعماري (Throughput, Bottleneck, Redundancy, Failover) وتوصيات التطوير.",
+        "vocabLemmas": ["throughput", "bottleneck", "redundancy", "resilient", "threshold"],
+        "essentialExpressions": [
+          { "natural": "Despite having 1 Gbps bandwidth, actual throughput dropped due to a switch bottleneck.", "formal": "Although nominal bandwidth is 1 Gbps, effective throughput degraded because of an upstream bottleneck.", "casual": "The line says 1 Gig on paper, but a bottleneck on the old switch throttled real throughput.", "ar": "رغم إن سعة الخط 1 جيجا، معدل النقل الفعلي قل بسبب اختناق عند السويتش." },
+          { "natural": "Adding a secondary ISP link eliminates our single point of failure and makes the network resilient.", "formal": "Deploying dual-ISP redundancy eliminates the single point of failure and improves resilience.", "casual": "A second ISP line means one cut cable won't take the whole office offline.", "ar": "إضافة خط إنترنت تاني بيلغي نقطة الفشل الواحدة وبيخلي الشبكة مرنة." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "IT Director", "roleAr": "مدير البنية التحتية", "en": "Why did video calls still lag yesterday after we upgraded our ISP bandwidth?", "ar": "ليه مكالمات الفيديو فضلت تقطع إمبارح بعد ما زودنا سرعة خط الإنترنت؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Great question. Higher ISP bandwidth helps, yet actual throughput hit a bottleneck at the old distribution switch.", "ar": "سؤال مهم. زيادة سرعة خط النت بتساعد، بس معدل النقل الفعلي اصطدم باختناق عند سويتش التوزيع القديم." },
+          { "id": "d3", "speaker": "IT Director", "roleAr": "مدير البنية التحتية", "en": "What threshold triggered the alerts?", "ar": "إيه الحد اللي طلّع التنبيهات؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Uplink utilization crossed our 85% alert threshold and packet drops spiked. Replacing that switch and adding QoS rules for voice traffic will resolve it and keep the topology resilient.", "ar": "استهلاك الـ Uplink عدّى حد التنبيه 85% وفقدان الحزم ارتفع. استبدال السويتش ده وتطبيق قواعد QoS لترافيك المكالمات هيحل المشكلة ويحافظ على استقرار الشبكة." }
+        ],
+        "expectedResponses": [
+          { "en": "Clear, data-backed recommendation. Send over the switch spec and cost.", "ar": "توصية واضحة ومبنية على أرقام. ابعتلي مواصفات السويتش والتكلفة.", "whenAr": "بعد عرض تحليل B2 مدعوم بالأرقام" },
+          { "en": "What downtime window would we need to swap the switch?", "ar": "هنحتاج وقت توقف قد إيه عشان نبدّل السويتش؟", "whenAr": "سؤال تخطيط من الإدارة" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "Although we upgraded the line, but throughput stayed low.", "right": "Although we upgraded the line, throughput stayed low.", "whyAr": "ممنوع تدمج Although وbut مع بعض في نفس الجملة!" }
+        ],
+        "grammarTip": {
+          "titleAr": "الفرق بين Bandwidth وThroughput في الشرح التقني",
+          "ruleId": "although_no_but_b2",
+          "explanationAr": "افتكر دايمًا: جملة Although / Despite ميجيش في نصها التاني but أبدًا.",
+          "exampleEn": "Although bandwidth increased, latency remained high.",
+          "exampleAr": "رغم زيادة عرض النطاق، التأخير فضل عالي."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "اختار الجملة السليمة نحويًا:",
+            "options": ["Although bandwidth is high, but latency is bad.", "Although bandwidth is high, throughput dropped due to packet loss.", "Despite bandwidth is high, throughput dropped."],
+            "correctIndex": 1,
+            "explanationAr": "Although + جملة كاملة وبدون but في الجزء التاني."
+          },
+          {
+            "id": "q2",
+            "questionAr": "ليه نضيف خط ISP تاني في الشبكة؟",
+            "options": ["Redundancy (لتجنب نقطة فشل واحدة)", "عشان نزيد الـ Latency", "عشان نقفل الـ DNS"],
+            "correctIndex": 0,
+            "explanationAr": "Redundancy بتضمن استمرارية الشغل لو خط وقع."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "IT Manager",
+            "partnerLineEn": "Should we spend budget on faster internet or a second backup ISP line?",
+            "partnerLineAr": "نصرف الميزانية على سرعة نت أعلى ولا على خط إنترنت احتياطي تاني؟",
+            "options": [
+              { "id": "o1", "textEn": "If uptime is our top priority, investing in redundancy eliminates our single point of failure; otherwise, a single faster line still risks full outages.", "textAr": "لو استمرار الخدمة هو أولويتنا، الاستثمار في خط احتياطي بيلغي نقطة الفشل الواحدة؛ وإلا فخط أسرع لوحده لسه معرض للانقطاع الكامل.", "register": "formal", "quality": "best", "feedbackAr": "تحليل معماري متوازن ومقنع للإدارة!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Buy the fastest line always.", "textAr": "اشتروا أسرع خط دايمًا.", "register": "casual", "quality": "needs_work", "feedbackAr": "السرعة من غير خط احتياطي مش بتحمي من الانقطاع.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "IT Manager",
+            "partnerLineEn": "Agreed. How will we know if the new failover works properly?",
+            "partnerLineAr": "متفقين. هنعرف إزاي إن التحويل الاحتياطي الجديد شغال صح؟",
+            "options": [
+              { "id": "o3", "textEn": "We'll schedule an off-hours failover test and verify packet loss stays below our threshold during switchover.", "textAr": "هنجدول اختبار تحويل بره ساعات العمل ونتأكد إن فقدان الحزم أقل من الحد المسموح وقت التبديل.", "register": "formal", "quality": "best", "feedbackAr": "إجابة مهندس محترف 100%!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Wait until the main line breaks.", "textAr": "نستنى لما الخط الرئيسي يقطع.", "register": "casual", "quality": "needs_work", "feedbackAr": "محدش بيستنى الكارثة عشان يختبر الباك أب!", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب توصية B2 من 4 جمل تشرح فيها لمديرك ليه الشبكة محتاجة Redundancy مش بس سرعة أعلى.",
+        "rescuePhraseIds": ["sent_20", "sent_103"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "explaining-security-vulnerability",
+    "titleEn": "Cybersecurity: Explaining a Security Finding Clearly",
+    "titleAr": "الأمن السيبراني: شرح ثغرة أمنية لفريق تقني ولغير التقنيين",
+    "category": "cybersecurity",
+    "tracks": ["cybersecurity", "work", "interviews"],
+    "overviewAr": "أصعب مهارة عند محلل الأمان أو الـ Pentester هي إنه يشرح نفس الثغرة بطريقتين: لغة واضحة ومقنعة للمدير غير التقني، وتفاصيل دقيقة للمطورين. هنا هتتقن الاتنين من A1 لـ B2.",
+    "objectivesAr": [
+      "تبسيط مفاهيم الثغرات وخطر تسريب البيانات بلغة واضحة (In plain English)",
+      "التمييز الدقيق بين Authentication وAuthorization",
+      "عرض التوصية الأمنية العملية (Remediation) في تقارير ومقابلات الشغل"
+    ],
+    "isFullMultiLevel": true,
+    "availableLevels": ["A1", "A2", "B1", "B2"],
+    "levels": {
+      "A1": {
+        "levelSummaryAr": "مستوى A1: تحذير بسيط وواضح عن باسورد ضعيف أو رابط مشبوه وحماية الحساب.",
+        "vocabLemmas": ["password", "check", "protect", "email", "open"],
+        "essentialExpressions": [
+          { "natural": "Do not open links from unknown emails.", "formal": "Please avoid opening links from unrecognized email senders.", "casual": "Don't click weird links in random emails!", "ar": "ما تفتحش روابط من إيميلات مجهولة." },
+          { "natural": "We need a strong password to protect your account.", "formal": "A strong password is required to protect your account.", "casual": "Use a tough password to keep your account safe.", "ar": "محتاجين باسورد قوي عشان نحمي حسابك." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Employee", "roleAr": "موظف", "en": "Hi! I got a strange email asking for my password.", "ar": "أهلاً! جالي إيميل غريب بيطلب مني الباسورد." },
+          { "id": "d2", "speaker": "You", "roleAr": "محلل الأمان", "en": "Good catch! Do not open the link and do not reply.", "ar": "برافو إنك انتبهت! ما تفتحش الرابط وما تردش عليه." },
+          { "id": "d3", "speaker": "Employee", "roleAr": "موظف", "en": "Is my computer safe?", "ar": "هل كمبيوتري بأمان؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "محلل الأمان", "en": "Yes, because you didn't click it. Forward the email to security so we can block the sender.", "ar": "أيوة، عشان مدوستش عليه. ابعت الإيميل لفريق الأمان عشان نحظر المرسل." }
+        ],
+        "expectedResponses": [
+          { "en": "Okay, forwarding it to security now. Thanks!", "ar": "تمام، ببعته لفريق الأمان دلوقتي. شكرًا!", "whenAr": "بعد تحذير موظف من إيميل تصيد" },
+          { "en": "Good thing I asked you before clicking!", "ar": "كويس إني سألتك قبل ما أدوس!", "whenAr": "شكر الموظف" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "Protect from hackers.", "right": "Protect your account from hackers.", "whyAr": "الفعل protect لازم ياخد الشيء اللي بتحميه بعده مباشرة." }
+        ],
+        "grammarTip": {
+          "titleAr": "صيغة النهي والتحذير الواضح (Do not + مصدر)",
+          "ruleId": "imperative_security_a1",
+          "explanationAr": "للتحذير الأمني الواضح استخدم Don't + مصدر زي Don't share / Don't click.",
+          "exampleEn": "Never share your password with anyone.",
+          "exampleAr": "أبدًا ما تشاركش الباسورد بتاعك مع حد."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "اختار الجملة السليمة:",
+            "options": ["Protect from viruses.", "Protect your laptop from viruses.", "Protect to laptop."],
+            "correctIndex": 1,
+            "explanationAr": "protect + الشيء المحمي + from."
+          },
+          {
+            "id": "q2",
+            "questionAr": "لما موظف يستلم إيميل مشبوه ومداسش على الرابط:",
+            "options": ["يمسح الويندوز فورًا.", "ما يضغطش على الرابط ويبعت الإيميل لفريق الأمان.", "يرد على المرسل يشتمه."],
+            "correctIndex": 1,
+            "explanationAr": "عدم الضغط + التبليغ لفريق الأمان."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Accountant",
+            "partnerLineEn": "Hey, I use '123456' as my password so I don't forget it. Is that okay?",
+            "partnerLineAr": "بقولك، بستخدم 123456 كباسورد عشان منساهوش. عادي؟",
+            "options": [
+              { "id": "o1", "textEn": "No, that's risky! Please change it to a strong password to protect company data.", "textAr": "لأ ده خطر! لو سمحت غيره لباسورد قوي عشان نحمي بيانات الشركة.", "register": "natural", "quality": "best", "feedbackAr": "تحذير لطيف وواضح ومباشر!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Bad password, stupid.", "textAr": "أسلوب جارح غير مقبول.", "register": "casual", "quality": "needs_work", "feedbackAr": "ما تغلطش في الموظف — اشرح الخطر بهدوء.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Accountant",
+            "partnerLineEn": "Okay, how can I make it strong and easy to remember?",
+            "partnerLineAr": "تمام، إزاي أعمله قوي وسهل أفتكره؟",
+            "options": [
+              { "id": "o3", "textEn": "Use a long phrase with letters and numbers, and turn on two-step verification.", "textAr": "استخدم جملة طويلة بحروف وأرقام، وشغّل التحقق بخطوتين.", "register": "natural", "quality": "best", "feedbackAr": "نصيحة أمنية بسيطة وعملية!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Write it on your monitor.", "textAr": "اكتبه على الشاشة.", "register": "casual", "quality": "needs_work", "feedbackAr": "كتابة الباسورد على الشاشة خطأ أمني خطير!", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب 3 نصائح أمان بسيطة بالإنجليزي لموظف جديد عشان يحمي إيميله وحسابه.",
+        "rescuePhraseIds": ["sent_21", "sent_89"]
+      },
+      "A2": {
+        "levelSummaryAr": "مستوى A2: تحذير من الـ Phishing وتفعيل MFA وتوضيح خطورة فتح المرفقات المجهولة.",
+        "vocabLemmas": ["warn", "account", "login", "backup", "download"],
+        "essentialExpressions": [
+          { "natural": "We noticed a suspicious login attempt from an unknown location.", "formal": "Our system detected an unusual login attempt from an unrecognized IP address.", "casual": "Someone tried logging into your account from a weird location.", "ar": "لاحظنا محاولة تسجيل دخول مشبوهة من مكان غير معروف." },
+          { "natural": "Don't download attachments from unknown senders, and keep regular backups.", "formal": "Avoid downloading attachments from unverified senders and maintain regular backups.", "casual": "Never open sketchy attachments, and always back up your files.", "ar": "ما تنزلش مرفقات من ناس متعرفهاش، وخد نسخ احتياطية بانتظام." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Manager", "roleAr": "مدير غير تقني", "en": "Why did we get a security warning on the HR account?", "ar": "ليه جالنا تحذير أمان على حساب الـ HR؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "محلل الأمان", "en": "Someone tried to log in five times with wrong passwords. Thankfully, the account locked automatically.", "ar": "حد حاول يدخل خمس مرات بباسوردات غلط. لحسن الحظ الحساب اتقفل تلقائيًا." },
+          { "id": "d3", "speaker": "Manager", "roleAr": "مدير غير تقني", "en": "What should we do now to protect it?", "ar": "نعمل إيه دلوقتي عشان نحميه؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "محلل الأمان", "en": "We should change the password, enable two-factor authentication, and warn the HR team about phishing emails.", "ar": "لازم نغيّر الباسورد، نفعل المصادقة الثنائية، وننبه فريق الـ HR من إيميلات التصيد." }
+        ],
+        "expectedResponses": [
+          { "en": "Got it, let's enable MFA for the whole department today.", "ar": "فهمت، خلينا نفعل الـ MFA للقسم كله النهاردة.", "whenAr": "لما تشرح خطوات الحماية ببساطة" },
+          { "en": "Can you share a one-page phishing checklist with staff?", "ar": "تقدر تبعت صفحة إرشادات سريعة للتصيد للموظفين؟", "whenAr": "طلب توعية للفريق" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "I can't login to my account.", "right": "I can't log in to my account.", "whyAr": "الفعل بمسافة: log in، الاسم بدون مسافة: login screen." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام Should لإعطاء توصيات أمان",
+          "ruleId": "should_recommendations",
+          "explanationAr": "استخدم We should + مصدر لتقديم نصيحة عملية واضحة للموظفين والإدارة.",
+          "exampleEn": "We should back up important files before the system update.",
+          "exampleAr": "المفروض ناخد نسخة احتياطية للملفات المهمة قبل تحديث النظام."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "اختار الفعل الصحيح:",
+            "options": ["Please login here.", "Please log in here.", "Please log into here."],
+            "correctIndex": 1,
+            "explanationAr": "الفعل هو log in بمسافة."
+          },
+          {
+            "id": "q2",
+            "questionAr": "أفضل تصرف لو شفت محاولة دخول مشبوهة على حساب مهم:",
+            "options": ["تغير الباسورد وتفعل MFA.", "تستنى تشوف إيه اللي هيحصل.", "تبعت الباسورد على الواتساب."],
+            "correctIndex": 0,
+            "explanationAr": "تغيير الباسورد + تفعيل MFA هما أول إجراء وقائي."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Office Manager",
+            "partnerLineEn": "One of our staff downloaded a ZIP file from a fake shipping email—what do we do first?",
+            "partnerLineAr": "واحد من الموظفين نزّل ملف ZIP من إيميل شحن مزيف — نعمل إيه الأول؟",
+            "options": [
+              { "id": "o1", "textEn": "Disconnect the laptop from the Wi-Fi immediately so nothing spreads, then bring it to IT for a scan.", "textAr": "افصل اللابتوب عن الواي فاي فورًا عشان حاجة متنتشرش، وبعدين هاته للـ IT نفحصه.", "register": "natural", "quality": "best", "feedbackAr": "استجابة سريعة وعزل سليم!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Open the ZIP file to see what's inside.", "textAr": "افتح الملف شوف جواه إيه.", "register": "casual", "quality": "needs_work", "feedbackAr": "أخطر غلطة! فتح الملف بيشغّل البرمجية الخبيثة.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Office Manager",
+            "partnerLineEn": "Done! Should they also change their passwords?",
+            "partnerLineAr": "اتعمل! يغير باسورداته كمان؟",
+            "options": [
+              { "id": "o3", "textEn": "Yes, from another clean device, and enable two-factor authentication.", "textAr": "أيوة، من جهاز تاني سليم، ويفعّل المصادقة الثنائية.", "register": "natural", "quality": "best", "feedbackAr": "نقطة مهمة جدًا: من جهاز سليم!", "nextNodeId": null },
+              { "id": "o4", "textEn": "No need if antivirus is installed.", "textAr": "مفيش داعي ما دام فيه أنتي فيروس.", "register": "casual", "quality": "needs_work", "feedbackAr": "تغيير الباسورد ضروري للاحتياط.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب تنبيه أمان من 3 جمل لتحذير الموظفين من إيميلات التصيد باستخدام warn وattachments وMFA.",
+        "rescuePhraseIds": ["sent_21", "sent_22"]
+      },
+      "B1": {
+        "levelSummaryAr": "مستوى B1: شرح ثغرة (زي IDOR أو Broken Auth) بلغة واضحة للمدير وبالمصطلحات الدقيقة للفريق التقني.",
+        "vocabLemmas": ["vulnerability", "authenticate", "exposure", "isolate", "prevent"],
+        "essentialExpressions": [
+          { "natural": "In plain English, this bug lets an attacker view another customer's private data.", "formal": "From a business perspective, this access-control vulnerability exposes private customer records.", "casual": "Basically, anyone with a modified link could peek at someone else's account.", "ar": "ببساطة كده، الخطأ ده بيسمح لأي مهاجم يشوف بيانات عميل تاني الخاصة." },
+          { "natural": "Authentication checks who you are; authorization checks what you're allowed to access.", "formal": "Authentication verifies user identity, whereas authorization enforces access permissions.", "casual": "AuthN is proving who you are; AuthZ is checking what you're allowed to touch.", "ar": "المصادقة بتتأكد إنت مين؛ الصلاحية بتتأكد مسموحلك توصل لإيه." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Product Owner", "roleAr": "مدير المنتج (غير تقني)", "en": "You marked this API bug as high severity—what does 'IDOR' actually mean for our business?", "ar": "إنت علّمت خطأ الـ API ده كخطورة عالية — كلمة IDOR دي معناها إيه عمليًا لشغلنا؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "محلل الأمان", "en": "In plain English, once logged in, a user can change the order number in the URL and see another customer's invoice.", "ar": "ببساطة، لما حد يسجل دخول، يقدر يغير رقم الطلب في الرابط ويشوف فاتورة عميل تاني." },
+          { "id": "d3", "speaker": "Product Owner", "roleAr": "مدير المنتج (غير تقني)", "en": "Whoa, that's a real privacy exposure! How do the developers prevent it?", "ar": "يا ساتر، ده انكشاف بيانات حقيقي! المطورين يمنعوه إزاي؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "محلل الأمان", "en": "They just need an authorization check on the server verifying that the logged-in user owns that order ID before returning it.", "ar": "محتاجين بس فحص صلاحيات على السيرفر يتأكد إن المستخدم المسجل حالياً هو صاحب رقم الطلب قبل ما يرجّع البيانات." }
+        ],
+        "expectedResponses": [
+          { "en": "Super clear explanation—creating a P1 ticket for the backend team now.", "ar": "شرح واضح جدًا — هفتح تذكرة أولوية قصوى لفريق الباك إند حالاً.", "whenAr": "لما تشرح ثغرة ويب بدون تعقيد" },
+          { "en": "Got it, we'll add server-side ownership validation right away.", "ar": "وصلت، هنضيف فحص الملكية على السيرفر حالاً.", "whenAr": "رد المطور" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "The server doesn't check authentication (meaning permissions).", "right": "The server doesn't check object-level authorization.", "whyAr": "المستخدم بالفعل مسجل دخول (authenticated)، المشكلة إنه وصل لحاجة مش من صلاحيته (authorization)." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام Whereas للمقارنة الدقيقة بين مفهومين",
+          "ruleId": "whereas_comparison_b1",
+          "explanationAr": "استخدم whereas لما تشرح الفرق بين مصطلحين قريبين زي Authentication وAuthorization.",
+          "exampleEn": "Authentication verifies identity, whereas authorization verifies permissions.",
+          "exampleAr": "المصادقة بتتحقق من الهوية، بينما التفويض بيتحقق من الصلاحيات."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "أيهما يصف ثغرة IDOR / BOLA بدقة؟",
+            "options": ["مشكلة في الألوان.", "مستخدم مسجل دخول يقدر يوصل لبيانات غيره بتغيير رقم أو معرف في الطلب.", "انقطاع الواي فاي."],
+            "correctIndex": 1,
+            "explanationAr": "IDOR ثغرة في فحص الصلاحيات (Authorization)."
+          },
+          {
+            "id": "q2",
+            "questionAr": "إزاي تبسّط ثغرة لمدير غير تقني؟",
+            "options": ["تقرأله كود SQL.", "تستخدم 'In plain English' وتشرح الأثر الحقيقي على العميل والبيانات.", "تقوله دور عليها على جوجل."],
+            "correctIndex": 1,
+            "explanationAr": "شرح الأثر على المستخدم والبيانات هو اللي يخلي الإدارة تتحرك بسرعة."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Backend Dev",
+            "partnerLineEn": "Hey, I looked at your report—why does this endpoint fail if the user is already authenticated with a valid JWT?",
+            "partnerLineAr": "أهلاً، بصيت على تقريرك — ليه الرابط ده فيه مشكلة ما دام المستخدم معاه JWT سليم أصلاً؟",
+            "options": [
+              { "id": "o1", "textEn": "Because authentication only proves who they are, whereas authorization must check whether they own that specific invoice ID.", "textAr": "لأن الـ Authentication بيثبت هويته بس، بينما الـ Authorization لازم يتأكد إنه يملك رقم الفاتورة ده تحديدًا.", "register": "natural", "quality": "best", "feedbackAr": "التمييز الدقيق اللي أي مطور هيفهمه فورًا!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Because JWT is broken.", "textAr": "تشخيص غلط ومش دقيق.", "register": "casual", "quality": "needs_work", "feedbackAr": "الـ JWT سليم في إثبات الهوية؛ النقص في فحص الملكية.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Backend Dev",
+            "partnerLineEn": "Oh, got it! So I should filter the database query by `userId = currentUser.id`?",
+            "partnerLineAr": "آه فهمت! يعني أفلتر استعلام قاعدة البيانات بـ `userId = currentUser.id`؟",
+            "options": [
+              { "id": "o3", "textEn": "Exactly—and add a unit test that tries accessing another user's ID to prevent regression.", "textAr": "بالظبط — وضيف اختبار آلي يحاول يوصل لرقم مستخدم تاني عشان نمنع رجوعها مستقبلاً.", "register": "natural", "quality": "best", "feedbackAr": "توصية كاملة واحترافية!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Just hide the ID in the frontend.", "textAr": "اخفي الرقم في الفرونت إند بس.", "register": "casual", "quality": "needs_work", "feedbackAr": "الاعتماد على الـ Frontend لا يحمي الـ API أبدًا!", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اشرح نفس ثغرة الـ IDOR في جملتين: جملة لمدير غير تقني، وجملة لمطور Backend.",
+        "rescuePhraseIds": ["sent_72", "sent_73"]
+      },
+      "B2": {
+        "levelSummaryAr": "مستوى B2: عرض تقرير ثغرات شامل (Risk Assessment, Compliance, Remediation, SOC Triage).",
+        "vocabLemmas": ["mitigate", "remediate", "authorization", "implication", "comprehensive"],
+        "essentialExpressions": [
+          { "natural": "From a compliance and business-risk perspective, broken authorization carries severe implications.", "formal": "Evaluating the finding from a compliance and risk perspective reveals significant exposure implications.", "casual": "Looking at the bigger picture, broken access control is a major compliance and trust risk.", "ar": "من منظور الالتزام بالمعايير ومخاطر الشغل، كسر الصلاحيات له تبعات خطيرة." },
+          { "natural": "We prioritized remediating the critical endpoints first while deploying WAF rules to mitigate immediate exploitation.", "formal": "We prioritized remediation of critical endpoints while implementing temporary WAF rules to mitigate exploitation risk.", "casual": "We patched the critical endpoints first and put WAF rules in front as an immediate shield.", "ar": "ادينا أولوية لمعالجة النقط الحرجة الأول بينما فعلنا قواعد WAF لتقليل خطر الاستغلال فورًا." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "CISO", "roleAr": "مدير أمن المعلومات", "en": "Give me the executive summary on yesterday's penetration test findings and SIEM triage.", "ar": "اديني الملخص التنفيذي لنتائج اختبار الاختراق وتحليل تنبيهات الـ SIEM بتاع امبارح." },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Sure. We delivered a comprehensive report with two high-severity findings: one broken object-level authorization flaw in the billing API, and one overly permissive firewall rule.", "ar": "أكيد. سلمنا تقرير شامل فيه نتيجتين عاليتي الخطورة: ثغرة صلاحيات على مستوى الكائنات في API الفواتير، وقاعدة فايروول مفتوحة زيادة." },
+          { "id": "d3", "speaker": "CISO", "roleAr": "مدير أمن المعلومات", "en": "What are the immediate implications, and what's the remediation status?", "ar": "إيه التبعات الفورية، وإيه حالة المعالجة دلوقتي؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Both could have caused unauthorized data exposure and compliance gaps. We already mitigated immediate risk via rate limiting and scoped firewall rules, and full backend remediation ships by 6 PM today.", "ar": "الاتنين كانوا ممكن يسببوا انكشاف بيانات وفجوات في الالتزام بالمعايير. بالفعل خففنا الخطر الفوري بتحديد المعدل وتضييق قواعد الفايروول، والمعالجة الكاملة في الباك إند هتنزل الساعة 6 النهاردة." }
+        ],
+        "expectedResponses": [
+          { "en": "Crisp, thorough, and risk-focused. Great briefing!", "ar": "مختصر، شامل، ومركز على المخاطر. عرض ممتاز!", "whenAr": "بعد عرض ملخص B2 تنفيذي" },
+          { "en": "Do we have any compliance reporting obligations if no data leaked?", "ar": "هل علينا التزام تبليغ رسمي لو مفيش بيانات اتسربت فعليًا؟", "whenAr": "سؤال إدارة المخاطر" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "The finding has no big affect on compliance.", "right": "The finding has significant implications for compliance.", "whyAr": "affect فعل مش اسم؛ الاسم هو effect أو implications." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام Could have + التصريف التالت للتحليل الأمني",
+          "ruleId": "modal_perfect_risk_b2",
+          "explanationAr": "لوصف خطر محتمل كان ممكن يحصل لولا سرعة التصرف: could have caused / would have exposed.",
+          "exampleEn": "Leaving that debug endpoint open could have exposed session tokens.",
+          "exampleAr": "ترك نقطة الاختبار دي مفتوحة كان ممكن يكشف رموز الجلسات."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "إيه الفرق بين Mitigate وRemediate في لغة الأمن السيبراني؟",
+            "options": ["نفس المعنى بالظبط.", "Mitigate تقليل الخطر أو أثره مؤقتًا (زي WAF)؛ Remediate إصلاح السبب من جذوره.", "Remediate يعني تجاهل التنبيه."],
+            "correctIndex": 1,
+            "explanationAr": "التمييز ده من علامات لغة الـ B2 الاحترافية في السايبر."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار الجملة السليمة:",
+            "options": ["It could have caused a breach.", "It could caused a breach.", "It could has caused a breach."],
+            "correctIndex": 0,
+            "explanationAr": "could + have + past participle."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "SOC Manager",
+            "partnerLineEn": "We got 40 brute-force alerts on the admin portal overnight—was it a real breach or noise?",
+            "partnerLineAr": "وصلنا 40 تنبيه تخمين باسورد على لوحة الأدمن بالليل — ده كان اختراق حقيقي ولا مجرد فحص عشوائي؟",
+            "options": [
+              { "id": "o1", "textEn": "Audit logs show all 40 attempts failed at MFA, so no breach occurred; however, we blocked the source IPs and recommend restricting the admin portal to VPN only.", "textAr": "سجلات المراجعة بتبين إن كل الـ 40 محاولة فشلت عند الـ MFA فمفيش اختراق؛ لكن حظرنا الـ IPs وبنوصي بقصر لوحة الأدمن على الـ VPN فقط.", "register": "formal", "quality": "best", "feedbackAr": "تحليل SOC ناضج + قرار احتواء + توصية وقائية!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Just noise, ignore it.", "textAr": "دوشة عادية، طنشها.", "register": "casual", "quality": "needs_work", "feedbackAr": "تجاهل تنبيهات على لوحة الأدمن بدون توصية تحصين خطأ مهني.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "SOC Manager",
+            "partnerLineEn": "Solid call! How do you document false positives vs real incidents so the next shift stays aligned?",
+            "partnerLineAr": "قرار سليم! وإزاي بتوثق الـ False Positives قدام الحوادث الحقيقية عشان الشيفت الجاي يفضل فاهم؟",
+            "options": [
+              { "id": "o3", "textEn": "With clear evidence, scope, and closure criteria in the SIEM ticket so handover takes two minutes with zero ambiguity.", "textAr": "بإثبات واضح ونطاق الحادث ومعيار الإغلاق جوه تذكرة الـ SIEM عشان تسليم الشيفت ياخد دقيقتين من غير غموض.", "register": "formal", "quality": "best", "feedbackAr": "منهجية SOC احترافية بامتياز!", "nextNodeId": null },
+              { "id": "o4", "textEn": "I tell them verbally.", "textAr": "بقولهم شفوي.", "register": "casual", "quality": "needs_work", "feedbackAr": "الشغل الأمني لازم يتوثق كتابيًا في السجلات.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب ملخص B2 من 4 جمل لتقرير ثغرة أمنية: الوصف، التبعات، إجراء التخفيف السريع، والمعالجة الدائمة.",
+        "rescuePhraseIds": ["sent_71", "sent_73"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "ordering-at-cafe-and-restaurant",
+    "titleEn": "Ordering at a Café or Restaurant",
+    "titleAr": "في الكافيه والمطعم: الطلب والتفضيلات وحل اللخبطة",
+    "category": "food_restaurants",
+    "tracks": ["everyday", "travel"],
+    "overviewAr": "من أول طلب قهوتك المفضلة بأدب، لحد السؤال عن المكونات الحلال أو الحساسية، أو التعامل بهدوء لو الطلب جالك غلط.",
+    "objectivesAr": [
+      "الطلب بلباقة (Could I have / I'd like) بدل I want",
+      "تحديد التفضيلات (من غير سكر / تيك أواي / حلال)",
+      "التعامل اللطيف عند وجود خطأ في الطلب أو الفاتورة"
+    ],
+    "isFullMultiLevel": true,
+    "availableLevels": ["A1", "A2", "B1", "B2"],
+    "levels": {
+      "A1": {
+        "levelSummaryAr": "مستوى A1: طلب قهوة أو أكل بسيط ودفع الحساب.",
+        "vocabLemmas": ["coffee", "water", "menu", "order", "pay"],
+        "essentialExpressions": [
+          { "natural": "Can I have a cup of coffee and a bottle of water, please?", "formal": "I would like a cup of coffee and a bottle of water, please.", "casual": "Can I get a coffee and water, please?", "ar": "ممكن كوباية قهوة وإزازة مية، لو سمحت؟" },
+          { "natural": "Can I pay by card?", "formal": "Do you accept card payments?", "casual": "Take cards here?", "ar": "ينفع أدفع بالكارت؟" }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Barista", "roleAr": "الباريستا", "en": "Hi! What can I get for you today?", "ar": "أهلاً! تحب تطلب إيه النهاردة؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Hello! Can I have a medium iced coffee, please?", "ar": "أهلاً! ممكن آيس كوفي وسط لو سمحت؟" },
+          { "id": "d3", "speaker": "Barista", "roleAr": "الباريستا", "en": "Sure! For here or to go?", "ar": "أكيد! هتشربها هنا ولا تيك أواي؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "To go, please. Can I pay by card?", "ar": "تيك أواي لو سمحت. ينفع أدفع بالكارت؟" }
+        ],
+        "expectedResponses": [
+          { "en": "Yes, of course—just tap your card here.", "ar": "أيوة طبعًا — لمّس الكارت هنا.", "whenAr": "عند الكاشير" },
+          { "en": "Here is your receipt and coffee—enjoy!", "ar": "اتفضل الإيصال والقهوة — بالهنا والشفا!", "whenAr": "عند استلام الطلب" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "I want coffee.", "right": "Could I have a coffee, please?", "whyAr": "I want بتبان جافة في الطلبات؛ استخدم Could I have أو I'd like." }
+        ],
+        "grammarTip": {
+          "titleAr": "الطلب المهذب بـ Could I / Can I have",
+          "ruleId": "polite_requests_food",
+          "explanationAr": "في الكافيه والمطعم ابدأ دايمًا بـ Can I have / Could I get + الحاجة + please.",
+          "exampleEn": "Could I see the menu, please?",
+          "exampleAr": "ممكن أشوف المنيو، لو سمحت؟"
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "لما الباريستا يسألك 'For here or to go?' يقصد إيه؟",
+            "options": ["بسكر ولا سادة؟", "هتقعد هنا ولا تاخد الطلب معاك؟", "كاش ولا فيزا؟"],
+            "correctIndex": 1,
+            "explanationAr": "For here = صالة، to go = تيك أواي."
+          },
+          {
+            "id": "q2",
+            "questionAr": "أيهما أكثر أدبًا في الطلب؟",
+            "options": ["Give me water.", "Could I have a bottle of water, please?", "I want water now."],
+            "correctIndex": 1,
+            "explanationAr": "Could I have... please مهذبة وطبيعية."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Waiter",
+            "partnerLineEn": "Welcome! Are you ready to order?",
+            "partnerLineAr": "أهلاً بحضرتك! جاهز تطلب؟",
+            "options": [
+              { "id": "o1", "textEn": "Yes, could I have grilled chicken with rice and a water, please?", "textAr": "أيوة، ممكن فراخ مشوية مع رز ومية، لو سمحت؟", "register": "natural", "quality": "best", "feedbackAr": "طلب مرتب ومهذب 100%!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Give me chicken.", "textAr": "صيغة أمر جافة.", "register": "casual", "quality": "needs_work", "feedbackAr": "استخدم Could I have أو I'd like بدل Give me.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Waiter",
+            "partnerLineEn": "Anything else for you?",
+            "partnerLineAr": "أي حاجة تانية؟",
+            "options": [
+              { "id": "o3", "textEn": "No, that's all. Thank you!", "textAr": "لأ ده كله. شكرًا!", "register": "natural", "quality": "best", "feedbackAr": "ممتاز!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Finish.", "textAr": "ناقصة.", "register": "casual", "quality": "needs_work", "feedbackAr": "الرد الطبيعي هو That's all, thanks!", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اطلب مشروبك المفضل وساندوتش بصوتك في 3 جمل كاملة: الطلب، التحديد (هنا/تيك أواي)، وطريقة الدفع.",
+        "rescuePhraseIds": ["sent_30", "sent_31"]
+      },
+      "A2": {
+        "levelSummaryAr": "مستوى A2: تحديد التفضيلات (حلال/بدون سكر) وحل خطأ بسيط في الطلب.",
+        "vocabLemmas": ["prefer", "replace", "receipt", "discount", "mistake"],
+        "essentialExpressions": [
+          { "natural": "Does this dish contain pork or alcohol? I only eat halal.", "formal": "Could you confirm whether this dish is halal and pork-free?", "casual": "Quick check—any pork in this dish?", "ar": "هل الطبق ده فيه لحم خنزير أو كحول؟ أنا باكل حلال بس." },
+          { "natural": "Excuse me, I think there was a small mix-up with my order.", "formal": "Excuse me, I believe I received the wrong item.", "casual": "Hey, sorry—I think I got the wrong order.", "ar": "لو سمحت، أظن حصل لخبطة صغيرة في طلبي." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "إنت", "en": "Excuse me, does the pasta sauce contain any pork or wine?", "ar": "لو سمحت، صلصة المكرونة فيها أي خنزير أو نبيذ؟" },
+          { "id": "d2", "speaker": "Server", "roleAr": "الجرسون", "en": "No pork at all, it's just tomato, garlic, and basil.", "ar": "مفيش خنزير خالص، دي طماطم وتوم وريحان بس." },
+          { "id": "d3", "speaker": "You", "roleAr": "إنت", "en": "Great! I'll have that, please. And could I get an iced tea with no sugar?", "ar": "ممتاز! هاخد الطبق ده لو سمحت. وممكن آيس تي من غير سكر؟" },
+          { "id": "d4", "speaker": "Server", "roleAr": "الجرسون", "en": "Sure! Anything else?", "ar": "حاضر! حاجة تانية؟" }
+        ],
+        "expectedResponses": [
+          { "en": "Coming right up! Let me know if you need anything else.", "ar": "حالاً هيكون عندك! عرفني لو احتجت أي حاجة تانية.", "whenAr": "بعد أخذ الطلب" },
+          { "en": "I'm so sorry about the mix-up—replacing that right away.", "ar": "آسف جدًا على اللخبطة — هبدّلهولك حالاً.", "whenAr": "عند تصحيح طلب" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "I will pay the coffee.", "right": "I will pay for the coffee.", "whyAr": "pay بتاخد for قبل الحاجة اللي بتشتريها." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام Some في العرض والطلب المهذب",
+          "ruleId": "some_polite_requests",
+          "explanationAr": "رغم إن السؤال عادةً بياخد any، لما تطلب أو تعرض أكل/شرب بنستخدم some: Could I have some water?.",
+          "exampleEn": "Could we have some extra napkins, please?",
+          "exampleAr": "ممكن شوية مناديل زيادة لو سمحت؟"
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "اختار الجملة الصح:",
+            "options": ["I paid the sandwich.", "I paid for the sandwich.", "I paid to the sandwich."],
+            "correctIndex": 1,
+            "explanationAr": "pay for + الشيء."
+          },
+          {
+            "id": "q2",
+            "questionAr": "أفضل طريقة تشتكي بيها لو جالك طلب غلط:",
+            "options": ["Why are you so bad?!", "Excuse me, I think there was a small mix-up with my order.", "Throw the food."],
+            "correctIndex": 1,
+            "explanationAr": "الاعتراض اللطيف بيخليهم يصلحوا الطلب فورًا بابتسامة."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Server",
+            "partnerLineEn": "Here is your iced latte with extra caramel!",
+            "partnerLineAr": "اتفضل الآيس لاتيه بالكراميل الزيادة!",
+            "options": [
+              { "id": "o1", "textEn": "Excuse me, I think there was a small mix-up—I ordered mine without sugar or syrup.", "textAr": "لو سمحت، أظن حصل لخبطة صغيرة — طلبت بتاعتي من غير سكر ولا سيرب.", "register": "natural", "quality": "best", "feedbackAr": "أسلوب مهذب جدًا وواضح!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Wrong! Take this away!", "textAr": "حادة جدًا.", "register": "casual", "quality": "needs_work", "feedbackAr": "استخدم Excuse me, I think there was a mix-up.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Server",
+            "partnerLineEn": "Oh, so sorry about that! I'll remake it fresh right now.",
+            "partnerLineAr": "آه، آسف جدًا على اللخبطة! هعملهولك طازة حالاً.",
+            "options": [
+              { "id": "o3", "textEn": "No worries at all, thank you!", "textAr": "ولا يهمك خالص، شكرًا!", "register": "natural", "quality": "best", "feedbackAr": "رد لطيف ومحترم!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Hurry up.", "textAr": "انجز.", "register": "casual", "quality": "needs_work", "feedbackAr": "الأفضل تشكره بلطف: Thank you, I appreciate it.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اسأل عن مكونات طبق في مطعم أجنبي واطلب تعديل (من غير صوص معين مثلاً) في 3 جمل.",
+        "rescuePhraseIds": ["sent_32", "sent_78"]
+      },
+      "B1": {
+        "levelSummaryAr": "مستوى B1: طلب توصيات من الويتر، تقسيم الفاتورة بين الصحاب، والتعامل مع مشكلة في الحساب.",
+        "vocabLemmas": ["recommend", "alternative", "notice", "accurate", "refund"],
+        "essentialExpressions": [
+          { "natural": "What's your most popular dish here—something not too heavy?", "formal": "Could you recommend one of your signature lighter dishes?", "casual": "What do you recommend if I want something light?", "ar": "إيه أشهر طبق عندكم هنا — حاجة متبقاش تقيلة أوي؟" },
+          { "natural": "Could we split the bill, or pay separately?", "formal": "Would it be possible to split the check onto separate cards?", "casual": "Can we split the bill?", "ar": "ممكن نقسّم الحساب، أو كل واحد يدفع طلبه؟" }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "إنت", "en": "Hi! First time here—what would you recommend for a high-protein dinner?", "ar": "أهلاً! أول مرة هنا — ترشّحلي إيه لعشا فيه بروتين عالي؟" },
+          { "id": "d2", "speaker": "Waiter", "roleAr": "الجرسون", "en": "Our grilled salmon or herb chicken bowl are both super popular!", "ar": "السلمون المشوي أو بولة الفراخ بالأعشاب الاتنين مشهورين جدًا!" },
+          { "id": "d3", "speaker": "You", "roleAr": "إنت", "en": "Sounds delicious—I'll go with the herb chicken bowl. Also, when we finish, can we split the bill between three cards?", "ar": "شكلها لذيذة — هاخد بولة الفراخ بالأعشاب. وكمان لما نخلص، نقدر نقسم الفاتورة على تلات كروت؟" },
+          { "id": "d4", "speaker": "Waiter", "roleAr": "الجرسون", "en": "Of course, no problem at all!", "ar": "طبعًا، مفيش مشكلة خالص!" }
+        ],
+        "expectedResponses": [
+          { "en": "Right away—I'll bring three separate checks later.", "ar": "حاضر — هجيبلكم تلات فواتير منفصلة بعدين.", "whenAr": "عند طلب تقسيم الفاتورة" },
+          { "en": "Great choice—it's our chef's favorite too!", "ar": "اختيار ممتاز — ده المفضل عند الشيف كمان!", "whenAr": "بعد اختيار الطبق" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "I recommend you to try the salmon.", "right": "I recommend trying the salmon. / What do you recommend?", "whyAr": "recommend بيجي بعدها verb-ing مش person + to." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام I'll go with للاختيار الطبيعي من المنيو",
+          "ruleId": "go_with_ordering",
+          "explanationAr": "لما تختار بين كذا اقتراح قاله الجرسون، I'll go with + الطبق طبيعية جدًا.",
+          "exampleEn": "I'll go with the grilled chicken, thanks!",
+          "exampleAr": "هختار الفراخ المشوية، شكرًا!"
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "إزاي تطلب من الجرسون يقسم الحساب عليك وعلي صحابك؟",
+            "options": ["Divide the paper.", "Could we split the bill?", "Cut the money."],
+            "correctIndex": 1,
+            "explanationAr": "split the bill / split the check هو التعبير الطبيعي."
+          },
+          {
+            "id": "q2",
+            "questionAr": "اختار الجملة السليمة:",
+            "options": ["I recommend you to order the soup.", "I recommend ordering the soup.", "I recommend order soup."],
+            "correctIndex": 1,
+            "explanationAr": "recommend + verb-ing."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Waiter",
+            "partnerLineEn": "Here is your check! Let me know when you're ready.",
+            "partnerLineAr": "اتفضل الفاتورة! عرفني لما تكون جاهز.",
+            "options": [
+              { "id": "o1", "textEn": "Excuse me, I noticed an extra appetizer on the bill that we didn't order—could you double-check it?", "textAr": "لو سمحت، لاحظت صنف مقبلات زيادة في الفاتورة إحنا مطلبناهوش — ممكن تراجعها؟", "register": "natural", "quality": "best", "feedbackAr": "لباقة ودقة في مراجعة الفاتورة!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "You are trying to cheat us!", "textAr": "اتهام غير مهذب.", "register": "casual", "quality": "needs_work", "feedbackAr": "أخطاء الحساب بتحصل عادي — اسأل بهدوء للتأكد الأول.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Waiter",
+            "partnerLineEn": "Oh! My apologies—wrong table was added. Here's the corrected bill.",
+            "partnerLineAr": "آه! آسف جدًا — اتضافت ترابيزة غلط. اتفضل الفاتورة المصححة.",
+            "options": [
+              { "id": "o3", "textEn": "Thank you! Everything looks accurate now—we're ready to pay.", "textAr": "شكرًا! كله مظبوط دلوقتي — جاهزين ندفع.", "register": "natural", "quality": "best", "feedbackAr": "ممتاز!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Good.", "textAr": "كويس.", "register": "casual", "quality": "acceptable", "feedbackAr": "الشكر واللطف بيخلوا التجربة أحسن.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "سجل حوار قصير من 3 جمل تطلب فيه ترشيح طبق وتقسيم الفاتورة.",
+        "rescuePhraseIds": ["sent_31", "sent_82"]
+      },
+      "B2": {
+        "levelSummaryAr": "مستوى B2: إدارة غداء عمل أو استضافة عميل، التعامل مع حساسية طعام، وتقديم ملاحظة راقية على الخدمة.",
+        "vocabLemmas": ["discrepancy", "accommodate", "tactful", "transparent", "acknowledge"],
+        "essentialExpressions": [
+          { "natural": "We're hosting a client lunch—could you accommodate a dairy-free and halal menu?", "formal": "We are hosting a business lunch; would your kitchen be able to accommodate halal and dairy-free preferences?", "casual": "Bringing a client for lunch—can the kitchen handle halal and dairy-free options?", "ar": "عندنا غداء عمل مع عميل — هل المطبخ يقدر يراعي اختيارات حلال ومن غير منتجات ألبان؟" },
+          { "natural": "I noticed a small discrepancy on the receipt—no rush, just wanted to clear it up before expensing it.", "formal": "There appears to be a minor discrepancy on the invoice; could we resolve it before I submit it?", "casual": "Looks like a tiny mismatch on the receipt—mind fixing it so I can expense it cleanly?", "ar": "لاحظت فرق بسيط في الإيصال — على راحتك، بس حابب نوضحه قبل ما أقدمه للشركة." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Host", "roleAr": "مديرة المطعم", "en": "Good afternoon! Do you have a reservation for your business lunch?", "ar": "مساء الخير! عندكم حجز لغداء العمل؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Yes, a table for four under Abdelrahman. One of our guests has a severe nut allergy, so we'd really appreciate extra care from the kitchen.", "ar": "أيوة، ترابيزة لأربعة باسم عبد الرحمن. واحد من ضيوفنا عنده حساسية شديدة من المكسرات، فهنقدر جدًا حرص المطبخ." },
+          { "id": "d3", "speaker": "Host", "roleAr": "مديرة المطعم", "en": "Thank you for flagging that upfront—I'll personally notify the chef.", "ar": "شكرًا إنك نبهتنا من الأول — هبلّغ الشيف بنفسي." },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Appreciate that! Also, could we please get one clean itemized receipt at the end for company expenses?", "ar": "مقدر ده جدًا! وكمان ممكن ناخد في الآخر فاتورة مفصلة واحدة عشان مصاريف الشركة؟" }
+        ],
+        "expectedResponses": [
+          { "en": "Certainly—our manager will bring an itemized receipt directly to you.", "ar": "بالتأكيد — المدير هيجيب لحضرتك فاتورة مفصلة.", "whenAr": "في غداء عمل مع عملاء" },
+          { "en": "Everything is noted with the kitchen—your guests are in safe hands.", "ar": "كله متبلغ للمطبخ — ضيوفك في أمان تام.", "whenAr": "تأكيد مراعاة الحساسية" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "He has sensitive from nuts.", "right": "He has a severe nut allergy.", "whyAr": "حساسية الطعام اسمها allergy (مش sensitive)." }
+        ],
+        "grammarTip": {
+          "titleAr": "استخدام Itemized / Clear specifications في مصاريف الشغل",
+          "ruleId": "business_dining_b2",
+          "explanationAr": "كلمة itemized receipt معناها فاتورة مفصلة بكل صنف (مطلوبة دايمًا في حسابات الشركات).",
+          "exampleEn": "Could we get an itemized invoice for our company expense report?",
+          "exampleAr": "ممكن ناخد فاتورة مفصلة لتقرير مصاريف الشركة؟"
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "تعبير 'itemized receipt' معناه إيه؟",
+            "options": ["إيصال فاضي", "فاتورة مفصلة فيها كل صنف وسعره لوحده", "خصم خاص"],
+            "correctIndex": 1,
+            "explanationAr": "مطلوبة دايمًا في مصاريف السفر والشغل."
+          },
+          {
+            "id": "q2",
+            "questionAr": "إزاي توصف حساسية الأكل صح؟",
+            "options": ["I have sensitive to peanuts.", "I have a peanut allergy.", "I am afraid of peanuts."],
+            "correctIndex": 1,
+            "explanationAr": "have a [food] allergy / be allergic to."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Restaurant Manager",
+            "partnerLineEn": "I heard your main courses took 45 minutes—I'm truly sorry about the kitchen delay.",
+            "partnerLineAr": "عرفت إن الأطباق الرئيسية أخدت 45 دقيقة — بعتذر جدًا عن تأخير المطبخ.",
+            "options": [
+              { "id": "o1", "textEn": "Thank you for acknowledging it—we understand kitchens get busy, though we're on a tight schedule before our next client meeting.", "textAr": "شكرًا لتقديرك الموقف — متفهمين زحمة المطبخ، بس إحنا مضغوطين في الوقت قبل اجتماع العميل الجاي.", "register": "formal", "quality": "best", "feedbackAr": "أسلوب راقي وحازم في نفس الوقت!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Worst restaurant ever!", "textAr": "أسوأ مطعم!", "register": "casual", "quality": "needs_work", "feedbackAr": "انفعال غير احترافي قدام ضيوف الشغل.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Restaurant Manager",
+            "partnerLineEn": "Totally fair. We've taken dessert off your bill and prioritized your check right away.",
+            "partnerLineAr": "حقكم تمامًا. شلنا الحلو من الفاتورة واستعجلنا الفاتورة حالاً.",
+            "options": [
+              { "id": "o3", "textEn": "That's very thoughtful of you—we appreciate how quickly you handled it.", "textAr": "كرم ولباقة كبيرة منكم — مقدّرين سرعة تصرفكم.", "register": "formal", "quality": "best", "feedbackAr": "قفلة راقية جدًا!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Good, you should.", "textAr": "كويس، ده حقنا.", "register": "casual", "quality": "needs_work", "feedbackAr": "تقدير الاعتذار العملي بيترك انطباع راقي.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب رسالة حجز مطعم لغداء عمل من 3 جمل تذكر فيها عدد الأشخاص، حساسية طعام، وطلب فاتورة مفصلة.",
+        "rescuePhraseIds": ["sent_32", "sent_78"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "airport-checkin-and-travel-issue",
+    "titleEn": "At the Airport: Check-In & Unexpected Travel Issues",
+    "titleAr": "في المطار: إنهاء الإجراءات وحل مشاكل السفر المفاجئة",
+    "category": "travel_transport",
+    "tracks": ["travel", "everyday"],
+    "overviewAr": "المطار والفندق هما أكتر مكان بتحتاج فيه الإنجليزي العملي تحت ضغط الوقت. هنا هتتعلم تخلص إجراءات السفر، تسأل عن الشنطة الضائعة، وتتعامل لو الرحلة اتأخرت أو اتلغت.",
+    "objectivesAr": [
+      "التعامل بثقة عند كاونتر السفر (Check-in & Passport Control)",
+      "التبليغ عن تأخير رحلة أو شنطة مفقودة",
+      "طلب إعادة الحجز أو الاسترداد أو التغيير بأسلوب حازم ومهذب"
+    ],
+    "isFullMultiLevel": true,
+    "availableLevels": ["A1", "A2", "B1", "B2"],
+    "levels": {
+      "A1": {
+        "levelSummaryAr": "مستوى A1: تسليم الباسبور والتذكرة والسؤال عن البوابة والوقت.",
+        "vocabLemmas": ["airport", "ticket", "passport", "bag", "arrive"],
+        "essentialExpressions": [
+          { "natural": "Here is my passport and flight ticket.", "formal": "Here are my passport and boarding pass.", "casual": "Here's my passport and ticket.", "ar": "اتفضل الباسبور وتذكرة الطيران." },
+          { "natural": "Where is gate 14, please?", "formal": "Could you tell me where gate 14 is located?", "casual": "Which way is gate 14?", "ar": "فين بوابة 14 لو سمحت؟" }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Agent", "roleAr": "موظف المطار", "en": "Good morning! Where are you flying today?", "ar": "صباح الخير! مسافر فين النهاردة؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Good morning! I'm flying to Dubai. Here is my passport and ticket.", "ar": "صباح النور! مسافر دبي. اتفضل الباسبور والتذكرة." },
+          { "id": "d3", "speaker": "Agent", "roleAr": "موظف المطار", "en": "Thank you. Do you have one bag to check in?", "ar": "شكرًا. معاك شنطة واحدة للشحن؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Yes, just this one bag. Which gate is my flight?", "ar": "أيوة، الشنطة دي بس. رحلتي من أنهي بوابة؟" }
+        ],
+        "expectedResponses": [
+          { "en": "Gate 12—boarding starts at 5:30 PM.", "ar": "بوابة 12 — الصعود هيبدأ الساعة 5:30.", "whenAr": "عند كاونتر السفر" },
+          { "en": "Here is your boarding pass—have a nice flight!", "ar": "اتفضل بطاقة الصعود — رحلة سعيدة!", "whenAr": "نهاية الإجراءات" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "I arrived to the airport at 4.", "right": "I arrived at the airport at 4.", "whyAr": "arrive بتاخد at للمطار والفندق والمحطة، مش to." }
+        ],
+        "grammarTip": {
+          "titleAr": "حروف الجر مع arrive (at للمكان، in للمدينة/الدولة)",
+          "ruleId": "arrive_at_in",
+          "explanationAr": "قول arrived at the airport، لكن arrived in Dubai.",
+          "exampleEn": "My plane arrives in Dubai at 9 PM.",
+          "exampleAr": "طيارتي بتوصل دبي الساعة 9 بالليل."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "اختار الجملة السليمة:",
+            "options": ["I arrived to Dubai.", "I arrived in Dubai.", "I arrived on Dubai."],
+            "correctIndex": 1,
+            "explanationAr": "المدن والدول بتاخد arrive in."
+          },
+          {
+            "id": "q2",
+            "questionAr": "تقول إيه لموظف المطار عشان تعرف البوابة؟",
+            "options": ["Where is my gate, please?", "What door I go?", "Give me gate."],
+            "correctIndex": 0,
+            "explanationAr": "بوابة المطار اسمها gate مش door."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Check-in Agent",
+            "partnerLineEn": "Hello! May I see your passport and booking, please?",
+            "partnerLineAr": "أهلاً! ممكن أشوف الباسبور والحجز لو سمحت؟",
+            "options": [
+              { "id": "o1", "textEn": "Sure! Here is my passport. Can I have a window seat if available?", "textAr": "أكيد! اتفضل الباسبور. ممكن كرسي جنب الشباك لو متاح؟", "register": "natural", "quality": "best", "feedbackAr": "طلب لطيف وواضح جدًا!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Give me window.", "textAr": "مختصرة وجافة.", "register": "casual", "quality": "needs_work", "feedbackAr": "أضف Could I have a window seat, please?.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Check-in Agent",
+            "partnerLineEn": "Got you a window seat! Please put your suitcase on the scale.",
+            "partnerLineAr": "حجزتلك جنب الشباك! حط شنطتك على الميزان لو سمحت.",
+            "options": [
+              { "id": "o3", "textEn": "Thank you! What time does boarding start?", "textAr": "شكرًا! صعود الطيارة بيبدأ الساعة كام؟", "register": "natural", "quality": "best", "feedbackAr": "سؤال مهم جدًا!", "nextNodeId": null },
+              { "id": "o4", "textEn": "When airplane fly?", "textAr": "تركيب ناقص.", "register": "casual", "quality": "needs_work", "feedbackAr": "قول What time does the flight leave / board?.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "جرّب بصوتك حوار كاونتر المطار: تسليم الباسبور، طلب كرسي شباك، والسؤال عن البوابة.",
+        "rescuePhraseIds": ["sent_41", "sent_93"]
+      },
+      "A2": {
+        "levelSummaryAr": "مستوى A2: التبليغ عن شنطة مفقودة أو رحلة اتأخرت والسؤال عن الاتجاهات.",
+        "vocabLemmas": ["flight", "delay", "cancel", "refund", "direction"],
+        "essentialExpressions": [
+          { "natural": "My suitcase didn't come out on the baggage belt. Where can I report it?", "formal": "My checked luggage did not arrive; could you direct me to the lost baggage desk?", "casual": "Hey, my bag never showed up—who do I report it to?", "ar": "شنطتي منزلتش على سير الشنط. أقدر أبلغ فين؟" },
+          { "natural": "Can I get a refund or move to the next flight?", "formal": "May I request a full refund or be rebooked onto the next available flight?", "casual": "Can you put me on the next flight or refund this?", "ar": "ينفع أسترد المبلغ أو أتنقل للرحلة الجاية؟" }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "إنت", "en": "Excuse me, my bag didn't arrive on flight EK924.", "ar": "لو سمحت، شنطتي موصلتش على رحلة EK924." },
+          { "id": "d2", "speaker": "Staff", "roleAr": "موظف الأمتعة", "en": "I'm sorry about that! Can I see your baggage claim tag and passport?", "ar": "آسف جدًا على ده! ممكن أشوف تيكيت الشنطة والباسبور؟" },
+          { "id": "d3", "speaker": "You", "roleAr": "إنت", "en": "Here they are. How soon can you locate it?", "ar": "اتفضل. تقدروا تلاقوها في خلال قد إيه؟" },
+          { "id": "d4", "speaker": "Staff", "roleAr": "موظف الأمتعة", "en": "Let me track the barcode—looks like it stayed in Cairo and will arrive on the evening flight. We'll deliver it to your hotel.", "ar": "خليني أتتبع الباركود — شكلها فضلت في القاهرة وهتوصل على طيارة بالليل. هنوصلها لفندقك." }
+        ],
+        "expectedResponses": [
+          { "en": "Please fill out your hotel address and phone number on this form.", "ar": "املا عنوان الفندق ورقم تليفونك في الاستمارة دي لو سمحت.", "whenAr": "عند استلام بلاغ شنطة" },
+          { "en": "Here is your claim reference number to track delivery.", "ar": "اتفضل الرقم المرجعي للبلاغ عشان تتابع التوصيل.", "whenAr": "إيصال البلاغ" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "I lost my luggages.", "right": "I lost my luggage / my bag.", "whyAr": "luggage لا تُجمع أبدًا (مفيش luggages)." }
+        ],
+        "grammarTip": {
+          "titleAr": "الكلمات غير المعدودة في السفر (luggage / baggage / information)",
+          "ruleId": "uncountable_travel",
+          "explanationAr": "كلمات luggage وinformation ملهاش جمع بـ s؛ لو عايز تعد قول two bags أو a piece of luggage.",
+          "exampleEn": "Thank you for the helpful information about my luggage.",
+          "exampleAr": "شكرًا على المعلومات المفيدة بخصوص شنطي."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "اختار الجملة السليمة:",
+            "options": ["Where are my luggages?", "Where is my luggage?", "I have three luggages."],
+            "correctIndex": 1,
+            "explanationAr": "luggage تعامل معاملة المفرد ولا تُجمع."
+          },
+          {
+            "id": "q2",
+            "questionAr": "إيه معنى 'rebook'؟",
+            "options": ["قراءة كتاب", "إعادة الحجز على رحلة أو ميعاد تاني", "إلغاء الفندق"],
+            "correctIndex": 1,
+            "explanationAr": "rebook = يحجز من جديد."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Airline Desk",
+            "partnerLineEn": "I'm afraid your 3 PM flight has been canceled due to weather.",
+            "partnerLineAr": "للأسف رحلتك الساعة 3 اتلغت بسبب الجو.",
+            "options": [
+              { "id": "o1", "textEn": "Oh no—could you rebook me on the earliest flight tonight, or confirm if a full refund is available?", "textAr": "يا ساتر — ممكن تحجزولي على أقرب رحلة بالليل، أو تأكدولي لو فيه استرداد كامل؟", "register": "natural", "quality": "best", "feedbackAr": "هدوء وتحديد واضح للخيارين!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Why?! You ruined my trip!", "textAr": "انفعال ضد الموظف.", "register": "casual", "quality": "needs_work", "feedbackAr": "الموظف نفسه مش سبب الجو؛ اطلب البديل بهدوء عشان يساعدك أسرع.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Airline Desk",
+            "partnerLineEn": "We have two seats left on the 7:30 PM flight at no extra charge.",
+            "partnerLineAr": "فاضل كرسيين على طيارة 7:30 مساءً من غير أي رسوم زيادة.",
+            "options": [
+              { "id": "o3", "textEn": "Yes, please put me on the 7:30 PM flight! Could I also get a meal voucher for the wait?", "textAr": "أيوة لو سمحت حطني على طيارة 7:30! وممكن كوبون وجبة عشان الانتظار؟", "register": "natural", "quality": "best", "feedbackAr": "ممتاز وبتاخد حقك بأدب!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Okay.", "textAr": "ماشي.", "register": "casual", "quality": "acceptable", "feedbackAr": "أكّد الوقت واطلب بطاقة الصعود الجديدة.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب 3 جمل تبلّغ بيهم موظف المطار إن شنطتك موصلتش وتطلب توصيلها للفندق.",
+        "rescuePhraseIds": ["sent_33", "sent_76"]
+      },
+      "B1": {
+        "levelSummaryAr": "مستوى B1: التعامل مع الترانزيت الضيق، تغيير حجز الفندق، وحل مشاكل الواي فاي أو الفواتير.",
+        "vocabLemmas": ["complaint", "reschedule", "alternative", "guarantee", "available"],
+        "essentialExpressions": [
+          { "natural": "My first flight was delayed, so I missed my connection—what are my alternatives?", "formal": "Due to an inbound flight delay, I missed my connecting flight; could you advise on available alternatives?", "casual": "First flight ran late and I missed my connection—what's the next option?", "ar": "رحلتي الأولى اتأخرت، ففاتني الترانزيت — إيه البدائل المتاحة؟" },
+          { "natural": "The room AC isn't cooling—would it be possible to switch to another available room?", "formal": "The air conditioning in my room is not working properly; may I relocate to another available room?", "casual": "AC's dead in my room—any chance I can swap rooms?", "ar": "التكييف في الأوضة مش بيبرد — ممكن أنقل لأوضة تانية متاحة؟" }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "إنت", "en": "Hi! My inbound flight arrived 90 minutes late, so I just missed my connection to Berlin.", "ar": "أهلاً! رحلتي الأولى وصلت متأخرة 90 دقيقة، ففاتتني رحلة الترانزيت لبرلين." },
+          { "id": "d2", "speaker": "Agent", "roleAr": "موظف الترانزيت", "en": "Let me check your ticket. Since it's on one booking, we'll rebook you free of charge.", "ar": "خليني أشوف تذكرتك. ما دام على حجز واحد، هنعدّلك الحجز مجانًا." },
+          { "id": "d3", "speaker": "You", "roleAr": "إنت", "en": "Great, thank you! If the next flight isn't until tomorrow morning, does the airline provide a hotel room?", "ar": "ممتاز، شكرًا! ولو الرحلة الجاية مش قبل بكرة الصبح، هل شركة الطيران بتوفر إقامة فندق؟" },
+          { "id": "d4", "speaker": "Agent", "roleAr": "موظف الترانزيت", "en": "Yes—here's a hotel voucher and shuttle directions to terminal 2.", "ar": "أيوة — اتفضل كوبون الفندق ووصف مكان باص المطار لصالة 2." }
+        ],
+        "expectedResponses": [
+          { "en": "Your new boarding pass is printed—your checked bag will transfer automatically.", "ar": "بطاقة الصعود الجديدة اطبعت — وشنطتك هتتنقل تلقائيًا.", "whenAr": "بعد حل مشكلة الترانزيت" },
+          { "en": "The hotel shuttle picks up outside Gate 3 every 15 minutes.", "ar": "باص الفندق بيحمل من قدام بوابة 3 كل 15 دقيقة.", "whenAr": "توجيه للمسافر" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "I lost the flight.", "right": "I missed my flight.", "whyAr": "لو الطيارة أو القطر فاتك بنقول missed the flight (مش lost)." }
+        ],
+        "grammarTip": {
+          "titleAr": "الفرق بين Miss وLose في المواصلات",
+          "ruleId": "miss_vs_lose",
+          "explanationAr": "لو اتأخرت على وسيلة مواصلات أو فرصة قول miss (missed my bus/flight)؛ lose للحاجات اللي ضاعت منك (lost my key).",
+          "exampleEn": "I missed the shuttle bus, so I took a taxi.",
+          "exampleAr": "فاتني باص المطار، فأخدت تاكسي."
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "إيه الصح لما الطيارة تطير وإنت ملحقتهاش؟",
+            "options": ["I lost my plane.", "I missed my flight.", "I forgot my flight."],
+            "correctIndex": 1,
+            "explanationAr": "missed my flight."
+          },
+          {
+            "id": "q2",
+            "questionAr": "إيه معنى 'inbound flight'؟",
+            "options": ["الرحلة اللي كنت جاي عليها في الطريق", "الرحلة الملغية", "شنطة اليد"],
+            "correctIndex": 0,
+            "explanationAr": "الرحلة القادمة اللي وصلتك للمطار الحالي."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Hotel Reception",
+            "partnerLineEn": "Good evening, how can I help you?",
+            "partnerLineAr": "مساء الخير، أقدر أساعد حضرتك إزاي؟",
+            "options": [
+              { "id": "o1", "textEn": "Hi, my room smells strongly of smoke even though I booked non-smoking. Could we switch rooms?", "textAr": "أهلاً، أوضتي فيها ريحة دخان جامدة رغم إني حاجز لغير المدخنين. ممكن نبدّل الأوضة؟", "register": "natural", "quality": "best", "feedbackAr": "واضحة ومؤدبة وحاسمة!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Your hotel is dirty!", "textAr": "هجومية زيادة.", "register": "casual", "quality": "needs_work", "feedbackAr": "اشرح المشكلة المحددة واطلب الحل مباشرًة.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Hotel Reception",
+            "partnerLineEn": "I apologize! Let me move you to room 612—it's quiet and freshly inspected.",
+            "partnerLineAr": "أعتذر جدًا! هنقلك لأوضة 612 — هادية ولسه متراجعة.",
+            "options": [
+              { "id": "o3", "textEn": "Thank you very much! Could I also confirm our Wi-Fi login details?", "textAr": "شكرًا جدًا! ممكن كمان أتأكد من بيانات دخول الواي فاي؟", "register": "natural", "quality": "best", "feedbackAr": "ممتاز!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Okay, give key.", "textAr": "هات المفتاح.", "register": "casual", "quality": "needs_work", "feedbackAr": "أضف شكر لطيف لخدمة الاستقبال.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب رسالة من 3 جمل تطلب فيها من فندق تعديل ميعاد الوصول لأن رحلتك اتأخرت.",
+        "rescuePhraseIds": ["sent_34", "sent_77"]
+      },
+      "B2": {
+        "levelSummaryAr": "مستوى B2: المطالبة بحقوق السفر والتعويض أو التفاوض عند إلغاء رحلات الشغل وحل نزاعات الفواتير.",
+        "vocabLemmas": ["circumstance", "discrepancy", "reconcile", "justify", "consequence"],
+        "essentialExpressions": [
+          { "natural": "Under EU/airline passenger rules, an overnight delay entitles passengers to accommodation and meal coverage.", "formal": "Under applicable passenger rights regulations, an overnight delay warrants hotel accommodation and meal vouchers.", "casual": "Since the delay is overnight and on the airline's side, a hotel and meal voucher should be covered.", "ar": "وفقًا لقواعد حقوق المسافرين، التأخير لليوم التالي بيكفل للمسافر إقامة ووجبات." },
+          { "natural": "I'm traveling for a critical client meeting tomorrow morning, so landing tonight is essential.", "formal": "Given a critical client engagement tomorrow morning, arriving tonight is essential.", "casual": "I've got a huge client meeting at 9 AM tomorrow, so I really need to get on any flight tonight.", "ar": "مسافر عشان اجتماع عميل حاسم بكرة الصبح، فوصولي النهاردة ضروري جدًا." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Supervisor", "roleAr": "مشرف شركة الطيران", "en": "We can put you on tomorrow afternoon's flight, which is within our standard policy.", "ar": "نقدر نحجزلك على رحلة بكرة العصر، وده ضمن سياستنا العادية." },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "I appreciate your help, though under these circumstances tomorrow afternoon means missing a critical client presentation. Are there any partner airlines flying tonight?", "ar": "مقدر مساعدتك، لكن في الظروف دي بكرة العصر معناه هيضيع عليا عرض عميل حرج. هل فيه شركات طيران شريكة طالعة النهاردة بالليل؟" },
+          { "id": "d3", "speaker": "Supervisor", "roleAr": "مشرف شركة الطيران", "en": "Let me check partner inventory—actually, there is one seat via Frankfurt tonight.", "ar": "خليني أفحص الشركات الشريكة — فعلاً فيه كرسي واحد عبر فرانكفورت النهاردة." },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "That works! Could you also email me written confirmation of the delay reason so I can reconcile my corporate travel expenses?", "ar": "ده يناسبني جدًا! ممكن كمان تبعتلي إيميل مكتوب فيه سبب التأخير عشان أسوّي مصاريف السفر في الشركة؟" }
+        ],
+        "expectedResponses": [
+          { "en": "Done—sent to your email and updated your boarding pass.", "ar": "تم — اتبعت لإيميلك وحدّثت بطاقة الصعود.", "whenAr": "بعد تفاوض هادي ومقنع في المطار" },
+          { "en": "Please arrive at the partner airline counter 45 minutes before departure.", "ar": "لو سمحت وصل لكاونتر الشركة الشريكة قبل الإقلاع بـ 45 دقيقة.", "whenAr": "تأكيد الإجراءات" }
+        ],
+        "egyptianMistakes": [
+          { "wrong": "You have to compensate me right now or I shout.", "right": "Could we explore partner-airline options or written confirmation for my claim?", "whyAr": "الهدوء مع ذكر البدائل والحقوق القانونية بيجيب نتيجة أسرع بكتير من العصبية." }
+        ],
+        "grammarTip": {
+          "titleAr": "التفاوض اللبق باستخدام Would it be possible to explore...?",
+          "ruleId": "negotiation_polite_b2",
+          "explanationAr": "بدل المطالبة الحادة، افتح باب للحلول بـ Are there any partner options? أو Would you be able to waive the fee?.",
+          "exampleEn": "Would you be able to waive the change fee given the earlier delay?",
+          "exampleAr": "هل تقدروا تعفوا عن رسوم التعديل نظرًا للتأخير السابق؟"
+        },
+        "comprehensionQuiz": [
+          {
+            "id": "q1",
+            "questionAr": "إيه الذكاء في سؤال 'Are there any partner airlines flying tonight?'؟",
+            "options": ["مضيعة وقت", "بيفكر الموظف في حلول بره نفس شركة الطيران لما رحلتك تتلغي", "سؤال شخصي"],
+            "correctIndex": 1,
+            "explanationAr": "شركات الطيران ضمن تحالفات بتقدر تنقل الركاب على رحلات شركاء وقت الأزمات."
+          },
+          {
+            "id": "q2",
+            "questionAr": "ليه تطلب 'written confirmation of the delay'؟",
+            "options": ["للذكرى", "عشان مصاريف الشغل أو التأمين", "ملهاش لازمة"],
+            "correctIndex": 1,
+            "explanationAr": "ضرورية لإثبات التأخير للشركة أو التأمين."
+          }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Hotel Billing Desk",
+            "partnerLineEn": "Your corporate card shows a double charge—once on booking and once at checkout.",
+            "partnerLineAr": "كارت الشركة عليه خصم مرتين — مرة وقت الحجز ومرة وقت المغادرة.",
+            "options": [
+              { "id": "o1", "textEn": "Thank you for checking—could you reverse the duplicate charge today and email a corrected invoice to reconcile the discrepancy?", "textAr": "شكرًا للمراجعة — ممكن تعكسوا الخصم المكرر النهاردة وتبعتولي فاتورة مصححة عشان أسوّي التضارب ده؟", "register": "formal", "quality": "best", "feedbackAr": "طلب دقيق، هادي، واحترافي 100%!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "You stole money from my company!", "textAr": "اتهام خطأ.", "register": "casual", "quality": "needs_work", "feedbackAr": "أخطاء الـ pre-authorization في الفنادق شائعة جدًا وبتتحل بهدوء.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Hotel Billing Desk",
+            "partnerLineEn": "I just voided the extra hold and emailed your updated zero-balance invoice.",
+            "partnerLineAr": "لسه لاغي الحجز المعلق الزيادة وبعتلك الفاتورة المحدثة برصيد صفر.",
+            "options": [
+              { "id": "o3", "textEn": "Received it—looks completely accurate. Appreciate your quick help!", "textAr": "وصلت — شكلها مظبوط تمامًا. مقدّر مساعدتك السريعة!", "register": "formal", "quality": "best", "feedbackAr": "إنهاء ممتاز!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Fine.", "textAr": "ماشي.", "register": "casual", "quality": "acceptable", "feedbackAr": "شكر بسيط بيقفل الموقف بذوق.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب إيميل احترافي من 4 سطور لخدمة عملاء شركة طيران تطالب فيه بتعويض أو استرجاع بسبب إلغاء رحلة عمل.",
+        "rescuePhraseIds": ["sent_76", "sent_82"]
+      }
+    },
+    "status": "approved"
+  }
+]

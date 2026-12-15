@@ -1,0 +1,546 @@
+[
+  {
+    "slug": "shopping-and-returns",
+    "titleEn": "Shopping, Discounts & Returning an Item",
+    "titleAr": "التسوق، السؤال عن الخصم، واسترجاع منتج",
+    "category": "shopping_money",
+    "tracks": ["everyday", "travel"],
+    "overviewAr": "لما تشتري لبس أو إلكترونيات ويطلع المقاس غلط أو فيه عيب، هنا هتتعلم تسأل عن السعر والخصم وترجع المنتج بهدوء.",
+    "objectivesAr": ["السؤال عن المقاس والسعر والخصم", "طلب الاستبدال أو الاسترداد بالإيصال"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["A2", "B1"],
+    "levels": {
+      "A2": {
+        "levelSummaryAr": "استبدال أو إرجاع منتج ومعرفة سياسة الاسترجاع.",
+        "vocabLemmas": ["buy", "price", "receipt", "refund", "discount"],
+        "essentialExpressions": [
+          { "natural": "I bought this yesterday, and it doesn't fit—could I exchange it or get a refund?", "formal": "I purchased this item yesterday; I would like to exchange it or request a refund.", "casual": "Hey, can I swap this for another size? I have the receipt.", "ar": "اشتريت ده إمبارح ومش مقاسي — ينفع أبدله أو أسترد فلوسي؟" },
+          { "natural": "Do you offer a student discount?", "formal": "Are any student discounts available?", "casual": "Any student discount here?", "ar": "هل فيه خصم للطلبة؟" }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "إنت", "en": "Hi, I bought this jacket yesterday and it's a bit tight. Do you have it in medium?", "ar": "أهلاً، اشتريت الجاكيت ده إمبارح وضيق شوية. عندكم مقاس ميديم؟" },
+          { "id": "d2", "speaker": "Cashier", "roleAr": "الكاشير", "en": "Sure! May I see your receipt?", "ar": "أكيد! ممكن أشوف الإيصال؟" },
+          { "id": "d3", "speaker": "You", "roleAr": "إنت", "en": "Here it is. Also, if medium is out of stock, can I get a full refund?", "ar": "اتفضل. ولو الميديم خلصان، ينفع أسترد المبلغ كامل؟" },
+          { "id": "d4", "speaker": "Cashier", "roleAr": "الكاشير", "en": "Yes, of course—we're checking the stock right now.", "ar": "أيوة طبعًا — بنشوف المخزن حالاً." }
+        ],
+        "expectedResponses": [
+          { "en": "Here's the medium size—would you like to try it on?", "ar": "اتفضل مقاس ميديم — تحب تقيسه؟", "whenAr": "عند استبدال المقاس" },
+          { "en": "Sure, refunds go back to your card within three days.", "ar": "أكيد، الاسترداد بيرجع على الكارت خلال تلات أيام.", "whenAr": "عند طلب استرداد" }
+        ],
+        "egyptianMistakes": [{ "wrong": "Make me a discount.", "right": "Could you offer a discount?", "whyAr": "الخصم بياخد give / offer مش make." }],
+        "grammarTip": { "titleAr": "استخدام One / Ones لتجنب تكرار الاسم", "ruleId": "one_ones_shopping", "explanationAr": "بدل تكرار كلمة jacket قول Do you have a larger one?.", "exampleEn": "This shirt is tight—do you have a looser one?", "exampleAr": "القميص ده ضيق — عندكم واحد أوسع؟" },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "إزاي تنطق receipt صح؟", "options": ["/rɪˈsiːpt/", "/rɪˈsiːt/ (حرف p سايلنت)", "/ˈres.ə.pi/"], "correctIndex": 1, "explanationAr": "حرف p في receipt لا يُنطق." },
+          { "id": "q2", "questionAr": "تقول إيه لو عايز تبدل مقاس؟", "options": ["Can I exchange this for a medium?", "Can I change money?", "Give me another."], "correctIndex": 0, "explanationAr": "exchange for هو الفعل المظبوط." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Store Clerk",
+            "partnerLineEn": "Hello! How can I help you today?",
+            "partnerLineAr": "أهلاً! أقدر أساعدك إزاي النهاردة؟",
+            "options": [
+              { "id": "o1", "textEn": "Hi, I'd like to return this USB hub—it stopped working. Here's my receipt.", "textAr": "أهلاً، عايز أرجّع وصلة الـ USB دي — وقفت عن الشغل. اتفضل الإيصال.", "register": "natural", "quality": "best", "feedbackAr": "واضحة ومرتبة ومعاها الإيصال!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Your product is broken!", "textAr": "حادة زيادة.", "register": "casual", "quality": "needs_work", "feedbackAr": "قولها بهدوء مع طلب الاستبدال أو الاسترداد.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Store Clerk",
+            "partnerLineEn": "Sorry about that! Would you prefer a replacement or a refund?",
+            "partnerLineAr": "آسف على ده! تفضل استبدال بواحدة جديدة ولا استرداد الفلوس؟",
+            "options": [
+              { "id": "o3", "textEn": "A replacement would be great, thanks!", "textAr": "استبدال هيكون ممتاز، شكرًا!", "register": "natural", "quality": "best", "feedbackAr": "ممتاز!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Give money.", "textAr": "ناقصة.", "register": "casual", "quality": "needs_work", "feedbackAr": "قول I'd prefer a refund, please.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اتدرب على حوار استرجاع منتج مكسور ومعاك الإيصال في 3 جمل.",
+        "rescuePhraseIds": ["sent_51", "sent_54"]
+      },
+      "B1": {
+        "levelSummaryAr": "التعامل مع خطأ في الخصم أو الفاتورة المزدوجة على الكارت.",
+        "vocabLemmas": ["discrepancy", "charge", "refund", "receipt", "verify"],
+        "essentialExpressions": [
+          { "natural": "My card was charged twice for the same order—could you help reverse one?", "formal": "I noticed a duplicate charge on my card; I request a reversal.", "casual": "I got double-charged—can we fix that?", "ar": "الكارت اتخصم منه مرتين على نفس الطلب — ممكن نلغي واحدة؟" },
+          { "natural": "Could you email me a void receipt showing only one settled charge?", "formal": "Could you please provide written confirmation of the voided transaction?", "casual": "Mind sending a confirmation email so I can show my bank?", "ar": "ممكن تبعتلي إيصال إلغاء يوضح إن عملية واحدة بس اللي اتخصمت؟" }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "إنت", "en": "Hi! I checked my banking app and noticed two identical charges from your store.", "ar": "أهلاً! راجعت تطبيق البنك ولاحظت خصمين متطابقين من محلكم." },
+          { "id": "d2", "speaker": "Manager", "roleAr": "المدير", "en": "Let me check our terminal log. Ah, the first tap timed out and stayed pending.", "ar": "خليني أفحص سجل الماكينة. آه، أول لمسة فصلت وفضلت معلقة." },
+          { "id": "d3", "speaker": "You", "roleAr": "إنت", "en": "Okay, how many days until the pending charge drops off?", "ar": "تمام، هتاخد كام يوم على ما العملية المعلقة تتلغي؟" },
+          { "id": "d4", "speaker": "Manager", "roleAr": "المدير", "en": "Usually 2 to 3 business days—here is a void receipt just in case.", "ar": "عادةً من يومين لتلات أيام عمل — واتفضل إيصال الإلغاء احتياطي." }
+        ],
+        "expectedResponses": [
+          { "en": "Thank you for the void receipt—that gives me peace of mind.", "ar": "شكرًا على إيصال الإلغاء — ده ريّح بالي.", "whenAr": "لما تاخد إثبات إلغاء" },
+          { "en": "If it doesn't clear in 3 days, call us with this reference code.", "ar": "لو مرجعتش خلال 3 أيام، كلمنا بالكود المرجعي ده.", "whenAr": "رد خدمة العملاء" }
+        ],
+        "egyptianMistakes": [{ "wrong": "The bank took my money two times.", "right": "My card was charged twice.", "whyAr": "charged twice هو المصطلح المالي الدقيق." }],
+        "grammarTip": { "titleAr": "استخدام Passive للعمليات البنكية", "ruleId": "passive_banking", "explanationAr": "نقول My card was charged twice بدل The machine took.", "exampleEn": "The duplicate charge was automatically refunded.", "exampleAr": "الخصم المكرر اترد تلقائيًا." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "إيه معنى 'pending charge'؟", "options": ["خصم نهائي", "مبلغ معلق مؤقتًا وهيتلغي", "خصم إضافي"], "correctIndex": 1, "explanationAr": "pending معناها معلق قيد المعالجة." },
+          { "id": "q2", "questionAr": "أيهما أدق؟", "options": ["My card was charged twice.", "My card paid twice.", "I bought two times."], "correctIndex": 0, "explanationAr": "was charged twice." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Support Rep",
+            "partnerLineEn": "I see only one settled transaction on our side.",
+            "partnerLineAr": "ظاهر عندنا عملية واحدة فقط مؤكدة.",
+            "options": [
+              { "id": "o1", "textEn": "Could you email me a confirmation showing only one settled charge so I can share it with my bank?", "textAr": "ممكن تبعتلي إيميل تأكيد إن عملية واحدة بس اللي اتسحبت عشان أبعته للبنك؟", "register": "natural", "quality": "best", "feedbackAr": "تصرف ذكي وعملي جدًا!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "You are lying!", "textAr": "اتهام غير مهني.", "register": "casual", "quality": "needs_work", "feedbackAr": "اطلب إثبات كتابي بهدوء.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Support Rep",
+            "partnerLineEn": "Sure! What email address should I send the receipt confirmation to?",
+            "partnerLineAr": "أكيد! أبعت تأكيد الإيصال على أنهي إيميل؟",
+            "options": [
+              { "id": "o3", "textEn": "Please send it to the email on my account, and let me know the reference number.", "textAr": "ابعته على الإيميل المسجل في حسابي، وقولي الرقم المرجعي.", "register": "natural", "quality": "best", "feedbackAr": "ممتاز ومنظم!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Any email.", "textAr": "أي إيميل.", "register": "casual", "quality": "needs_work", "feedbackAr": "حدد الإيميل المسجل عشان تستلم الإثبات فعلاً.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب رسالة دعم فني تطلب فيها إلغاء خصم مكرر على كارتك.",
+        "rescuePhraseIds": ["sent_82", "sent_51"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "doctor-and-pharmacy",
+    "titleEn": "At the Doctor & Pharmacy: Describing Symptoms",
+    "titleAr": "عند الدكتور وفي الصيدلية: حجز الموعد ووصف الأعراض",
+    "category": "health_appointments",
+    "tracks": ["everyday", "travel"],
+    "overviewAr": "لو تعبت وإنت مسافر أو بتحجز كشف أونلاين، لازم تعرف توصف وجعك أو أعراضك بوضوح وتفهم تعليمات الدواء.",
+    "objectivesAr": ["حجز موعد عيادة", "وصف الأعراض والوجع ومدتها", "طلب دواء من الصيدلية وفهم الجرعة"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["A2"],
+    "levels": {
+      "A2": {
+        "levelSummaryAr": "حجز الموعد ووصف الأعراض والسؤال عن الجرعة.",
+        "vocabLemmas": ["doctor", "appointment", "symptom", "pain", "medicine"],
+        "essentialExpressions": [
+          { "natural": "I'd like to book an appointment—I've had a fever since yesterday.", "formal": "I would like to schedule an appointment; I have been experiencing a fever since yesterday.", "casual": "Can I see a doctor today? I've had a fever since yesterday.", "ar": "عايز أحجز ميعاد — عندي سخونية من إمبارح." },
+          { "natural": "How often should I take this medicine?", "formal": "What is the recommended dosage for this medication?", "casual": "How many times a day do I take this?", "ar": "آخد الدواء ده كام مرة في اليوم؟" }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Doctor", "roleAr": "الدكتور", "en": "Hello! What symptoms are you having today?", "ar": "أهلاً! إيه الأعراض اللي عندك النهاردة؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "I have a sore throat, a mild fever, and body aches since yesterday evening.", "ar": "عندي التهاب في الزور وسخونية خفيفة وتكسير في جسمي من إمبارح بالليل." },
+          { "id": "d3", "speaker": "Doctor", "roleAr": "الدكتور", "en": "Do you have any medicine allergies?", "ar": "عندك حساسية من أي أدوية؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "No allergies. How often should I take the medicine?", "ar": "مفيش حساسية. آخد الدواء كل قد إيه؟" }
+        ],
+        "expectedResponses": [
+          { "en": "Take one tablet every 8 hours after food and drink plenty of water.", "ar": "خد قرص كل 8 ساعات بعد الأكل واشرب مية كتير.", "whenAr": "تعليمات الدكتور أو الصيدلي" },
+          { "en": "Come back if the fever lasts more than three days.", "ar": "ارجع لو السخونية فضلت أكتر من تلات أيام.", "whenAr": "تنبيه الطبيب" }
+        ],
+        "egyptianMistakes": [{ "wrong": "I drink the medicine.", "right": "I take the medicine.", "whyAr": "الأدوية دايمًا بتاخد take medicine مش drink." }],
+        "grammarTip": { "titleAr": "استخدام Since مع بداية المرض", "ruleId": "since_symptoms", "explanationAr": "لما توصف مرض بدأ من وقت ولسه موجود قول I've had a headache since morning.", "exampleEn": "I've had back pain since Monday.", "exampleAr": "عندي وجع في ضهري من يوم الاتنين." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "اختار الفعل الصح للدواء:", "options": ["Drink medicine", "Take medicine", "Eat medicine"], "correctIndex": 1, "explanationAr": "take medicine." },
+          { "id": "q2", "questionAr": "ميعاد الدكتور اسمه:", "options": ["Date", "Appointment", "Interview"], "correctIndex": 1, "explanationAr": "appointment." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Pharmacist",
+            "partnerLineEn": "Hi! How can I help you today?",
+            "partnerLineAr": "أهلاً! أساعدك إزاي النهاردة؟",
+            "options": [
+              { "id": "o1", "textEn": "Hi, do you have something for a headache and sore throat?", "textAr": "أهلاً، عندك حاجة للصداع واحتقان الزور؟", "register": "natural", "quality": "best", "feedbackAr": "واضحة ومباشرة جدًا!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "I want drink for head.", "textAr": "صياغة غير طبيعية.", "register": "casual", "quality": "needs_work", "feedbackAr": "قول something for a headache.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Pharmacist",
+            "partnerLineEn": "Yes, take one tablet every 8 hours after meals.",
+            "partnerLineAr": "أيوة، خد قرص كل 8 ساعات بعد الأكل.",
+            "options": [
+              { "id": "o3", "textEn": "Got it, thank you! Does it cause drowsiness?", "textAr": "فهمت، شكرًا! هل بيسبب نعاس؟", "register": "natural", "quality": "best", "feedbackAr": "سؤال ذكي جدًا ومفيد!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Okay.", "textAr": "تمام.", "register": "casual", "quality": "acceptable", "feedbackAr": "ممتاز لو تسأل هل ينفع تسوق بعده أو بيسبب نعاس.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اوصف لصيدلي أعراض برد خفيف في 3 جمل واسأل عن الجرعة.",
+        "rescuePhraseIds": ["sent_50", "sent_83"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "education-asking-clarification",
+    "titleEn": "In Class or Course: Asking for Clarification",
+    "titleAr": "في الكورس أو المحاضرة: طلب التوضيح والمشاركة",
+    "category": "education_learning",
+    "tracks": ["everyday"],
+    "overviewAr": "لما تدرس كورس أونلاين أو تحضر محاضرة بالإنجليزي، متخافش تسأل المدرب يوضح نقطة أو يديك مثال.",
+    "objectivesAr": ["الاستئذان لسؤال المدرس", "طلب مثال عملي لفهم فكرة صعبة", "السؤال عن المنهج ومواعيد التسليم"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["A2"],
+    "levels": {
+      "A2": {
+        "levelSummaryAr": "سؤال المحاضر عن جزء مش واضح أو مواعيد الامتحان.",
+        "vocabLemmas": ["study", "clarify", "explain", "understand", "example"],
+        "essentialExpressions": [
+          { "natural": "Excuse me, could you explain that last part one more time?", "formal": "Excuse me, Professor, could you clarify the final point again?", "casual": "Wait, can you go over that last part again?", "ar": "لو سمحت، ممكن تشرح الجزء الأخير ده مرة كمان؟" },
+          { "natural": "Which chapters are included in next week's exam?", "formal": "Could you confirm the chapters covered on next week's exam?", "casual": "What chapters do we need to study for next week?", "ar": "أنهي فصول داخلة في امتحان الأسبوع الجاي؟" }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "الطالب", "en": "Excuse me, could you give a quick example of how subnet masks work in practice?", "ar": "لو سمحت، ممكن تدينا مثال سريع إزاي الـ Subnet Mask بيشتغل عمليًا؟" },
+          { "id": "d2", "speaker": "Instructor", "roleAr": "المدرب", "en": "Great question! Think of it as separating the neighborhood name from the house number.", "ar": "سؤال حلو! اعتبره بيفصل اسم الحي عن رقم البيت." },
+          { "id": "d3", "speaker": "You", "roleAr": "الطالب", "en": "Oh, that makes a lot of sense! Thank you.", "ar": "آه، كده وضحت جدًا! شكرًا." },
+          { "id": "d4", "speaker": "Instructor", "roleAr": "المدرب", "en": "Anytime—always ask when something isn't clear.", "ar": "في أي وقت — اسأل دايمًا لما حاجة متبقاش واضحة." }
+        ],
+        "expectedResponses": [
+          { "en": "Glad that clicked! Let's try a practice problem together.", "ar": "مبسوط إنها وصلت! خلينا نحل تمرين سوا.", "whenAr": "في المحاضرة" },
+          { "en": "Yes, Chapters 1 through 4 are on next week's quiz.", "ar": "أيوة، الفصول من 1 لـ 4 داخلة في امتحان الأسبوع الجاي.", "whenAr": "عند السؤال عن المنهج" }
+        ],
+        "egyptianMistakes": [{ "wrong": "Doctor, explain me this rule.", "right": "Could you explain this rule to me?", "whyAr": "ما تنساش: explain + الشيء + to me (مش explain me)." }],
+        "grammarTip": { "titleAr": "استخدام Explain ... to me", "ruleId": "explain_to_me", "explanationAr": "دايمًا الشيء الأول وبعده to + الشخص.", "exampleEn": "Can you explain the assignment to us?", "exampleAr": "ممكن تشرح لنا الواجب؟" },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "اختار الجملة السليمة:", "options": ["Explain me this.", "Explain this to me.", "Explain for me this."], "correctIndex": 1, "explanationAr": "explain + الشيء + to + الشخص." },
+          { "id": "q2", "questionAr": "لو المدرس شرح وفهمت خلاص تقول:", "options": ["That makes sense, thank you!", "I understand nothing.", "Repeat."], "correctIndex": 0, "explanationAr": "That makes sense طبيعية جدًا." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Course Instructor",
+            "partnerLineEn": "Any questions before we end today's session?",
+            "partnerLineAr": "في أي أسئلة قبل ما ننهي محاضرة النهاردة؟",
+            "options": [
+              { "id": "o1", "textEn": "Yes—could you clarify the deadline for submitting our lab report?", "textAr": "أيوة — ممكن توضح آخر ميعاد لتسليم تقرير المعمل؟", "register": "natural", "quality": "best", "feedbackAr": "سؤال واضح ومهذب!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "When lab?", "textAr": "ناقصة.", "register": "casual", "quality": "needs_work", "feedbackAr": "استخدم جملة كاملة: When is the lab report due?", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Course Instructor",
+            "partnerLineEn": "It's due this Sunday at 11:59 PM. Should I explain any part of the lab instructions again?",
+            "partnerLineAr": "التسليم يوم الحد الساعة 11:59 بالليل. تحب أعيد شرح أي جزء من التعليمات؟",
+            "options": [
+              { "id": "o3", "textEn": "Could you explain the routing table step to us one more time?", "textAr": "ممكن تشرحلنا خطوة جدول التوجيه مرة كمان؟", "register": "natural", "quality": "best", "feedbackAr": "استخدام سليم لـ explain ... to us!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Explain me all.", "textAr": "صياغة غير سليمة.", "register": "casual", "quality": "needs_work", "feedbackAr": "قول explain it to me مش explain me.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب سؤالين تسألهم لمدرب كورس عن نقطة صعبة وعن ميعاد التسليم.",
+        "rescuePhraseIds": ["sent_92", "sent_42"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "requesting-leave-and-running-late",
+    "titleEn": "Requesting Leave & Saying You're Running Late",
+    "titleAr": "طلب إجازة أو الإبلاغ بالتأخير عن الشغل",
+    "category": "work_professional",
+    "tracks": ["work"],
+    "overviewAr": "من أكتر المواقف اليومية في الشغل: إزاي تطلب يوم إجازة بأدب أو تبلغ مديرك إنك هتتأخر أو واخد إجازة مرضي.",
+    "objectivesAr": ["صياغة طلب إجازة سنوية أو مرضية", "الإبلاغ عن التأخير قبل الميعاد بشكل احترافي"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["A2"],
+    "levels": {
+      "A2": {
+        "levelSummaryAr": "إبلاغ المدير بالتأخير أو الإجازة في رسالة واضحة.",
+        "vocabLemmas": ["late", "leave", "sick", "traffic", "permission"],
+        "essentialExpressions": [
+          { "natural": "Sorry, I'm running about 20 minutes late due to heavy traffic.", "formal": "I apologize; I am delayed by 20 minutes due to traffic.", "casual": "Stuck in traffic—should be there in 20 mins!", "ar": "آسف، هتأخر حوالي 20 دقيقة بسبب الزحمة." },
+          { "natural": "I'd like to request a day off next Thursday if that works.", "formal": "I would like to request annual leave for next Thursday.", "casual": "Hey, okay if I take next Thursday off?", "ar": "عايز أطلب يوم الخميس الجاي إجازة لو يناسب الشغل." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "إنت", "en": "Good morning, Ahmed. Sorry to message early—I'm feeling unwell with a fever today, so I need to take a sick day.", "ar": "صباح الخير يا أحمد. آسف ببعت بدري — حاسس إني تعبان بسخونية النهاردة، فمحتاج آخد إجازة مرضية." },
+          { "id": "d2", "speaker": "Manager", "roleAr": "المدير", "en": "Sorry to hear that! Rest up. Do you have any urgent tickets open?", "ar": "ألف سلامة! ارتاح. في أي تذاكر عاجلة مفتوحة معاك؟" },
+          { "id": "d3", "speaker": "You", "roleAr": "إنت", "en": "Just one—Karim already knows the context and agreed to cover it for me today.", "ar": "واحدة بس — كريم عارف تفاصيلها ووافق يغطيها مكاني النهاردة." },
+          { "id": "d4", "speaker": "Manager", "roleAr": "المدير", "en": "Awesome, thanks for arranging coverage. Get well soon!", "ar": "ممتاز، شكرًا إنك رتبت التغطية. ألف سلامة!" }
+        ],
+        "expectedResponses": [
+          { "en": "Approved—enjoy your day off!", "ar": "موافق — استمتع بإجازتك!", "whenAr": "عند طلب الإجازة" },
+          { "en": "Thanks for letting us know early; drive safely!", "ar": "شكرًا إنك عرفتنا بدري؛ سوق بالراحة!", "whenAr": "عند الإبلاغ بالتأخير" }
+        ],
+        "egyptianMistakes": [{ "wrong": "I want vacation tomorrow.", "right": "I'd like to request a day off tomorrow.", "whyAr": "إجازة يوم اسمها day off أو leave؛ vacation إجازة سفر طويلة." }],
+        "grammarTip": { "titleAr": "الفرق بين Day off وLeave وVacation", "ruleId": "leave_vs_vacation", "explanationAr": "يوم واحد = day off؛ إجازة رسمية/مرضي = annual/sick leave؛ مصيف أو سفر = vacation.", "exampleEn": "I'm taking two days off next week.", "exampleAr": "هاخد يومين إجازة الأسبوع الجاي." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "لما تتأخر في الطريق بتقول إيه؟", "options": ["I am delay.", "I'm running late due to traffic.", "I will come after."], "correctIndex": 1, "explanationAr": "running late هي الأشيع والأكثر طبيعية." },
+          { "id": "q2", "questionAr": "إجازة مرضي ليوم واحد اسمها:", "options": ["sick day / sick leave", "ill vacation", "doctor holiday"], "correctIndex": 0, "explanationAr": "sick day / sick leave." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Manager",
+            "partnerLineEn": "Hey, the morning standup starts in 5 minutes—are you joining?",
+            "partnerLineAr": "أهلاً، اجتماع الصبح هيبدأ بعد 5 دقايق — داخل؟",
+            "options": [
+              { "id": "o1", "textEn": "Sorry, I'm running 15 minutes late due to heavy traffic—please go ahead and start without me!", "textAr": "آسف، هتأخر 15 دقيقة بسبب الزحمة — اتفضلوا ابدأوا من غيري!", "register": "natural", "quality": "best", "feedbackAr": "أسلوب مهذب وواضح!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Wait for me 15 minutes.", "textAr": "استنوني 15 دقيقة.", "register": "casual", "quality": "needs_work", "feedbackAr": "بلاش تطلب من فريق كامل يستناك؛ استأذن يبدأوا.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Manager",
+            "partnerLineEn": "Got it, thanks for the heads-up! Anything we should cover for you?",
+            "partnerLineAr": "فهمت، شكرًا على التنبيه! في حاجة نغطيها عنك؟",
+            "options": [
+              { "id": "o3", "textEn": "All good—I sent my status in the team chat so everyone can see it.", "textAr": "كله تمام — بعت تحديثي في شات الفريق عشان الكل يشوفه.", "register": "natural", "quality": "best", "feedbackAr": "تصرف احترافي ممتاز!", "nextNodeId": null },
+              { "id": "o4", "textEn": "No.", "textAr": "مختصرة.", "register": "casual", "quality": "acceptable", "feedbackAr": "الأفضل تشكره وتبعت تحديثك في الشات.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب رسالة طلب إجازة يوم الخميس مع توضيح مين هيغطي شغلك.",
+        "rescuePhraseIds": ["sent_3", "sent_4"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "customer-service-complaint",
+    "titleEn": "Handling a Service Complaint Calmly",
+    "titleAr": "التعامل مع خدمة العملاء أو عميل غاضب",
+    "category": "public_unexpected",
+    "tracks": ["work", "everyday"],
+    "overviewAr": "سواء بتقدم شكوى لشركة نت أو بترد إنت على عميل متضايق في شغلك، الهدوء والتعاطف هما مفتاح الحل.",
+    "objectivesAr": ["تقديم شكوى واضحة بالبيانات", "امتصاص غضب عميل والالتزام بخطوة عملية"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["B1"],
+    "levels": {
+      "B1": {
+        "levelSummaryAr": "إدارة شكوى خدمة عملاء من الطرفين بهدوء ووضوح.",
+        "vocabLemmas": ["customer", "complaint", "handle", "resolve", "patient"],
+        "essentialExpressions": [
+          { "natural": "I completely understand how frustrating this is—let's get it resolved right away.", "formal": "I sincerely apologize for the inconvenience; resolving this is our immediate priority.", "casual": "I totally get why that's annoying—let's fix it right now.", "ar": "فاهم تمامًا قد إيه الموضوع يضايق — خلينا نحله حالاً." },
+          { "natural": "I've confirmed a slot for you tomorrow morning and sent a text confirmation.", "formal": "I have scheduled your priority appointment and sent a written confirmation.", "casual": "Locked in tomorrow morning for you—just sent you a confirmation text.", "ar": "أكدتلك ميعاد بكرة الصبح وبعتلك رسالة تأكيد." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Customer", "roleAr": "عميل", "en": "I've been waiting three days for my internet installation and nobody called me!", "ar": "بقالي تلات أيام مستني تركيب النت ومحدش كلمني!" },
+          { "id": "d2", "speaker": "You", "roleAr": "ممثل الخدمة", "en": "I completely understand how frustrating that wait is, and I'm really sorry for the lack of communication.", "ar": "فاهم تمامًا قد إيه الانتظار ده يضايق، وبعتذر جدًا عن نقص المتابعة." },
+          { "id": "d3", "speaker": "Customer", "roleAr": "عميل", "en": "So when is someone actually coming?", "ar": "طب إمتى فعليًا حد هيجي؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "ممثل الخدمة", "en": "Let me check our technician schedule right now—I can confirm a slot tomorrow between 10 and 12 and send you an SMS confirmation.", "ar": "خليني أشوف جدول الفنيين حالاً — أقدر أكدلك ميعاد بكرة ما بين 10 و12 وأبعتلك رسالة تأكيد." }
+        ],
+        "expectedResponses": [
+          { "en": "Thank you—that confirmation text helps a lot.", "ar": "شكرًا — رسالة التأكيد دي مطمئنة جدًا.", "whenAr": "بعد تحديد ميعاد مؤكد" },
+          { "en": "Appreciate you taking ownership of this.", "ar": "مقدر جدًا اهتمامك بحل الموضوع.", "whenAr": "رد عميل راضي" }
+        ],
+        "egyptianMistakes": [{ "wrong": "Don't be angry, sir.", "right": "I completely understand your frustration; let's fix this.", "whyAr": "جملة Don't be angry بتعصب العميل زيادة!" }],
+        "grammarTip": { "titleAr": "استخدام How + صفة للتعاطف", "ruleId": "empathy_how_adj", "explanationAr": "I understand how frustrating/inconvenient this is بتظهر فهم حقيقي لمشاعر العميل.", "exampleEn": "I see how inconvenient that delay was for your business.", "exampleAr": "شايف قد إيه التأخير ده عطل شغلك." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "إيه أول جملة تهدّي بيها عميل متعصب؟", "options": ["Calm down!", "I completely understand how frustrating this is.", "It's not my fault."], "correctIndex": 1, "explanationAr": "التعاطف الصادق بيفتح باب الحل." },
+          { "id": "q2", "questionAr": "حرف الجر الصح مع complain:", "options": ["Complain about", "Complain from", "Complain in"], "correctIndex": 0, "explanationAr": "complain about." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Frustrated Client",
+            "partnerLineEn": "Our restaurant POS system froze right during Friday dinner rush!",
+            "partnerLineAr": "سيستم الكاشير في المطعم هنج وقت زحمة عشا يوم الجمعة!",
+            "options": [
+              { "id": "o1", "textEn": "I know how stressful dinner rush is—let's switch to offline queue mode right now so you keep taking orders, then I'll check the sync.", "textAr": "عارف قد إيه وقت الذروة مضغوط — خلينا نحول لوضع الأوفلاين حالاً عشان تستمر الطلبات، وبعدين أفحص المزامنة.", "register": "natural", "quality": "best", "feedbackAr": "أولوية ذكية جدًا: استمرار شغل العميل أولاً!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Send me an email on Sunday.", "textAr": "ابعتلي إيميل يوم الحد.", "register": "casual", "quality": "needs_work", "feedbackAr": "مشكلة وقت الذروة محتاجة حل طوارئ فوري!", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Frustrated Client",
+            "partnerLineEn": "Okay, offline mode is taking orders again! When will you check why it froze?",
+            "partnerLineAr": "تمام، وضع الأوفلاين بياخد طلبات تاني! هتفحص سبب التهنيج إمتى؟",
+            "options": [
+              { "id": "o3", "textEn": "I'll inspect the logs tonight after closing so you won't lose a single minute during dinner rush.", "textAr": "هفحص السجلات بالليل بعد ما تقفلوا عشان متخسرش دقيقة واحدة وقت الزحمة.", "register": "natural", "quality": "best", "feedbackAr": "خدمة عملاء من الدرجة الأولى!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Later.", "textAr": "بعدين.", "register": "casual", "quality": "needs_work", "feedbackAr": "حدد توقيت واضح يطمن العميل.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب رد من 3 جمل لعميل بيشتكي من بطء النظام وقت الذروة.",
+        "rescuePhraseIds": ["sent_47", "sent_44"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "asking-for-directions-in-city",
+    "titleEn": "Asking for & Giving Directions in the City",
+    "titleAr": "السؤال عن الاتجاهات والمواصلات في الشارع",
+    "category": "travel_transport",
+    "tracks": ["travel", "everyday"],
+    "overviewAr": "عشان متوهش في مدينة جديدة: إزاي تسأل عن أقرب محطة مترو أو أتوبيس وتفهم كلمات الاتجاهات بسرعة.",
+    "objectivesAr": ["السؤال عن المكان بأدب", "فهم كلمات الاتجاهات (turn left, go straight, across from)"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["A1"],
+    "levels": {
+      "A1": {
+        "levelSummaryAr": "أسئلة الاتجاهات الأساسية وفهم الوصف.",
+        "vocabLemmas": ["street", "bus", "direction", "near", "arrive"],
+        "essentialExpressions": [
+          { "natural": "Excuse me, how do I get to the nearest metro station?", "formal": "Excuse me, could you direct me to the closest metro station?", "casual": "Hey, which way is the metro?", "ar": "لو سمحت، أوصل لأقرب محطة مترو إزاي؟" },
+          { "natural": "Does this bus stop near the main square?", "formal": "Excuse me, does this bus go to the main square?", "casual": "Hey, does this bus pass the main square?", "ar": "الأتوبيس ده بيوقف عند الميدان الرئيسي؟" }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "إنت", "en": "Excuse me, how do I get to Central Station from here?", "ar": "لو سمحت، أوصل المحطة المركزية من هنا إزاي؟" },
+          { "id": "d2", "speaker": "Local", "roleAr": "أحد المارة", "en": "Walk straight down this street for five minutes, then turn right at the bank.", "ar": "امشي طوالي في الشارع ده خمس دقايق، وبعدين لف يمين عند البنك." },
+          { "id": "d3", "speaker": "You", "roleAr": "إنت", "en": "Turn right at the bank—got it. Is it far?", "ar": "ألف يمين عند البنك — فهمت. هي بعيدة؟" },
+          { "id": "d4", "speaker": "Local", "roleAr": "أحد المارة", "en": "Not at all, it's right across from the park.", "ar": "لأ خالص، في وش الجنينة على طول." }
+        ],
+        "expectedResponses": [
+          { "en": "You can't miss it!", "ar": "واضحة جدًا ومش هتتوه عنها!", "whenAr": "بعد وصف مكان ظاهر" },
+          { "en": "Yes, get off in three stops.", "ar": "أيوة، انزل بعد تلات محطات.", "whenAr": "من سائق الأتوبيس" }
+        ],
+        "egyptianMistakes": [{ "wrong": "Walk on straight.", "right": "Walk straight ahead.", "whyAr": "امشي طوالي = Go/Walk straight ahead (بدون on)." }],
+        "grammarTip": { "titleAr": "حروف المكان البسيطة", "ruleId": "place_prepositions", "explanationAr": "across from = في وش، next to = جنب، on the corner = على الناصية.", "exampleEn": "The pharmacy is next to the hotel.", "exampleAr": "الصيدلية جنب الفندق." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "إيه معنى 'You can't miss it'؟", "options": ["هتتوه فيها", "المكان واضح جدًا وأكيد هتشوفه", "المكان مقفول"], "correctIndex": 1, "explanationAr": "تعبير مشهور معناه مش ممكن تفوتك." },
+          { "id": "q2", "questionAr": "اختار الجملة الصح:", "options": ["How I go metro?", "How do I get to the metro?", "Where go metro?"], "correctIndex": 1, "explanationAr": "How do I get to...?" }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Bus Driver",
+            "partnerLineEn": "Next stop is City Mall.",
+            "partnerLineAr": "المحطة الجاية سيتي مول.",
+            "options": [
+              { "id": "o1", "textEn": "Excuse me, does this bus go to the airport, or should I get off here?", "textAr": "لو سمحت، الأتوبيس ده بيروح المطار، ولا أنزل هنا؟", "register": "natural", "quality": "best", "feedbackAr": "سؤال واضح واستخدام ممتاز لـ get off!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Airport?", "textAr": "كلمة واحدة.", "register": "casual", "quality": "acceptable", "feedbackAr": "المعنى مفهوم بس الأفضل جملة كاملة.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Bus Driver",
+            "partnerLineEn": "Get off here and take shuttle bus 12 across the street.",
+            "partnerLineAr": "انزل هنا وخد باص 12 من الناحية التانية للشارع.",
+            "options": [
+              { "id": "o3", "textEn": "Thank you so much! Have a great day.", "textAr": "شكرًا جدًا! يوم سعيد.", "register": "natural", "quality": "best", "feedbackAr": "لطف واحترام!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Okay.", "textAr": "ماشي.", "register": "casual", "quality": "acceptable", "feedbackAr": "دايمًا اشكر اللي ساعدك في الطريق.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اسأل عن مكان أقرب صيدلية وميعاد أتوبيس المطار في جملتين.",
+        "rescuePhraseIds": ["sent_35", "sent_41"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "home-maintenance-issue",
+    "titleEn": "Reporting a Home Maintenance Issue",
+    "titleAr": "التبليغ عن عطل سباكة أو تكييف في السكن",
+    "category": "public_unexpected",
+    "tracks": ["everyday", "travel"],
+    "overviewAr": "لو عايش بره مصر أو مأجر شقة، إزاي تبلغ المالك أو فني الصيانة عن تسريب مية أو عطل كهرباء.",
+    "objectivesAr": ["وصف العطل في البيت بدقة", "تحديد ميعاد دخول فني الصيانة"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["A2"],
+    "levels": {
+      "A2": {
+        "levelSummaryAr": "تبليغ المالك بعطل وترتيب ميعاد الصيانة.",
+        "vocabLemmas": ["fix", "water", "available", "replace", "schedule"],
+        "essentialExpressions": [
+          { "natural": "The kitchen sink is leaking—could you send someone to fix it today?", "formal": "I am reporting a leak under the kitchen sink and request maintenance assistance.", "casual": "Sink is leaking—can a plumber come by today?", "ar": "حوض المطبخ بيسرّب مية — ممكن تبعتوا حد يصلحه النهاردة؟" },
+          { "natural": "I'll be home after 4 PM if the technician can come then.", "formal": "I will be available at the apartment after 4:00 PM for the repair.", "casual": "I'm home from 4 PM onward if that works for the tech.", "ar": "هكون في البيت بعد الساعة 4 العصر لو يناسب الفني يجي." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "إنت", "en": "Hi! The kitchen sink started leaking water this morning.", "ar": "أهلاً! حوض المطبخ بدأ يسرب مية النهاردة الصبح." },
+          { "id": "d2", "speaker": "Landlord", "roleAr": "المالك", "en": "Oh no, is it leaking heavily or just dripping?", "ar": "يا ساتر، بيسرب جامد ولا بينقط بس؟" },
+          { "id": "d3", "speaker": "You", "roleAr": "إنت", "en": "Just dripping when we run the tap, so I put a bucket under it. Are technicians available this afternoon?", "ar": "بينقط بس لما نفتح الحنفية، فحطيت جردل تحته. هل فيه فني متاح النهاردة بعد الضهر؟" },
+          { "id": "d4", "speaker": "Landlord", "roleAr": "المالك", "en": "Yes, a plumber can arrive between 3 and 5 PM.", "ar": "أيوة، السباك يقدر يجي ما بين الساعة 3 و5 العصر." }
+        ],
+        "expectedResponses": [
+          { "en": "Thanks, I'll be home from 3 PM onward.", "ar": "شكرًا، هكون في البيت من الساعة 3.", "whenAr": "لتأكيد التواجد في الشقة" },
+          { "en": "Our technician will ring the bell 15 minutes before arriving.", "ar": "الفني هيتصل بيك قبل ما يوصل بـ 15 دقيقة.", "whenAr": "رد شركة الصيانة" }
+        ],
+        "egyptianMistakes": [{ "wrong": "The water is going down from the sink.", "right": "The sink is leaking.", "whyAr": "تسريب المية أو الغاز اسمه leaking." }],
+        "grammarTip": { "titleAr": "استخدام Started + verb-ing", "ruleId": "started_ing_maintenance", "explanationAr": "لما توصف عطل بدأ فجأة: It started leaking / making a strange noise.", "exampleEn": "The AC started making a loud noise last night.", "exampleAr": "التكييف بدأ يعمل صوت عالي إمبارح بالليل." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "كلمة 'يسرّب مية' بالإنجليزي:", "options": ["leaking", "swimming", "opening"], "correctIndex": 0, "explanationAr": "leaking." },
+          { "id": "q2", "questionAr": "اختار الوصف الأوضح:", "options": ["The pipe started leaking.", "The pipe broke water.", "Water comes."], "correctIndex": 0, "explanationAr": "started leaking." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Building Maintenance",
+            "partnerLineEn": "What time are you available for our technician to enter apartment 4B?",
+            "partnerLineAr": "إنت متاح الساعة كام عشان الفني يدخل شقة 4B؟",
+            "options": [
+              { "id": "o1", "textEn": "I'm available after 4 PM today, or anytime tomorrow morning.", "textAr": "أنا متاح بعد الساعة 4 العصر النهاردة، أو أي وقت بكرة الصبح.", "register": "natural", "quality": "best", "feedbackAr": "مرونة وتحديد واضح للمواعيد!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Come whenever.", "textAr": "تعالوا في أي وقت.", "register": "casual", "quality": "acceptable", "feedbackAr": "أفضل تحدد ساعات وجودك عشان الفني ميجيش وميلاقيش حد.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Building Maintenance",
+            "partnerLineEn": "Great, scheduled for 4:30 PM today. Please make sure the area under the sink is clear.",
+            "partnerLineAr": "ممتاز، اتحجزت الساعة 4:30 النهاردة. اتأكد بس إن تحت الحوض فاضي.",
+            "options": [
+              { "id": "o3", "textEn": "Will do—thank you for scheduling this so quickly!", "textAr": "حاضر — شكرًا إنك رتبت الميعاد بالسرعة دي!", "register": "natural", "quality": "best", "feedbackAr": "لطف وتأكيد واضح!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Ok.", "textAr": "تمام.", "register": "casual", "quality": "acceptable", "feedbackAr": "الشكر السريع بيدّي انطباع أجمل.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب رسالة من 3 سطور تبلغ فيها عن عطل في تكييف الشقة وتحدد ساعات تواجدك.",
+        "rescuePhraseIds": ["sent_84", "sent_44"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "banking-and-card-support",
+    "titleEn": "At the Bank: Card Issues & Opening an Account",
+    "titleAr": "في البنك: تفعيل الكارت وحل مشاكل السحب",
+    "category": "shopping_money",
+    "tracks": ["everyday", "travel"],
+    "overviewAr": "لما كارتك يقف في السفر أو تحتاج تفتح حساب أو تسأل عن مصاريف تحويل، مهم تعرف تتكلم بوضوح وأمان.",
+    "objectivesAr": ["السؤال عن شروط فتح الحساب", "الإبلاغ عن توقف الكارت أو سحب خاطئ"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["A2"],
+    "levels": {
+      "A2": {
+        "levelSummaryAr": "الاستفسار عن الحساب وتفعيل الكارت.",
+        "vocabLemmas": ["account", "passport", "pay", "confirm", "help"],
+        "essentialExpressions": [
+          { "natural": "Hi, my debit card was declined at a store—could you check why?", "formal": "Hello, my debit card was declined; could you please check the status of my account?", "casual": "Hey, my card isn't going through—can you check what's up?", "ar": "أهلاً، كارت الخصم اترفض في المحل — ممكن تشوف السبب؟" },
+          { "natural": "I'm traveling abroad next week and want to enable international card payments.", "formal": "I will be traveling internationally next week and would like to enable foreign transactions.", "casual": "Heading abroad next week—can you turn on international payments on my card?", "ar": "مسافر بره الأسبوع الجاي وعايز أفعل الدفع الدولي على الكارت." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "You", "roleAr": "إنت", "en": "Hi! My card got declined twice online today.", "ar": "أهلاً! الكارت بتاعي اترفض مرتين أونلاين النهاردة." },
+          { "id": "d2", "speaker": "Bank Rep", "roleAr": "موظف البنك", "en": "Let me verify your identity first—may I have your full name and date of birth?", "ar": "خليني أتأكد من هويتك الأول — ممكن اسمك الكامل وتاريخ الميلاد؟" },
+          { "id": "d3", "speaker": "You", "roleAr": "إنت", "en": "Sure, Abdelrahman Sheredah, April 2004.", "ar": "أكيد، عبد الرحمن شريده، أبريل 2004." },
+          { "id": "d4", "speaker": "Bank Rep", "roleAr": "موظف البنك", "en": "I see it—online international payments were disabled by default. I just enabled them for you.", "ar": "شايفها — الدفع الدولي أونلاين كان مقفول افتراضيًا. لسه فاتحهولك دلوقتي." }
+        ],
+        "expectedResponses": [
+          { "en": "Please try the payment again in five minutes.", "ar": "جرب الدفع تاني بعد خمس دقايق لو سمحت.", "whenAr": "بعد تفعيل الكارت" },
+          { "en": "Your international travel notice is now active on the card.", "ar": "تنبيه السفر الدولي اتفعل على كارتك دلوقتي.", "whenAr": "تأكيد البنك" }
+        ],
+        "egyptianMistakes": [{ "wrong": "The machine ate my card and refused.", "right": "The ATM retained my card / My card was declined.", "whyAr": "المصطلح الرسمي لرفض الكارت declined، واحتجاز الكارت في الماكينة retained." }],
+        "grammarTip": { "titleAr": "استخدام Passive لرفض الكارت", "ruleId": "card_declined_passive", "explanationAr": "نقول My card was declined مش My card declined.", "exampleEn": "My card was declined because of a daily limit.", "exampleAr": "كارتي اترفض بسبب الحد اليومي." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "إيه معنى 'My card was declined'؟", "options": ["الكارت اتقبل", "عملية الدفع اترفضت", "الكارت اتسرق"], "correctIndex": 1, "explanationAr": "declined = مرفوض." },
+          { "id": "q2", "questionAr": "أيهما صح؟", "options": ["My card was declined.", "My card refused.", "My card close."], "correctIndex": 0, "explanationAr": "was declined." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Bank Agent",
+            "partnerLineEn": "Hello! What brings you to the branch today?",
+            "partnerLineAr": "أهلاً بحضرتك! أساعدك إزاي في الفرع النهاردة؟",
+            "options": [
+              { "id": "o1", "textEn": "Hi, I'm traveling next week and want to make sure international card usage is enabled.", "textAr": "أهلاً، مسافر الأسبوع الجاي وعايز أتأكد إن استخدام الكارت الدولي متفعّل.", "register": "natural", "quality": "best", "feedbackAr": "خطوة ذكية وصياغة واضحة جدًا!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Open my card outside.", "textAr": "حرفية ومش واضحة.", "register": "casual", "quality": "needs_work", "feedbackAr": "استخدم enable international usage.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Bank Agent",
+            "partnerLineEn": "Enabled! Would you also like to check your daily spending limit?",
+            "partnerLineAr": "اتفعّل! تحب كمان نراجع الحد اليومي للصرف؟",
+            "options": [
+              { "id": "o3", "textEn": "Yes please—could you confirm the daily ATM and online payment limits?", "textAr": "أيوة لو سمحت — ممكن تأكدلي الحد اليومي للسحب والدفع أونلاين؟", "register": "natural", "quality": "best", "feedbackAr": "سؤال عملي جدًا قبل السفر!", "nextNodeId": null },
+              { "id": "o4", "textEn": "No thanks, bye.", "textAr": "لأ شكرًا، باي.", "register": "casual", "quality": "acceptable", "feedbackAr": "مراجعة الحدود اليومية بتحميك من توقف الكارت بره.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب مكالمة قصيرة لخدمة عملاء البنك تبلغ فيها إن الكارت اترفض أونلاين.",
+        "rescuePhraseIds": ["sent_82", "sent_41"]
+      }
+    },
+    "status": "approved"
+  }
+]

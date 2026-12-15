@@ -1,0 +1,498 @@
+[
+  {
+    "slug": "it-escalation-and-incident-report",
+    "titleEn": "IT Support: Writing an Incident Report & Handing Over",
+    "titleAr": "الدعم الفني: كتابة تقرير حادث وتسليم الشيفت",
+    "category": "it_support",
+    "tracks": ["it_support", "work"],
+    "overviewAr": "في شغل الشركات الكبيرة، نصف شغلك هو توثيق الأعطال صح وتسليمها للشيفت الجاي أو المستوى الأعلى بدون ما يضيع أي تفاصيل.",
+    "objectivesAr": ["كتابة Incident Report واضح ومختصر", "تسليم التذاكر المفتوحة لزميل الشيفت التاني"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["B1"],
+    "levels": {
+      "B1": {
+        "levelSummaryAr": "توثيق الأعراض، الفحوصات، والحالة الحالية للتذكرة.",
+        "vocabLemmas": ["incident", "report", "document", "escalate", "resolve"],
+        "essentialExpressions": [
+          { "natural": "I'm handing over two open tickets—all troubleshooting notes are documented inside.", "formal": "I am handing over two active incidents; complete diagnostic logs are documented in the system.", "casual": "Passing over two open tickets—everything I tried is in the notes!", "ar": "بسلمك تذكرتين مفتوحين — كل خطوات الفحص متسجلة جواهم." },
+          { "natural": "Most incidents are resolved, except one escalated ticket pending hardware inspection.", "formal": "All priority tickets have been resolved except one escalated hardware incident.", "casual": "Everything's closed except one hardware ticket waiting for tomorrow morning.", "ar": "أغلب الحوادث اتحلت، ما عدا تذكرة مصعّدة واحدة مستنية فحص الهاردوير." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Night Shift", "roleAr": "مهندس الشيفت الليلي", "en": "Hey! Ready for shift handover?", "ar": "أهلاً! جاهز لتسليم الشيفت؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Yes! Most tickets are resolved, except Ticket #402 for the HR printer.", "ar": "أيوة! أغلب التذاكر اتحلت، ما عدا تذكرة #402 لطابعة الـ HR." },
+          { "id": "d3", "speaker": "Night Shift", "roleAr": "مهندس الشيفت الليلي", "en": "What did you check on #402?", "ar": "فحصت إيه في #402؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "I restarted the spooler and verified the IP, so I escalated it to hardware support for a toner sensor check tomorrow at 9 AM.", "ar": "عملت ريستارت للـ Spooler واتأكدت من الـ IP، فصعّدتها لدعم الهاردوير يفحصوا حساس الحبر بكرة الساعة 9 الصبح." }
+        ],
+        "expectedResponses": [
+          { "en": "Crystal clear—have a good evening!", "ar": "واضح جدًا — ليلة سعيدة!", "whenAr": "بعد تسليم شيفت منظم" },
+          { "en": "Thanks for logging the spooler and IP checks—saves me a ton of time.", "ar": "شكرًا إنك سجلت فحوصات الـ spooler والـ IP — وفرت عليا وقت كتير.", "whenAr": "رد زميل الشيفت التاني" }
+        ],
+        "egyptianMistakes": [{ "wrong": "I reported about the printer.", "right": "I reported the printer issue.", "whyAr": "report بياخد المفعول مباشرة بدون about." }],
+        "grammarTip": { "titleAr": "استخدام Except لفرز الاستثناءات في التقارير", "ruleId": "except_handover", "explanationAr": "للتلخيص السريع قول All tickets are closed except #402.", "exampleEn": "Everything is stable except one branch router.", "exampleAr": "كل حاجة مستقرة ما عدا راوتر فرع واحد." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "اختار الجملة الصح:", "options": ["I reported about the bug.", "I reported the bug.", "I reported to the bug."], "correctIndex": 1, "explanationAr": "report بدون about." },
+          { "id": "q2", "questionAr": "أهم حاجة في تسليم الشيفت (Handover):", "options": ["تقول كله تمام وتمشي.", "تذكر التذاكر المفتوحة وإيه اللي بالفعل اتفحص فيها.", "تسيب الملاحظات فاضية."], "correctIndex": 1, "explanationAr": "توفير وقت المهندس التاني بمنع تكرار نفس الفحوصات." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Shift Lead",
+            "partnerLineEn": "Before you log off, summarize the email outage incident for our report.",
+            "partnerLineAr": "قبل ما تخرج، لخصلي حادث انقطاع الإيميل للتقرير.",
+            "options": [
+              { "id": "o1", "textEn": "Mail delivery delayed 25 minutes due to an expired relay certificate; we renewed it, verified queue delivery, and closed the incident.", "textAr": "توصيل الإيميل اتأخر 25 دقيقة بسبب انتهاء شهادة الـ Relay؛ جددناها واتأكدنا من طابور الإرسال وأغلقنا الحادث.", "register": "formal", "quality": "best", "feedbackAr": "تقرير حادث دقيق ومختصر ومكتمل!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Email stopped, then we fixed it.", "textAr": "مختصرة زيادة بدون سبب ولا خطوة حل.", "register": "casual", "quality": "needs_work", "feedbackAr": "اذكر السبب الجذري + الإجراء + التأكد.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Shift Lead",
+            "partnerLineEn": "Great! What preventive step should we add so the certificate doesn't expire silently again?",
+            "partnerLineAr": "ممتاز! إيه الخطوة الوقائية اللي نضيفها عشان الشهادة متنتهيش فجأة تاني؟",
+            "options": [
+              { "id": "o3", "textEn": "Add a monitoring alert 30 days before SSL expiration and document the renewal owner.", "textAr": "نضيف تنبيه مراقبة قبل انتهاء الشهادة بـ 30 يوم ونوثّق المسؤول عن التجديد.", "register": "formal", "quality": "best", "feedbackAr": "تفكير وقائي احترافي 100%!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Try to remember next year.", "textAr": "نحاول نفتكر السنة الجاية.", "register": "casual", "quality": "needs_work", "feedbackAr": "الأنظمة تحتاج تنبيهات آلية مش اعتماد على الذاكرة.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب ملخص handover من 3 جمل لتذكرة مفتوحة لسه مستنية رد شركة النت.",
+        "rescuePhraseIds": ["sent_17", "sent_16"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "firewall-and-vlan-walkthrough",
+    "titleEn": "Networking: Explaining Firewall Rules & VLANs",
+    "titleAr": "الشبكات: مناقشة قواعد الفايروول وتقسيم الـ VLANs",
+    "category": "networking",
+    "tracks": ["networking", "cybersecurity"],
+    "overviewAr": "إزاي تشرح لزميلك أو في مقابلة إزاي قسمت الشبكة بـ VLANs وضبطت قواعد الـ Firewall (زي Fortigate) بحيث تكون آمنة ومرتبة.",
+    "objectivesAr": ["شرح عزل الشبكات بالـ VLANs", "توضيح مبدأ Least Privilege في قواعد الفايروول"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["B1"],
+    "levels": {
+      "B1": {
+        "levelSummaryAr": "شرح فصل الشبكات ومراجعة قواعد الفايروول.",
+        "vocabLemmas": ["firewall", "configure", "allow", "traffic", "network"],
+        "essentialExpressions": [
+          { "natural": "We separated guest Wi-Fi from internal servers using dedicated VLANs.", "formal": "Network segmentation was enforced by isolating guest wireless traffic into a separate VLAN.", "casual": "Guest Wi-Fi sits on its own VLAN so guests can't touch internal servers.", "ar": "فصلنا واي فاي الضيوف عن السيرفرات الداخلية بـ VLANs منفصلة." },
+          { "natural": "Restrict administrative ports like SSH strictly to the IT VPN subnet.", "formal": "Management interfaces such as SSH must be restricted to authorized VPN subnets.", "casual": "Keep SSH locked down to the IT VPN only—never open to the public internet.", "ar": "اقصر بورتات الإدارة زي SSH على شبكة الـ VPN الخاصة بالـ IT فقط." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Interviewer", "roleAr": "مهندس الشبكات", "en": "How do you configure a firewall rule safely for a new web server?", "ar": "إزاي تظبط قاعدة فايروول بأمان لسيرفر ويب جديد؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "I follow least privilege—only allow ports 80 and 443 to the web VLAN, and deny all other inbound traffic by default.", "ar": "بتبع مبدأ أقل صلاحية — أسمح فقط ببورت 80 و443 لشبكة الويب، وأمنع أي ترافيك داخلي تاني افتراضيًا." },
+          { "id": "d3", "speaker": "Interviewer", "roleAr": "مهندس الشبكات", "en": "What about SSH or admin management?", "ar": "طب وبالنسبة لإدارة السيرفر بالـ SSH؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Never expose port 22 to the public internet—restrict it strictly to the IT admin VPN subnet.", "ar": "أبدًا ما نفتحش بورت 22 للإنترنت العام — نقصره فقط على شبكة الـ VPN الخاصة بمهندسي الـ IT." }
+        ],
+        "expectedResponses": [
+          { "en": "Great security hygiene!", "ar": "وعي أمني ممتاز!", "whenAr": "في مقابلة شبكات وفايروول" },
+          { "en": "Are inter-VLAN rules logged on the Fortigate?", "ar": "هل القواعد بين الـ VLANs متسجلة على الـ Fortigate؟", "whenAr": "سؤال متابعة هندسي" }
+        ],
+        "egyptianMistakes": [{ "wrong": "Allow to access port 443.", "right": "Allow access on port 443.", "whyAr": "allow بتاخد الاسم access مباشرة بدون to." }],
+        "grammarTip": { "titleAr": "استخدام Restrict X to Y", "ruleId": "restrict_to_b1", "explanationAr": "تعبير ممتاز في السايبر والشبكات معناه تقصر الصلاحية على فئة محددة فقط.", "exampleEn": "Restrict database access strictly to backend servers.", "exampleAr": "اقصر الوصول لقاعدة البيانات على سيرفرات الباك إند فقط." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "إيه فايدة فصل Guest Wi-Fi في VLAN لوحده؟", "options": ["يبطّأ النت", "يمنع الضيوف من الوصول للسيرفرات والأجهزة الداخلية", "يلغي الفايروول"], "correctIndex": 1, "explanationAr": "عزل الشبكات (Segmentation) يمنع الحركة الجانبية." },
+          { "id": "q2", "questionAr": "حرف الجر الصح مع restrict:", "options": ["Restrict X to Y", "Restrict X in Y", "Restrict X from Y (same meaning as to)"], "correctIndex": 0, "explanationAr": "restrict access to." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Senior NetEng",
+            "partnerLineEn": "A developer asked us to open 'ANY to ANY' on the firewall to save debugging time. What do you say?",
+            "partnerLineAr": "مطور طلب نفتح قاعدة ANY to ANY على الفايروول عشان يسهل الاختبار. ترد تقول إيه؟",
+            "options": [
+              { "id": "o1", "textEn": "Opening ANY to ANY creates unnecessary exposure—let's check which exact port and IP they need and scope a temporary rule.", "textAr": "فتح الكل للكل بيعمل مخاطرة ملهاش داعي — خلينا نعرف البورت والـ IP المطلوبين بالظبط ونعمل قاعدة مؤقتة محددة.", "register": "natural", "quality": "best", "feedbackAr": "أسلوب متعاون وحازم أمنيًا في نفس الوقت!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Sure, open everything!", "textAr": "خطأ أمني كارثي!", "register": "casual", "quality": "needs_work", "feedbackAr": "قاعدة ANY to ANY ضد كل مبادئ الأمان.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Senior NetEng",
+            "partnerLineEn": "Good call! They replied that they only need HTTPS from staging to the API server. Next step?",
+            "partnerLineAr": "قرار سليم! ردوا إنهم محتاجين HTTPS بس من السيرفر التجريبي لسيرفر الـ API. الخطوة الجاية؟",
+            "options": [
+              { "id": "o3", "textEn": "Create a rule allowing port 443 from the staging IP to the API IP, enable logging, and set an expiry review.", "textAr": "نعمل قاعدة تسمح ببورت 443 من IP التجريبي لـ IP الـ API فقط، نفعل التسجيل، ونحط ميعاد مراجعة لإلغائها لو مؤقتة.", "register": "formal", "quality": "best", "feedbackAr": "إعداد فايروول منضبط جدًا!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Open all ports to that IP forever.", "textAr": "نفتح كل البورتات للأبد.", "register": "casual", "quality": "needs_work", "feedbackAr": "دايمًا طبّق Least Privilege على البورت والمدة.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اشرح في 3 جمل إزاي بتأمن بورتات الإدارة (SSH/RDP) على الفايروول.",
+        "rescuePhraseIds": ["sent_49", "sent_70"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "soc-alert-and-incident-handoff",
+    "titleEn": "Cybersecurity: SOC Alert Investigation & Triage",
+    "titleAr": "الأمن السيبراني: فحص تنبيهات الـ SOC وتحديد الخطورة",
+    "category": "cybersecurity",
+    "tracks": ["cybersecurity", "interviews"],
+    "overviewAr": "كيف تتكلم كمحلل SOC عن تنبيهات الـ SIEM، وتفرق بين False Positive وTrue Positive وتبلغ بالإجراء المتخذ.",
+    "objectivesAr": ["شرح خطوات فحص تنبيه أمني (Triage)", "توضيح الفرق بين False Positive وReal Incident"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["B2"],
+    "levels": {
+      "B2": {
+        "levelSummaryAr": "تحليل تنبيهات الـ SIEM وتوثيق الأدلة والاحتواء.",
+        "vocabLemmas": ["alert", "investigate", "detect", "contain", "audit"],
+        "essentialExpressions": [
+          { "natural": "After correlating the logs, we confirmed this alert is a false positive from a scheduled script.", "formal": "Log correlation verified that the alert is a benign false positive triggered by authorized automation.", "casual": "Checked the logs—turned out to be a false positive from an admin script.", "ar": "بعد ربط السجلات، اتأكدنا إن التنبيه ده إنذار كاذب من سكربت مجدول." },
+          { "natural": "We isolated the workstation immediately and revoked all active user sessions.", "formal": "Immediate endpoint isolation was performed alongside session revocation.", "casual": "Pulled the machine off the network right away and killed its active sessions.", "ar": "عزلنا الجهاز فورًا وألغينا كل جلسات المستخدم النشطة." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "SOC Lead", "roleAr": "قائد فريق الـ SOC", "en": "What happened with that PowerShell alert on workstation WS-14?", "ar": "إيه أخبار تنبيه الـ PowerShell على جهاز WS-14؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "محلل SOC", "en": "I checked process lineage in the EDR logs and saw an encoded script launched right after a phishing attachment.", "ar": "فحصت تسلسل العمليات في سجلات الـ EDR وشفت سكربت مشفر اشتغل بعد مرفق تصيد على طول." },
+          { "id": "d3", "speaker": "SOC Lead", "roleAr": "قائد فريق الـ SOC", "en": "Definitely a true positive! What containment steps did you take?", "ar": "ده حادث حقيقي أكيد! عملت إيه لاحتوائه؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "محلل SOC", "en": "I isolated WS-14 immediately, revoked the user's active sessions, and notified IT to reimage the machine.", "ar": "عزلت الجهاز فورًا، ألغيت كل جلسات المستخدم المفتوحة، وبلغت الـ IT يفرمتوا الجهاز وينزلوا نسخة نظيفة." }
+        ],
+        "expectedResponses": [
+          { "en": "Fast containment! Good work documenting the IOCs.", "ar": "احتواء سريع جدًا! عاش لتوثيقك مؤشرات الاختراق.", "whenAr": "بعد الاستجابة السليمة لتنبيه حقيقي" },
+          { "en": "Did the user report clicking any unexpected attachments?", "ar": "هل المستخدم اعترف إنه فتح أي مرفق غريب؟", "whenAr": "سؤال تحقيق متابعة" }
+        ],
+        "egyptianMistakes": [{ "wrong": "I investigated about the alert.", "right": "I investigated the alert.", "whyAr": "investigate بياخد المفعول مباشرة بدون about." }],
+        "grammarTip": { "titleAr": "استخدام التسلسل الزمني الواضح في التحقيق", "ruleId": "triage_sequence_b2", "explanationAr": "في حكاية التحقيق الأمني رتب أفعالك في الماضي: Checked -> Found -> Isolated -> Revoked.", "exampleEn": "I inspected the headers, verified the spoofed domain, and quarantined the email.", "exampleAr": "فحصت الترويسة، اتأكدت من النطاق المزيف، وعزلت الإيميل." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "اختار الجملة السليمة:", "options": ["Investigate about the logs.", "Investigate the logs.", "Investigate on the logs."], "correctIndex": 1, "explanationAr": "investigate بدون حرف جر." },
+          { "id": "q2", "questionAr": "إيه معنى True Positive في الـ SOC؟", "options": ["إنذار كاذب", "تنبيه حقيقي لحادث أو نشاط ضار فعلي", "عطل في الشاشة"], "correctIndex": 1, "explanationAr": "True Positive = خطر حقيقي يستوجب التصرف." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Interviewer",
+            "partnerLineEn": "A SIEM alert fires for unusual outbound traffic at 3 AM. What's your first step?",
+            "partnerLineAr": "طلع تنبيه SIEM لترافيك خارج غريب الساعة 3 الفجر. إيه أول خطوة بتعملها؟",
+            "options": [
+              { "id": "o1", "textEn": "Verify the source host, destination IP reputation, and whether any scheduled backup or update runs at 3 AM before isolating.", "textAr": "أتحقق من الجهاز المرسل وسمعة الـ IP المستقبل، وهل فيه باك أب أو تحديث مجدول الساعة 3 قبل ما أعزل.", "register": "formal", "quality": "best", "feedbackAr": "خطوات Triage متزنة واحترافية جدًا!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Shut down the entire company internet.", "textAr": "اقفل نت الشركة كلها.", "register": "casual", "quality": "needs_work", "feedbackAr": "رد فعل مبالغ فيه بيعطل البيزنس قبل التحقق.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Interviewer",
+            "partnerLineEn": "Turns out the destination IP is a known C2 server and no scheduled jobs exist. What next?",
+            "partnerLineAr": "طلع الـ IP المستقبل سيرفر اختراق معروف ومفيش أي مهام مجدولة. الخطوة الجاية؟",
+            "options": [
+              { "id": "o3", "textEn": "Isolate the host, block the destination IP on the perimeter firewall, revoke credentials, and escalate with full log evidence.", "textAr": "نعزل الجهاز، نحظر الـ IP على الفايروول الرئيسي، نغيّر بيانات الدخول، ونصعّد الحادث بأدلة السجلات كاملة.", "register": "formal", "quality": "best", "feedbackAr": "استجابة SOC مثالية!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Delete the logs so nobody panics.", "textAr": "نمسح السجلات.", "register": "casual", "quality": "needs_work", "feedbackAr": "مسح السجلات بيضيع الأدلة الجنائية تمامًا!", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب ملخص SOC من 3 جمل تشرح فيه تحقيقك في تنبيه False Positive.",
+        "rescuePhraseIds": ["sent_71", "sent_22"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "remote-work-and-ai-discussion",
+    "titleEn": "Advanced Discussion: AI & the Future of Work",
+    "titleAr": "نقاش متقدم (B2): تأثير الذكاء الاصطناعي والعمل عن بُعد",
+    "category": "advanced_discussions",
+    "tracks": ["work", "interviews"],
+    "overviewAr": "في مستوى B2 بتحتاج تعرض رأي متوازن، تقارن بين الإيجابيات والسلبيات، وتقنع اللي قدامك بالحجة الهادئة.",
+    "objectivesAr": ["عرض وجهتي النظر قبل إبداء الرأي", "استخدام الروابط المتقدمة (While, On the other hand, Crucial)"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["B2"],
+    "levels": {
+      "B2": {
+        "levelSummaryAr": "بناء حجة متوازنة عن الـ AI والشغل الريموت.",
+        "vocabLemmas": ["streamline", "crucial", "perspective", "sustainable", "coherent"],
+        "essentialExpressions": [
+          { "natural": "While AI automates routine tasks, human judgment and communication remain crucial.", "formal": "Although AI streamlines repetitive workflows, critical thinking and human oversight remain indispensable.", "casual": "AI handles the boring stuff fast, but you still need smart people steering it.", "ar": "بينما الـ AI بيأتمت المهام الروتينية، الحكم البشري والتواصل لسه حاسمين." },
+          { "natural": "AI assists engineers rather than replacing foundational problem-solving skills.", "formal": "AI acts as a force multiplier for engineers rather than a substitute for core fundamentals.", "casual": "AI boosts good engineers—it doesn't replace knowing the fundamentals.", "ar": "الذكاء الاصطناعي بيساعد المهندسين أكتر من إنه يستبدل مهارات حل المشاكل الأساسية." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Host", "roleAr": "محاور", "en": "Do you think AI tools will replace junior IT and support engineers?", "ar": "تفتكر أدوات الذكاء الاصطناعي هتحل محل مهندسي الـ IT والدعم الفني المبتدئين؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "I don't think it replaces engineers outright; rather, it streamlines routine lookup tasks.", "ar": "مظنش إنها بتستبدل المهندسين تمامًا؛ الأصح إنها بتسرّع مهام البحث الروتينية." },
+          { "id": "d3", "speaker": "Host", "roleAr": "محاور", "en": "So what skills become more valuable?", "ar": "طب إيه المهارات اللي قيمتها بتعلى؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Verifying AI output critically, understanding underlying infrastructure, and communicating calmly with real users—those remain crucial.", "ar": "مراجعة مخرجات الـ AI بعقل نقدي، فهم البنية التحتية من الأساس، والتواصل الهادي مع الناس — دول لسه حاسمين." }
+        ],
+        "expectedResponses": [
+          { "en": "Well put—AI is an accelerator for strong fundamentals.", "ar": "صياغة ممتازة — الـ AI مسرّع للأساسيات القوية.", "whenAr": "في نقاشات التكنولوجيا" },
+          { "en": "How do you personally verify AI-generated configs before using them?", "ar": "إزاي شخصيًا بتراجع إعدادات الـ AI قبل ما تستخدمها؟", "whenAr": "سؤال متابعة" }
+        ],
+        "egyptianMistakes": [{ "wrong": "In my view, AI is good and bad in the same time.", "right": "AI offers clear efficiency gains; at the same time, human oversight is crucial.", "whyAr": "بنقول at the same time مش in the same time." }],
+        "grammarTip": { "titleAr": "استخدام Rather than / Instead of في النقاشات", "ruleId": "rather_than_b2", "explanationAr": "استخدم rather than عشان تصحح فكرة شائعة بشياكة.", "exampleEn": "AI assists engineers rather than replacing foundational thinking.", "exampleAr": "الذكاء الاصطناعي بيساعد المهندسين أكتر من إنه يستبدل التفكير الأساسي." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "اختار التعبير السليم:", "options": ["In the same time", "At the same time", "On the same time"], "correctIndex": 1, "explanationAr": "at the same time." },
+          { "id": "q2", "questionAr": "ميزة التعبير المتوازن في B2:", "options": ["تدي رأي أبيض وأسود بس.", "تعترف بالفايدة والحدود وتدعم رأيك بدليل.", "تتكلم بسرعة."], "correctIndex": 1, "explanationAr": "الموازنة بتظهر نضج لغوي وفكري." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Panelist",
+            "partnerLineEn": "Remote work makes teams disconnected—should everyone return to the office five days a week?",
+            "partnerLineAr": "الشغل من البيت بيفكك الفريق — المفروض الكل يرجع المكتب 5 أيام؟",
+            "options": [
+              { "id": "o1", "textEn": "A hybrid setup offers the best balance: remote focus for deep work, and in-office days for collaboration and mentoring juniors.", "textAr": "النظام الهجين بيحقق أحسن توازن: شغل من البيت للتركيز العميق، وأيام مكتب للتعاون وتوجيه المبتدئين.", "register": "formal", "quality": "best", "feedbackAr": "رأي متوازن ومنطقي بمستوى B2!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Office is terrible, home is better.", "textAr": "مبسطة زيادة على B2.", "register": "casual", "quality": "needs_work", "feedbackAr": "اربط رأيك بإنتاجية الفريق والتواصل.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Panelist",
+            "partnerLineEn": "And what makes remote collaboration actually work well on hybrid days?",
+            "partnerLineAr": "وإيه اللي بيخلي التعاون عن بُعد ينجح فعلاً في الأيام اللي من البيت؟",
+            "options": [
+              { "id": "o3", "textEn": "Clear written documentation, predictable async updates, and respecting focused work blocks.", "textAr": "التوثيق الكتابي الواضح، التحديثات المنتظمة، واحترام ساعات التركيز.", "register": "formal", "quality": "best", "feedbackAr": "إجابة B2 شاملة ومقنعة!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Calling people every ten minutes.", "textAr": "الاتصال كل عشر دقايق.", "register": "casual", "quality": "needs_work", "feedbackAr": "كثرة المقاطعات بتقتل ميزة التركيز في العمل عن بُعد.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب فقرة رأي من 4 جمل عن استخدام الذكاء الاصطناعي في تعلم اللغات باستخدام While وat the same time.",
+        "rescuePhraseIds": ["sent_85", "sent_23"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "disagreeing-respectfully-in-business",
+    "titleEn": "Business Communication: Disagreeing Respectfully",
+    "titleAr": "البيزنس: الاختلاف باحترام وتقديم بدائل مقنعة",
+    "category": "business_communication",
+    "tracks": ["work"],
+    "overviewAr": "إزاي تقول 'عندي تحفظ على الفكرة دي' في اجتماع عمل أو مع عميل بدون أي صدام أو توتر.",
+    "objectivesAr": ["تخفيف حدة الاعتراض بتقدير فكرة الطرف التاني", "عرض البديل بناءً على المعايير والمصلحة المشتركة"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["B2"],
+    "levels": {
+      "B2": {
+        "levelSummaryAr": "صياغات الاختلاف الدبلوماسي وبناء التوافق.",
+        "vocabLemmas": ["diplomatic", "tactful", "justify", "feasibility", "consensus"],
+        "essentialExpressions": [
+          { "natural": "I see the value in that idea; my only concern is whether it's feasible under our current timeline.", "formal": "While I see the merit in that proposal, I would like to examine its feasibility within our current constraints.", "casual": "Love the idea—I'm just not sure we can pull it off in two weeks.", "ar": "شايف قيمة الفكرة؛ قلقي الوحيد هل هي قابلة للتنفيذ في جدولنا الحالي." },
+          { "natural": "A phased rollout delivers immediate value while keeping operational risk low.", "formal": "Implementing a phased rollout minimizes operational risk while achieving early business value.", "casual": "Rolling it out in phases gets you live fast without breaking everything at once.", "ar": "الإطلاق على مراحل بيديك قيمة فورية مع تقليل المخاطر." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Client", "roleAr": "عميل", "en": "Can we launch the whole multi-branch system next Monday?", "ar": "نقدر نطلق النظام في كل الفروع يوم الاتنين الجاي؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "I completely understand wanting to go live quickly; however, rushing all branches Monday risks support bottlenecks.", "ar": "متفهم تمامًا الرغبة في التشغيل السريع؛ لكن استعجال كل الفروع يوم الاتنين ممكن يسبب ضغط واختناق في الدعم." },
+          { "id": "d3", "speaker": "Client", "roleAr": "عميل", "en": "So what do you suggest?", "ar": "طب تقترح إيه؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Launching your flagship branch Monday gives you immediate value, and we roll out the rest smoothly on Thursday.", "ar": "إطلاق الفرع الرئيسي يوم الاتنين بيديك نتيجة فورية، ونكمّل باقي الفروع بسلاسة يوم الخميس." }
+        ],
+        "expectedResponses": [
+          { "en": "That phased rollout sounds way safer—let's do that.", "ar": "الإطلاق على مراحل شكله آمن بكتير — خلينا نعمل كده.", "whenAr": "بعد تقديم بديل عملي للعميل" },
+          { "en": "Appreciate you flagging the timeline risk upfront.", "ar": "مقدر إنك نبهتنا لمخاطرة الوقت من بدري.", "whenAr": "رد مدير أو عميل" }
+        ],
+        "egyptianMistakes": [{ "wrong": "That is impossible, we can't.", "right": "To ensure stability, I'd recommend a phased rollout.", "whyAr": "بدل كلمة impossible، ركز على كيف نوصل للهدف بأمان." }],
+        "grammarTip": { "titleAr": "استخدام Phased / Gradual في مقترحات البيزنس", "ruleId": "phased_rollout_b2", "explanationAr": "كلمة phased rollout معناها إطلاق تدريجي على مراحل، ودايمًا بتقنع العملاء.", "exampleEn": "A phased rollout reduces risk while delivering early value.", "exampleAr": "الإطلاق على مراحل بيقلل المخاطر مع تحقيق قيمة مبكرة." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "إيه أفضل رد على طلب غير واقعي من عميل؟", "options": ["توافق وبعدين تتورط.", "تقدّر هدف العميل ثم تعرض مخاطرة التوقيت + خطة إطلاق تدريجي.", "تقوله طلبك مستحيل."], "correctIndex": 1, "explanationAr": "البديل الواقعي هو اللي بيحفظ رضا العميل وجودة الشغل." },
+          { "id": "q2", "questionAr": "تعبير 'see the merit in' معناه:", "options": ["يرى الميزة والقيمة في فكرة", "يرفض الفكرة", "ينسى الفكرة"], "correctIndex": 0, "explanationAr": "تشوف القيمة في فكرة اللي قدامك الأول." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Sales Lead",
+            "partnerLineEn": "Let's promise the customer custom features in 48 hours so they sign today!",
+            "partnerLineAr": "خلينا نوعد العميل بميزات مخصصة في 48 ساعة عشان يمضي النهاردة!",
+            "options": [
+              { "id": "o1", "textEn": "I get wanting to close the deal; however, over-promising timelines can hurt trust if testing slips—let's commit to a realistic 5-day delivery.", "textAr": "فاهم رغبتك في إقفال الصفقة؛ لكن الوعود المتسرعة ممكن تضر الثقة لو الاختبار اتأخر — خلينا نلتزم بـ 5 أيام واقعية.", "register": "formal", "quality": "best", "feedbackAr": "نضج مهني ولباقة عالية!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Sales always ruins engineering!", "textAr": "صدام غير مهني بين الأقسام.", "register": "casual", "quality": "needs_work", "feedbackAr": "ركز على ثقة العميل والجدوى العملية.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Sales Lead",
+            "partnerLineEn": "Okay, how do we present a 5-day timeline so the client still feels prioritized?",
+            "partnerLineAr": "تمام، نعرض مدة 5 أيام إزاي بحيث العميل برضه يحس إن ليه أولوية؟",
+            "options": [
+              { "id": "o3", "textEn": "We can deliver the core module in 48 hours as Phase 1, and complete custom extras cleanly by day 5.", "textAr": "نقدر نسلم الجزء الأساسي في 48 ساعة كمرحلة أولى، ونكمل الإضافات المخصصة بنظافة في اليوم الخامس.", "register": "formal", "quality": "best", "feedbackAr": "تفاوض ذكي يرضي المبيعات والعميل والهندسة!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Tell them take it or leave it.", "textAr": "قولهم يا تقبلوا يا بلاش.", "register": "casual", "quality": "needs_work", "feedbackAr": "أسلوب جامد جدًا في البيزنس.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب رد من 3 جمل تقنع فيه عميل يأجل جزء من الميزات لأسبوع عشان الجودة.",
+        "rescuePhraseIds": ["sent_23", "sent_86"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "phone-calls-and-whatsapp-etiquette",
+    "titleEn": "Phone Calls & Quick WhatsApp Messages",
+    "titleAr": "آداب المكالمات الهاتفية ورسائل الواتساب بالإنجليزي",
+    "category": "everyday_life",
+    "tracks": ["everyday", "work"],
+    "overviewAr": "المكالمة من غير رؤية تعبيرات الوش محتاجة كلام واضح، ورسائل الواتساب ليها صياغات سريعة وذوق غير الإيميل الطويل.",
+    "objectivesAr": ["الرد على التليفون وبداية المكالمة", "التعامل لما الصوت يقطع", "كتابة رسائل واتساب طبيعية وذوق"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["A2"],
+    "levels": {
+      "A2": {
+        "levelSummaryAr": "افتتاحية المكالمات ورسائل الشات السريعة.",
+        "vocabLemmas": ["call", "message", "wait", "repeat", "available"],
+        "essentialExpressions": [
+          { "natural": "Hello, this is Abdelrahman speaking. Is now a good time for a quick call?", "formal": "Good morning, this is Abdelrahman speaking. Do you have a brief moment?", "casual": "Hey! Abdelrahman here—got a quick minute?", "ar": "أهلاً، معاك عبد الرحمن. الوقت مناسب لمكالمة سريعة؟" },
+          { "natural": "Heading into a meeting now—I'll text you right after!", "formal": "I am entering a meeting shortly and will message you once it concludes.", "casual": "Jumping into a call—text you right after!", "ar": "داخل اجتماع دلوقتي — هبعتلك رسالة بعده على طول!" }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Caller", "roleAr": "المتصل", "en": "Hello, may I speak with Karim?", "ar": "ألو، ممكن أكلم كريم؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "Speaking! Who's calling, please?", "ar": "معاك كريم! مين معايا لو سمحت؟" },
+          { "id": "d3", "speaker": "Caller", "roleAr": "المتصل", "en": "Hi Karim, this is HR from TechFlow regarding your interview.", "ar": "أهلاً كريم، معاك الـ HR من TechFlow بخصوص مقابلتك." },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Oh, great! Sorry, you're breaking up slightly—could you repeat the time?", "ar": "أهلاً بيكي! معلش الصوت بيقطع شوية — ممكن تعيدي الميعاد؟" }
+        ],
+        "expectedResponses": [
+          { "en": "Sure, Tuesday at 11 AM—I'll also send it on WhatsApp and email.", "ar": "أكيد، يوم التلات الساعة 11 الصبح — وهبعتهولك واتساب وإيميل كمان.", "whenAr": "لما تطلب تأكيد الموعد" },
+          { "en": "Yes, much clearer now—go ahead!", "ar": "أيوة، أوضح بكتير دلوقتي — اتفضل!", "whenAr": "بعد توضيح الصوت" }
+        ],
+        "egyptianMistakes": [{ "wrong": "Yes, I am Karim (on phone).", "right": "Speaking! / This is Karim.", "whyAr": "في التليفون بنقول This is Karim أو Speaking مش I am." }],
+        "grammarTip": { "titleAr": "تعبير Speaking! للرد على التليفون", "ruleId": "phone_speaking", "explanationAr": "لما حد يطلبك بالاسم في التليفون، قول Speaking! معناها 'أنا هو اللي بتكلمه'.", "exampleEn": "May I speak to Omar? — Speaking!", "exampleAr": "ممكن أكلم عمر؟ — معاك!" },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "تقول إيه في التليفون لما حد يطلبك بالاسم؟", "options": ["I am here.", "Speaking! / This is Omar.", "Me."], "correctIndex": 1, "explanationAr": "Speaking! طبيعية جدًا في التليفون." },
+          { "id": "q2", "questionAr": "لما الصوت يقطع في المكالمة:", "options": ["You're breaking up a bit.", "You broke the phone.", "No voice."], "correctIndex": 0, "explanationAr": "breaking up معناها الصوت بيقطع." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Recruiter on Phone",
+            "partnerLineEn": "Hi, is this Abdelrahman?",
+            "partnerLineAr": "أهلاً، معاك عبد الرحمن؟",
+            "options": [
+              { "id": "o1", "textEn": "Yes, speaking! How can I help you?", "textAr": "أيوة معاك! أقدر أساعدك إزاي؟", "register": "natural", "quality": "best", "feedbackAr": "رد تليفوني طبيعي واحترافي 100%!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Yes I am.", "textAr": "صحيحة لكن جامدة شوية في التليفون.", "register": "casual", "quality": "acceptable", "feedbackAr": "استخدم Yes, speaking! بتبان متمكن جدًا.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Recruiter on Phone",
+            "partnerLineEn": "We'd love to book a 20-minute screening call tomorrow at 2 PM. Does that work?",
+            "partnerLineAr": "حابين نحجز مكالمة سريعة 20 دقيقة بكرة الساعة 2. يناسبك؟",
+            "options": [
+              { "id": "o3", "textEn": "Yes, 2 PM tomorrow works great! Could you also confirm the meeting link by email or WhatsApp?", "textAr": "أيوة الساعة 2 بكرة مناسب جدًا! ممكن تأكديلي رابط الاجتماع على الإيميل أو الواتساب؟", "register": "natural", "quality": "best", "feedbackAr": "واضحة ومرتبة!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Maybe, call me.", "textAr": "يمكن، كلميني.", "register": "casual", "quality": "needs_work", "feedbackAr": "في مكالمات التوظيف أكد ميعاد واضح.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب رسالة واتساب من سطرين لـ HR تأكد فيها ميعاد مكالمة بكرة.",
+        "rescuePhraseIds": ["sent_11", "sent_99"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "apologizing-and-politely-declining",
+    "titleEn": "Apologizing, Thanking & Saying No Politely",
+    "titleAr": "الاعتذار والشكر والرفض بأسلوب ذوق",
+    "category": "everyday_life",
+    "tracks": ["everyday", "work"],
+    "overviewAr": "إزاي تعتذر من غير مبالغة، تشكر بتقدير حقيقي، وترفض طلب أو عزومة من غير ما تجرح حد.",
+    "objectivesAr": ["التفريق بين sorry وapologize", "الرفض اللطيف مع الحفاظ على العلاقة"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["A2"],
+    "levels": {
+      "A2": {
+        "levelSummaryAr": "الشكر الصادق والرفض المهذب في الحياة والشغل.",
+        "vocabLemmas": ["sorry", "thank", "refuse", "apologize", "polite"],
+        "essentialExpressions": [
+          { "natural": "I really appreciate your help—thank you so much!", "formal": "Thank you sincerely for your assistance; I truly appreciate it.", "casual": "Thanks a ton! Really appreciate it!", "ar": "مقدّر جدًا مساعدتك — شكرًا جدًا!" },
+          { "natural": "I'd love to help, though I'm completely booked today.", "formal": "I would be glad to assist; unfortunately, my schedule is full today.", "casual": "Wish I could help, I'm just super slammed today!", "ar": "نفسي أساعد، بس للأسف جدولي مليان على الآخر النهاردة." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Colleague", "roleAr": "زميل", "en": "Hey, could you review my 30-page document before lunch?", "ar": "أهلاً، ممكن تراجعلي الملف الـ 30 صفحة ده قبل الغدا؟" },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "I'd love to help out, but I have a client deadline at noon. Could we look at it around 3 PM?", "ar": "نفسي أساعدك، بس عندي تسليم عميل الضهر. ممكن نبص عليه حوالي الساعة 3؟" },
+          { "id": "d3", "speaker": "Colleague", "roleAr": "زميل", "en": "Oh, totally understandable! 3 PM works great—thanks!", "ar": "آه، متفهم تمامًا! الساعة 3 ممتازة — شكرًا!" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "No problem at all!", "ar": "ولا يهمك خالص!" }
+        ],
+        "expectedResponses": [
+          { "en": "No worries, 3 PM is fine!", "ar": "ولا يهمك، الساعة 3 تمام!", "whenAr": "عند تأجيل مساعدة بأدب" },
+          { "en": "Anytime! Happy to return the favor soon.", "ar": "في أي وقت! مبسوط إني أردلك الجميل قريب.", "whenAr": "رد على شكر صادق" }
+        ],
+        "egyptianMistakes": [{ "wrong": "No, I refuse to help you.", "right": "I'm afraid I can't right now—how about 3 PM?", "whyAr": "refuse مباشرة تبان قاسية؛ استخدم I'd love to, but... أو I'm afraid I can't." }],
+        "grammarTip": { "titleAr": "استخدام Appreciate + اسم أو verb-ing", "ruleId": "appreciate_ing", "explanationAr": "لشكر عميق: I really appreciate your help / I appreciate you helping me.", "exampleEn": "I really appreciate you sending those notes.", "exampleAr": "مقدر جدًا إنك بعتلي الملاحظات دي." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "أي جملة أذوق لرفض طلب مساعدة وقت انشغالك؟", "options": ["I refuse.", "I'd love to help, but I'm on a deadline until 2 PM.", "Go ask someone else."], "correctIndex": 1, "explanationAr": "تظهر نية المساعدة مع ذكر السبب واقتراح بديل." },
+          { "id": "q2", "questionAr": "اختار الجملة السليمة:", "options": ["I appreciate you for help.", "I really appreciate your help.", "Thanks God for you."], "correctIndex": 1, "explanationAr": "appreciate your help." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Friend",
+            "partnerLineEn": "Sorry I spilled coffee near your laptop!",
+            "partnerLineAr": "آسف وقّعت قهوة جنب اللابتوب بتاعك!",
+            "options": [
+              { "id": "o1", "textEn": "No worries at all—nothing got wet! Let me grab some napkins.", "textAr": "ولا يهمك خالص — مفيش حاجة اتبلّت! هجيب مناديل.", "register": "natural", "quality": "best", "feedbackAr": "رد ودي ومطمن جدًا!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "Be careful next time!", "textAr": "انفعال بسيط.", "register": "casual", "quality": "acceptable", "feedbackAr": "لما الضرر بسيط ومقصودش، No worries بتحفظ الود.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Friend",
+            "partnerLineEn": "Thanks for being chill about it! Let me buy your next coffee.",
+            "partnerLineAr": "شكرًا إنك خدت الموضوع ببساطة! خليني أعزمك على القهوة الجاية.",
+            "options": [
+              { "id": "o3", "textEn": "I really appreciate it, though there's no need—we're good!", "textAr": "مقدر ذوقك جدًا، بس مفيش داعي — ولا يهمك!", "register": "natural", "quality": "best", "feedbackAr": "رد لطيف ومتوازن!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Yes pay now.", "textAr": "جافة جدًا.", "register": "casual", "quality": "needs_work", "feedbackAr": "أسلوب غير لائق مع صديق.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "اكتب رد مهذب من جملتين تعتذر فيه لزميل عن مراجعة ملفه النهاردة وتقترح بكرة الصبح.",
+        "rescuePhraseIds": ["sent_29", "sent_105"]
+      }
+    },
+    "status": "approved"
+  },
+  {
+    "slug": "explaining-your-project-in-interview",
+    "titleEn": "Technical Interview: Explaining a Real Project",
+    "titleAr": "المقابلة التقنية: شرح مشروعك العملي بثقة",
+    "category": "job_interviews",
+    "tracks": ["interviews", "work", "it_support"],
+    "overviewAr": "سواء بنيت نظام مطاعم فريلانس أو عملت مشروع تخرج في الشبكات، إزاي تحكيه بطريقة تبهر المُحاور: المشكلة -> اللي بنيته -> التحدي -> النتيجة.",
+    "objectivesAr": ["عرض مشروعك العملي بهيكلة STAR", "توضيح القرارات التقنية اللي أخدتها بنفسك"],
+    "isFullMultiLevel": false,
+    "availableLevels": ["B1"],
+    "levels": {
+      "B1": {
+        "levelSummaryAr": "وصف فكرة المشروع والتحدي الرئيسي والنتيجة.",
+        "vocabLemmas": ["project", "challenge", "solution", "customer", "improve"],
+        "essentialExpressions": [
+          { "natural": "I built a restaurant management system to handle orders, billing, and daily inventory.", "formal": "I designed and implemented a hospitality management solution covering order workflows and billing.", "casual": "I built a full restaurant system for orders, kitchen flow, and billing.", "ar": "بنيت نظام إدارة مطاعم بيتعامل مع الطلبات والفواتير والمخزون اليومي." },
+          { "natural": "The biggest challenge was keeping checkout fast and reliable even during poor Wi-Fi.", "formal": "A primary engineering challenge was ensuring checkout speed and offline resilience during intermittent connectivity.", "casual": "Hardest part was making sure cashiers never stalled even when Wi-Fi flickered.", "ar": "أكبر تحدي كان الحفاظ على سرعة وثبات الكاشير حتى لو الواي فاي ضعف." }
+        ],
+        "dialogue": [
+          { "id": "d1", "speaker": "Interviewer", "roleAr": "المُحاور التقني", "en": "Tell me about a real project you worked on and what problem it solved.", "ar": "احكيلي عن مشروع حقيقي اشتغلت عليه وحل مشكلة إيه." },
+          { "id": "d2", "speaker": "You", "roleAr": "إنت", "en": "I built and customized a restaurant and café management system. Before that, the client tracked orders on paper and lost track of daily inventory.", "ar": "بنيت وخصصت نظام إدارة لمطعم وكافيه. قبلها العميل كان بيسجل الطلبات على ورق وبيتلخبط في الجرد اليومي." },
+          { "id": "d3", "speaker": "Interviewer", "roleAr": "المُحاور التقني", "en": "What was the hardest challenge?", "ar": "إيه كان أصعب تحدي؟" },
+          { "id": "d4", "speaker": "You", "roleAr": "إنت", "en": "Making the interface super fast for cashiers during rush hours, and ensuring data didn't get lost if Wi-Fi dropped briefly.", "ar": "إن الواجهة تكون سريعة جدًا للكاشير وقت الزحمة، ونضمن إن البيانات متضيعش لو الواي فاي فصل ثانية." }
+        ],
+        "expectedResponses": [
+          { "en": "Thinking about offline reliability for real users is huge!", "ar": "التفكير في استمرارية العمل أوفلاين للمستخدمين الحقيقيين نقطة ممتازة!", "whenAr": "لما تشرح مشكلة حقيقية في مشروعك" },
+          { "en": "How did you sync offline orders back once Wi-Fi reconnected?", "ar": "عملت مزامنة للطلبات الأوفلاين إزاي أول ما الواي فاي رجع؟", "whenAr": "سؤال تقني عميق" }
+        ],
+        "egyptianMistakes": [{ "wrong": "I made a system for restaurant.", "right": "I built / developed a management system for restaurants.", "whyAr": "البرامج والأنظمة بتاخد built / developed / designed أحسن بكتير من made." }],
+        "grammarTip": { "titleAr": "استخدام To + مصدر لتوضيح الغرض", "ruleId": "purpose_infinitive", "explanationAr": "لتوضيح ليه عملت الميزة: I added local caching to prevent data loss.", "exampleEn": "I simplified the menu screen to speed up checkout.", "exampleAr": "بسطت شاشة المنيو عشان أسرّع حساب الكاشير." },
+        "comprehensionQuiz": [
+          { "id": "q1", "questionAr": "أفضل فعل تستخدمه لوصف بناء سيستم:", "options": ["I built / developed a system", "I did a system", "I worked a system"], "correctIndex": 0, "explanationAr": "built / developed." },
+          { "id": "q2", "questionAr": "أهم حاجة يركز عليها كلامك عن المشروع:", "options": ["ألوان الزرار", "المشكلة اللي حلها والنتيجة اللي حققها للعميل", "عدد السطور"], "correctIndex": 1, "explanationAr": "Impact and Problem Solving." }
+        ],
+        "branchingRoleplay": [
+          {
+            "id": "rp1",
+            "partnerName": "Tech Lead",
+            "partnerLineEn": "What did you learn from working directly with non-technical restaurant owners?",
+            "partnerLineAr": "اتعلمت إيه من شغلك المباشر مع أصحاب مطاعم غير تقنيين؟",
+            "options": [
+              { "id": "o1", "textEn": "I learned to listen to their actual workflow first, keep UI simple, and explain technical options without jargon.", "textAr": "اتعلمت أسمع طريقة شغلهم الفعلية الأول، أخلي الواجهة بسيطة، وأشرح الخيارات التقنية من غير مصطلحات معقدة.", "register": "natural", "quality": "best", "feedbackAr": "إجابة ناضجة جدًا وتنفع في أي شركة!", "nextNodeId": "rp2" },
+              { "id": "o2", "textEn": "They don't understand tech.", "textAr": "أسلوب تقليل من العميل.", "register": "casual", "quality": "needs_work", "feedbackAr": "أبدًا ما تقللش من العميل غير التقني — وظيفتك تبسّطله.", "nextNodeId": "rp2" }
+            ]
+          },
+          {
+            "id": "rp2",
+            "partnerName": "Tech Lead",
+            "partnerLineEn": "If you rebuilt that system from scratch today, what one thing would you improve?",
+            "partnerLineAr": "لو بتعيد بناء النظام ده من الصفر النهاردة، إيه الحاجة الواحدة اللي هتحسّنها؟",
+            "options": [
+              { "id": "o3", "textEn": "I'd add automated backup verification and role-based audit logs from day one.", "textAr": "هضيف فحص آلي للنسخ الاحتياطية وسجل مراجعة لصلاحيات المستخدمين من أول يوم.", "register": "natural", "quality": "best", "feedbackAr": "نظرة هندسية وأمنية رائعة!", "nextNodeId": null },
+              { "id": "o4", "textEn": "Nothing, it's perfect.", "textAr": "ولاشيء، مثالي.", "register": "casual", "quality": "needs_work", "feedbackAr": "القدرة على نقد وتحسين شغلك السابق دليل خبرة ناضجة.", "nextNodeId": null }
+            ]
+          }
+        ],
+        "realLifeChallengeAr": "سجل 40 ثانية بالإنجليزي تشرح فيها مشروعك العملي (أو تدريبك) بطريقة: المشكلة -> الحل -> النتيجة.",
+        "rescuePhraseIds": ["sent_100", "sent_74"]
+      }
+    },
+    "status": "approved"
+  }
+]
