@@ -9,7 +9,8 @@ export function ServiceWorkerRegistrar() {
       'serviceWorker' in navigator &&
       process.env.NODE_ENV === 'production'
     ) {
-      navigator.serviceWorker.register('/sw.js').catch(() => {
+      const base = process.env.NEXT_PUBLIC_BASE_PATH || '';
+      navigator.serviceWorker.register(`${base}/sw.js`).catch(() => {
         // fail quietly if SW is disabled in restricted environments
       });
     }

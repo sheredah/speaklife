@@ -28,11 +28,13 @@ const jetbrainsMono = JetBrains_Mono({
   display: 'swap',
 });
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
 export const metadata: Metadata = {
   title: 'SpeakLife | تعلّم الإنجليزية لمواقف حياتك الحقيقية',
   description:
     'منصة تعلم إنجليزية شخصية من A1 إلى B2: مواقف حياتية ومهنية، كلمات بالسياق ومواضيع، محاكي محادثة، ومراجعة ذكية أوفلاين.',
-  manifest: '/manifest.webmanifest',
+  manifest: `${basePath}/manifest.webmanifest`,
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
