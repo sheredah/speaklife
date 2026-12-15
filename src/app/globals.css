@@ -59,6 +59,12 @@
   --rose-soft: #FFE4E6;
 }
 
+:root {
+  --font-ar: 'IBM Plex Sans Arabic';
+  --font-en: 'Plus Jakarta Sans';
+  --font-mono: 'JetBrains Mono';
+}
+
 body {
   background-color: var(--bg);
   color: var(--text);
